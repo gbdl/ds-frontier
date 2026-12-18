@@ -1,0 +1,279 @@
+\paragraph{How much does each interaction change the barrier?}
+Call the minimum $m$, the nearby saddle toward larger volume $s$, and
+the barrier $B_0=V_0(s)-V_0(m)$. Add one interaction with coefficient
+$c$ and call its contribution to the potential $c\,U$. To first order
+there is a particularly simple calculation. Evaluate $U$ at the two
+unperturbed stationary points and subtract.
+\[
+ S=\frac{U(s)-U(m)}{B_0},\qquad
+ \frac{B(c)-B_0}{B_0}=cS+O(c^2).
+\]
+Moving either point gives zero at this order since $dV_0=0$ there.
+Every signed entry below is this fraction for $c=+1$ to first order.
+A negative entry lowers the barrier. For example $-3.66\times10^{-7}$
+means a loss of $0.366$ parts per million of the barrier.
+
+We use the same two points throughout, with fixed flux integers.
+They are stationary in the seven lengths and three shears of the leading
+potential, with the exact flux component minimized and $b=0$.
+The saddle has $2.19$ times the volume at the minimum and
+$B_0=0.00102244\,M_4^2 D_{\rm ref}$.
+The result concerns this barrier and these starting fields.
+For a local scalar $O_d$ our Lorentzian convention is
+\[
+ -\frac{c}{4\kappa_{11}^2}
+ \int\sqrt{-g}\,O_d\,
+ \begin{cases}
+ \lp^{d-2} &\text{bulk},\\
+ \lp^{d-1} &\text{Ho\v{r}ava--Witten (HW) wall},\\
+ \lp^{d+3} &\text{OM5}.
+ \end{cases}
+\]
+A derivative $D$ or four-form $G$ counts one, curvature or gauge strength
+$F$ counts two. A squared $p$-form includes $1/p!$.
+A unit coefficient multiplies the \emph{whole expression printed in its row}.
+We combine terms with known relative weights before taking the difference.
+For several unconstrained terms a conservative estimate adds
+$|c_i S_i|$. Alternative ways of writing the same term count only once.
+
+\paragraph{Why the starting order differs in the bulk and on the wall.}
+Short distance interactions in a smooth bulk patch respect the 32
+supercharges of the parent theory. Up to field redefinitions there
+is no independent $R^2$ or $R^3$ correction. The leading local
+correction contains $R^4$ and related flux terms (Metsaev,
+hep-th/0410239, after Eq.~(4.28), and Wang and Yin, arXiv:1505.05861,
+Sec.~4.4). A winding path can detect the global breaking of supersymmetry.
+The wall itself preserves only 16 supercharges locally. Its action
+includes curvature squared (Moss, arXiv:0810.1662). We separate
+the effect of this matched coupling from the sensitivity to unknown
+higher derivative terms. See \texttt{LowerOrders.md} and run
+\texttt{python3 -B check\_lower\_orders.py} in the package directory.
+
+\paragraph{The HW wall.}
+An interaction can change the energy of the background directly.
+It can also change the reflection of a wave going around the compact
+space, and hence its Casimir energy. Here are both calculations for the
+same normalization. Write $H=\iota_n G$ on the wall, $P=-D^aD_a$, and
+\[
+ Q_j=\mathcal R_{abcd}P^j\mathcal R^{abcd}
+       -\frac{2}{3!}(D_aH_{bcd})P^j(D^aH^{bcd}),\qquad j=0,1,2.
+\]
+This is a choice of curved-space representative of the common flat
+two-wave coupling. The same flat amplitude can have different nonlinear extensions.
+Other curvature, flux and gauge contractions are tested separately.
+
+\begin{center}\small
+\begin{tabular}{@{}llrrl@{}}
+\toprule
+Term & $\Delta\delta$ for $c=1$ & Direct $S$ & Winding $S$ & Flat phase\\
+\midrule
+$Q_0$ & $-2x^3$ & $-1.73\times10^{-9}$ & $+3.77\times10^{-2}$ & matched\\
+$Q_1$ & $+2x^5$ & $+4.67\times10^{-11}$ & $+7.11\times10^{-5}$ & fixed to zero\\
+$Q_2$ & $-2x^7$ & $+4.58\times10^{-13}$ & $-3.66\times10^{-7}$ & free in this test\\
+\bottomrule
+\end{tabular}
+\end{center}
+$x=p_n\lp$ and the reflected wave carries $e^{2i\delta}$.
+The first two rows give sensitivities to changing inputs already fixed
+in the calculation. Neither is an extra unit uncertainty.
+For $Q_2$, the separate direct entries are
+$-5.7008721\times10^{-8}$ and $+5.7009180\times10^{-8}$.
+One can see the leading cancellation by linearizing the pure source
+profile about $K=1$. Choose axes so that the wavevector of a nonzero
+Fourier component $K_k$ lies along the first of the four base directions.
+The metric strains transverse to it are $2(K-1)/3$ in three directions
+and $-(K-1)/3$ in six. Thus the curvature square has weight
+$3(2/3)^2+6(1/3)^2=2$ multiplying $|k|^4|K_k|^2$.
+The flux is the dual of the gradient on the four base directions,
+so $|DH|^2$ has weight one. The two terms cancel for each $k$,
+also after multiplying both by $|k|^{2j}$. The direct column keeps
+the nonlinear metric, the twist and the applied fluxes. Adding the magnitudes of the paired direct and winding
+answers gives less than $3.67\times10^{-7}$ for these two contributions.
+
+Sixteen local supercharges relate the reflected polarizations at an
+isolated flat wall. For the common amplitude the supertrace cancels on
+contractible and periodic paths. A supersymmetry-breaking translation
+has length $L>0$ and contributes $e^{-L^2/(4\tau)}$ in proper time
+$\tau$. This suppresses the short-distance region even with derivatives.
+For an even graviton write $y=e^{-ip_n z}+A e^{ip_n z}$.
+Integrating the bulk gradient term by parts gives $y'(0)=ip_n(A-1)$
+in the boundary condition. Free reflection has $A=1$. Varying $Q_2$
+on the wall gives a contribution proportional to $p_n^8 y(0)$,
+since the two curvatures and two boxes supply eight derivatives.
+Balancing it against the normal derivative gives the seventh power
+in $A-1$. Insert the resulting
+phase once at each wall hit and sum the translated images.
+In barrier units this gives $+4.59\times10^{-8}$ at the saddle and
+$+4.12\times10^{-7}$ at the minimum. Their difference is the winding
+entry above. This column covers straight translations with the flat
+amplitude. It does not include scattering on the curved background.
+
+In these units the matched phase $+(\pi/4)x^3$ corresponds to
+$-\pi/8$ times the unit $Q_0$ reflection insertion. Multiplying the
+first winding slope above by $-\pi/8$ gives $-0.0148$. Keeping up to
+three insertions of this phase and solving again for the two extrema
+lowers the barrier by $1.475\%$ in the translation calculation.
+The fifth-order coefficient vanishes by matching. The first free
+analytic term is therefore the seventh power. At the wall scale
+$M_{\rm UV}\ell_{11}=0.50$ used in the paper, multiply its unit winding
+slope by $2^7$. This gives $-4.69\times10^{-5}$. Including the cubic
+phase in the extrema and the term with one insertion of each phase
+changes it to $-4.65\times10^{-5}$ in units of the original barrier.
+
+\paragraph{Which contractions on the wall?}
+The three ways to contract one curvature with two $H$'s give three
+different answers. Indices and factors matter. Write
+$J_{ab}=H_{aij}H_b{}^{ij}/2$, $L_{abcd}=H_{abm}H_{cd}{}^m$,
+$T_{ab}=\mathrm{tr}(F_{ai}F_b{}^i)/2$, $I=T^a{}_a/2$,
+and $u=|H|^2$. Use $H=\iota_{+\hat z}G$ for signed terms odd in $H$.
+The direct calculation integrates over the wall with the periodic
+profile $K$, the nil twist and the applied fields. We approximate the
+transverse lattice as rectangular and external space as flat.
+
+\begin{center}\small
+\begin{tabular}{@{}lr@{\qquad}lr@{}}
+\toprule
+Wall term & Direct $S$ & Wall term & Direct $S$\\
+\midrule
+$\mathcal R u$ & $+1.39\times10^{-9}$ & $\mathcal R^2$ (scalar) & $-6.96\times10^{-10}$\\
+$\mathcal R_{ab}J^{ab}$ & $+1.24\times10^{-8}$ & $u^2$ & $-2.79\times10^{-9}$\\
+$\mathcal R_{abcd}L^{abcd}$ & $+1.10\times10^{-7}$ & $J_{ab}J^{ab}$ & $-8.38\times10^{-9}$\\
+$(dH)_{abcd}L^{abcd}$ & $+3.76\times10^{-10}$ & $L_{abcd}L^{acbd}$ & $-1.67\times10^{-8}$\\
+\midrule
+$\mathrm{tr}(\mathrm{Ric}^3)$ & $+8.82\times10^{-12}$ & $\mathcal R I$ & $+2.97\times10^{-12}$\\
+$\mathrm{tr}(\mathrm{Riem}^3)$ & $+6.16\times10^{-11}$ & $\mathcal R_{ab}T^{ab}$ & $+2.99\times10^{-12}$\\
+$u^3$ & $-3.86\times10^{-22}$ & $u I$ & $-5.96\times10^{-12}$\\
+\midrule
+$u^4$ & $-5.56\times10^{-35}$ & $\mathcal R_{abcd}^2 I$ & $-8.02\times10^{-19}$\\
+$\mathcal R^2 I$ & $-2.02\times10^{-25}$ & $t_8(\mathrm{tr} F^2)^2$ & $-1.22\times10^{-12}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Groups have $d=4,6,8$. The Riemann cube contracts adjacent index pairs
+with no factor of $1/2$. On this field the last term is $96 I^2$.
+There is no independent flat $F^3$ vertex with sixteen supercharges.
+The gauge kinetic term is already matched. In the loop, changing the
+two-gauge-particle coupling by a factor $1+c x^2/(4\pi)$ in the
+$\mathcal R_{ab}T^{ab}$ normalization gives $S=-2.43\times10^{-12}$
+from the $E_8$ logarithm at subtraction scale $1/\lp$. The analytic
+part runs with this scale.
+
+\paragraph{Smooth bulk.}
+Maximal local supersymmetry puts the first correction at $d=8$.
+Here is one explicit contraction for each of the nine even-flux
+field contents in the reduced bulk list (arXiv:2102.00639).
+Set $r=R^a{}_a$, $A=R_{abcd}R^{abcd}$, $g=|G|^2$ and $h=|DG|^2$.
+We evaluate the homogeneous fields throughout. This tests the smooth
+contribution and leaves the localized bulk correction open. Scalar Ricci terms can be traded by field
+redefinitions with the corresponding induced interactions.
+\begin{center}\small
+\begin{tabular}{@{}lr@{\quad}lr@{\quad}lr@{}}
+\toprule
+Term & Direct $S$ & Term & Direct $S$ & Term & Direct $S$\\
+\midrule
+$A^2$ & $-1.82\times10^{-32}$ & $rg^3$ & $+1.21\times10^{-33}$ & $rgh$ & $+6.03\times10^{-34}$\\
+$rAg$ & $+3.31\times10^{-33}$ & $g^4$ & $-2.42\times10^{-33}$ & $g^2h$ & $-1.21\times10^{-33}$\\
+$Ag^2$ & $-6.64\times10^{-33}$ & $Ah$ & $-3.31\times10^{-33}$ & $h^2$ & $-6.03\times10^{-34}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the linked four-field terms a useful check is
+$t_8t_8(R+Y)^4$ restricted to the part even in $Y$, with
+$Y_{abij}=D_{[a}(\iota_{\hat z}G)_{b]ij}$ (weight $1/2$).
+In the representative of arXiv:1304.3137 the three contributions are
+\[
+ \underbrace{-5.18\times10^{-31}}_{R^4}
+ \quad\underbrace{+3.47\times10^{-31}}_{6R^2Y^2}
+ \quad\underbrace{-2.03\times10^{-31}}_{Y^4}
+ \simeq -3.74\times10^{-31}.
+\]
+The part with two smooth fields and four derivatives on a winding
+wave gives $S=-8.71\times10^{-24}$ in the same normalization.
+Odd-flux contractions require $\epsilon_{11}$ and vanish on this
+internal product with flat external directions. $C_3\wedge X_8$
+also vanishes there. Its anomaly coefficient is fixed.
+
+\paragraph{Frozen OM5.}
+For the isolated flat plane with 16 supercharges, fixed one-point
+couplings and no massless localized multiplet, the polarization
+argument in \texttt{survey/Amplitudes.md} excludes an independent
+two-derivative elastic response. We test four-derivative tides.
+Keep the tension and charge fixed and subtract the plane's own field
+before evaluating an incident tide. A useful metric normalization is
+$R_T^2-2\mathrm{Ric}_T^2-R_N^2+2\bar R_{ij}\bar R^{ij}$,
+where $T,N$ refer to tangent and normal bundle curvature, and
+$\bar R_{ij}=R^a{}_{iaj}$ traces over tangent directions.
+The metric part on the leading harmonic tide gives $S=-1.89\times10^{-10}$.
+The corresponding test of a common forward amplitude on translated
+images gives $+5.48\times10^{-16}$. The corresponding flux tide must be included to infer a force.
+In the auxiliary flat supersymmetric problem that force vanishes.
+
+Here a product with unspecified indices admits an upper estimate
+instead of a unique signed answer. The table gives such estimates
+for the direct term at $d=4$, including the regular periodic field,
+nil twist and applied flux. Each contraction has multilinear norm
+at most one in the tensor norms above. Normal derivatives remain.
+\begin{center}\small
+\begin{tabular}{@{}lr@{\qquad}lr@{}}
+\toprule
+Product & $|S|$ at most & Product & $|S|$ at most\\
+\midrule
+$R^2$ & $6.11\times10^{-10}$ & $RG^2$ & $3.28\times10^{-16}$\\
+$R\,DG$ & $2.76\times10^{-10}$ & $G^2 DG$ & $1.49\times10^{-16}$\\
+$(DG)^2$ & $1.25\times10^{-10}$ & $G^4$ & $1.77\times10^{-22}$\\
+$(DR)G$ & $3.14\times10^{-15}$ & $G D^2G$ & $2.41\times10^{-15}$\\
+$D^2 R$ & $3.34\times10^{-9}$ & $D^3 G$ & $2.34\times10^{-9}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+To reproduce a bound, replace the contraction by the product of its
+tensor norms, include the same measure and prefactor, and \emph{add}
+the two positive endpoint integrals divided by $B_0$. For a literal
+contraction that takes traces, also bound its index factors. For example,
+on the wall the two norm integrals for $\mathcal R H^2$ are
+$2.65\times10^{-7}$ and $3.31\times10^{-8}$ in barrier units. Their
+sum bounds a contraction of unit norm by $2.99\times10^{-7}$. The
+three signed answers above use the indices and factors actually shown. The
+accompanying operator list gives both conventions, product by product
+through $d=8$, with separate entries in the data for every derivative
+distribution. Bounds on the individual terms need no cancellation.
+Use the signed combined rows when the relative coefficients are fixed.
+These numerical estimates cover the displayed contributions. They
+do not bound the full near-source bulk action, the full one-sided
+junction data, or all loop diagrams of a nonlinear completion.
+
+\paragraph{A check on the cancellation at a localized source.}
+For the wall metric term $\mathcal R_{abcd}^2$ alone we find
+$S=-2.67\times10^{-3}$. For the paired quadratic representative
+$\mathcal R_{abcd}^2-2|D H|^2$ we find $-1.73\times10^{-9}$.
+The large contributions cancel already on the linear monopole because
+the metric and the magnetic field are both fixed by $K$.
+
+There is a simple nonlinear check. Take the terms even in $H$ in the
+ten-dimensional dual curvature interaction of Chang, Sezgin and Tanii
+(arXiv:2209.03981, eq.~(5.8)), put $\widetilde H=H/2$ in their notation
+and normalize to the same flat graviton matrix element. With
+$J_{ab}=H_{aij}H_b{}^{ij}/2$ and $L_{abcd}=H_{abm}H_{cd}{}^m$ this gives
+\[
+ O=2\mathcal R_{abcd}^2-4\mathcal R_{ab}^2-2\mathcal R_{ab}J^{ab}
+       -2|DH|^2+\tfrac1{12}L_{abcd}L^{acbd}.
+\]
+Keep just the pure five-plane profile for a moment. On the wall,
+$ds^2=K^{2/3}ds_4^2+K^{-1/3}ds_6^2$ with flat reference metrics,
+and $H=\pm K^{-1/3}*_4 dK$. The four directions here are tangent to
+the wall and transverse to the plane. Put $f=\log K$, $g_i=\partial_i f$
+and $P_{ij}=\partial_i\partial_j f$. Direct substitution gives
+\[
+ \sqrt{|\gamma|}\,O=\partial_i\!\left[e^{-f}
+ \left(-\tfrac23(g_i\,\mathrm{tr}\,P-P_{ij}g_j)
+                    +\tfrac{10}9 g_i|g|^2\right)\right].
+\]
+Its integral is zero at each endpoint for \emph{any} smooth positive
+periodic $K$ of this form. Restoring the nil twist and applied fluxes
+gives $S=-2.74\times10^{-9}$ for $O$. This test shows how much it can
+matter to combine terms before estimating them. Identifying the physical
+HW answer still requires matching the nonlinear boundary action, the
+three-form boundary condition and flux periods in the same variables
+(see Moss, arXiv:0810.1662). The comparison concerns this volume barrier.
+Stability in other directions requires the coupled analysis.
+

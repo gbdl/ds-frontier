@@ -1,0 +1,15 @@
+cut 2200 representatives 61415
+Minimum
+c 0 steps 6 max gradient 5.081274312235226e-62 a/M 4.763146687167179e-07
+c 1 steps 4 max gradient 1.671723693950409e-64 a/M 4.763146687167179e-07
+max coordinate shift 6.900401977052836e-33
+Saddle
+c 0 steps 6 max gradient 6.579487628604673e-66 a/M 3.522076048941467e-07
+c 1 steps 3 max gradient 5.269923362276497e-59 a/M 3.522076048941467e-07
+max coordinate shift 1.4854203792990134e-33
+B0 0.001022440334411834 U(min)/B, U(saddle)/B 1.065815337689375e-31 4.340957032578897e-33
+slope [-1.0224057673635862e-31 +/- 1.35e-48] finite unit change [-1.0224057673635862e-31 +/- 1.35e-48]
+Finite bulk fraction -1.0224057673635861e-31
+finite minus linear [4.630594302e-63 +/- 4.12e-74]
+Independent second order coefficient in B/B0 4.630594272545544e-63
+This last comparison measures nonlinearity with a fixed winding cutoff.

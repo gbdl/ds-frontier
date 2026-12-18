@@ -1,0 +1,9 @@
+contribution,value_ppm,long_bulk_force,long_wall_force,short_bulk_force,short_wall_force,bulk_cost,wall_cost,mixing_cost,long_short_bulk,long_short_wall,long_short_mixed
+Local HW terms,25,1.0,0.045,1.26,0.06,0.035,0.012,0.009,0.07,0.012,0.01
+OM5 tidal response,4,0.15,0.042,0.22,0.023,0.026,0.003,0.007,0.02,0.001,0.004
+Wall one loop,23,0.56,0.38,1.29,0.2,0.015,0.016,0.015,0.022,0.013,0.02
+Bulk one loop,90,1.44,0.056,1.3,0.031,0.02,0.007,0.008,0.018,0.006,0.005
+Higher loops,69,1.15,0.49,0.77,0.16,0.026,0.028,0.022,0.026,0.017,0.021
+Local and threshold terms,11,0.19,0.03,0.76,0.03,0.007,0.004,0.003,0.009,0.004,0.003
+Long-wavelength loops,7,0.17,0.11,0.19,0.012,0.002,0.022,0.004,0.003,0.002,0.006
+Normalization and other,1,0.014,0.012,0.016,0.013,0.002,0.002,0.002,0.002,0.002,0.002

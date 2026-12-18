@@ -1,0 +1,47 @@
+smooth bulk cut 1450 c = 2.35627676e+31 equivalent M ell_11 = 4.429522e-06
+  volume ratio at merger 1.69385579, E/E(m) 2.16097471
+  two lowest eigenvalues in solve coordinates [-2.25334993e-10  3.24930500e-01] b curvature 0.00564328347974552
+  gradient response to the rescaled coefficient and third derivative along null vector -0.007048538327927348 -7.259424949462841
+  null direction per unit log volume (seven log lengths, then the three shears) [ 3.32747428e-01  1.27639879e-01  1.21447644e-01  8.69966474e-02
+  7.78896637e-02  1.56952265e-01  9.63264731e-02 -4.50669101e-08
+ -3.37199354e-06  1.55457022e-04]
+  c/c_merge = 0.0000, B/B0 = 1
+  c/c_merge = 0.5000, B/B0 = 0.242547607
+  c/c_merge = 0.9900, B/B0 = 0.000520670829
+  c/c_merge = 0.9999, B/B0 = 5.18097035e-07
+smooth bulk cut 2200 c = 2.35658804e+31 equivalent M ell_11 = 4.429425e-06
+  volume ratio at merger 1.69391872, E/E(m) 2.16143748
+  two lowest eigenvalues in solve coordinates [-1.39919098e-10  3.24921248e-01] b curvature 0.0056431310615152955
+  gradient response to the rescaled coefficient and third derivative along null vector -0.00704814621006803 -7.259369772859665
+  null direction per unit log volume (seven log lengths, then the three shears) [ 3.32747535e-01  1.27639683e-01  1.21447623e-01  8.69963302e-02
+  7.78897647e-02  1.56952544e-01  9.63265198e-02 -4.50685320e-08
+ -3.37197875e-06  1.55456600e-04]
+  c/c_merge = 0.0000, B/B0 = 1
+  c/c_merge = 0.5000, B/B0 = 0.242537191
+  c/c_merge = 0.9900, B/B0 = 0.000520636132
+  c/c_merge = 0.9999, B/B0 = 5.18061717e-07
+wall winding cut 1450 c = 36912.4085 equivalent M ell_11 = 0.1113055
+  volume ratio at merger 1.55995657, E/E(m) 2.31986879
+  two lowest eigenvalues in solve coordinates [-3.29180890e-10  3.84885819e-01] b curvature 0.006668586050947731
+  gradient response to the rescaled coefficient and third derivative along null vector -0.011947830511944212 -7.088995693737644
+  null direction per unit log volume (seven log lengths, then the three shears) [ 3.31722279e-01  1.29361988e-01  1.21508044e-01  9.03424420e-02
+  7.68890961e-02  1.54560853e-01  9.56152975e-02 -4.64571884e-08
+ -3.39381673e-06  1.55534301e-04]
+  c/c_merge = 0.0000, B/B0 = 1
+  c/c_merge = 0.5000, B/B0 = 0.315925266
+  c/c_merge = 0.9900, B/B0 = 0.000803761127
+  c/c_merge = 0.9999, B/B0 = 8.02076289e-07
+wall winding cut 2200 c = 36916.7989 equivalent M ell_11 = 0.1113037
+  volume ratio at merger 1.56000192, E/E(m) 2.32038267
+  two lowest eigenvalues in solve coordinates [-4.52830833e-11  3.84881179e-01] b curvature 0.006668515126496365
+  gradient response to the rescaled coefficient and third derivative along null vector -0.01194765270111333 -7.088945633027896
+  null direction per unit log volume (seven log lengths, then the three shears) [ 3.31722278e-01  1.29361974e-01  1.21508027e-01  9.03424794e-02
+  7.68890930e-02  1.54560881e-01  9.56152667e-02 -4.64562219e-08
+ -3.39380625e-06  1.55533847e-04]
+  c/c_merge = 0.0000, B/B0 = 1
+  c/c_merge = 0.5000, B/B0 = 0.315921076
+  c/c_merge = 0.9900, B/B0 = 0.000803740826
+  c/c_merge = 0.9999, B/B0 = 8.02055665e-07
+Seventh-order phase term at the formal wall merger, p_n ell_11 = 0.10 -0.9450700510076075
+This extrapolation keeps only one insertion.
+Merger checks passed.

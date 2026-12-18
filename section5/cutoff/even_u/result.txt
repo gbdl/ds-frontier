@@ -1,0 +1,711 @@
+Winding representatives 1557006
+Finite-sum center gradient, Hessian error from identity, cubic norm 2.270796427788974e-07 3.926520182202708e-06 86.89402284443361
+Uniform field derivative bounds 0.0022202531504019905 0.008040659224714928 0.03170996165272969
+Uniform field derivative bounds 0.09572590577588874 0.09587313335795744 0.09694075067667245
+Uniform field derivative bounds 0.0015761519019435232 0.0037100297082915045 0.010048514977435245
+Uniform field derivative bounds 0.09566142285904666 0.09566142285904666 0.09566142285904666
+Winding value tail, full gradient, fourth derivative bound, homogeneous floor 4.08830998676189e-09 3.231549274678018e-07 936345.7218009488 0.9866222715510289
+Peak h derivative bounds, rms gradient 3.477278540983381 89.83011123054337 0.029910483285994945
+Slice rms bound on the fit residual 0.027358539529088136
+xy slice rms cap, bulk 0.04062595971853928
+Peak gradient cap in k units 77876.5271961257
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+threshold m= 1 [0.067813936858415874453708480232 +/- 6.50e-31]
+threshold m= 2 [0.067813936960929222496796448848 +/- 5.88e-31]
+squared amplitude cap 3.3668390685388188
+cutoff .01 cover and stationary derivative caps 334 167
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009111633212673031
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009111633212673031
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.2366774685637154e-06
+Even nonaxial profile and warp forces in joint units 5.209902389877752e-06 3.807588898062505e-11
+mean and joint profile displacement bounds 2.4526107830790784e-06 1.0035861535006998e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7940418861131707 0.12626167854872156 0.003654370396592225 0.12260730815212934
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 2.3947380880370915e-08 7.655311252816566e-05
+  odd-sector curvature bracket 0.016380050544914034 0.016381246535887038
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .068 peak bounds 0.3440186729606876 4592.516620684741
+  diagonals 0.6907037470452596 0.92 0.8134173195597514
+  absolute off-diagonals 0.04188094772664075 1.412774353622268e-05 5.980163189e-06
+  row floor, reversed warp 0.683151048710928 1.0316140009011663
+squared amplitude cap 3.4002667437454415
+cutoff .03 cover and stationary derivative caps 999 500
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009122147716840046
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009122147716840046
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.2639159828516304e-06
+Even nonaxial profile and warp forces in joint units 5.264504192503307e-06 3.850483859643664e-11
+mean and joint profile displacement bounds 2.452731908367792e-06 1.0041180423989019e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7940386112133728 0.12531352168603435 0.0036700100355140605 0.12164351165052029
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 2.4029800750542315e-08 7.664259359161266e-05
+  odd-sector curvature bracket 0.016380050359978134 0.016381246645868586
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .03 peak bounds 0.226980589516689 1515.0546485967925
+  diagonals 0.7542052860045659 0.92 0.8986945682288064
+  absolute off-diagonals 0.027679602432448398 1.406241556517452e-05 5.980163189e-06
+  row floor, reversed warp 0.7492088951511601 1.1321238946944052
+squared amplitude cap 3.4225712682948193
+cutoff .062 cover and stationary derivative caps 2064 1032
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009139012113783524
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009139012113783524
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.27877979731236e-06
+Even nonaxial profile and warp forces in joint units 5.294299909511547e-06 3.8738912578410514e-11
+mean and joint profile displacement bounds 2.452871065769589e-06 1.0044140169786387e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7940367888645804 0.12381098179386016 0.0036930453924188546 0.1201179364014413
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 2.4075051642586946e-08 7.669188726515971e-05
+  odd-sector curvature bracket 0.01638005024154192 0.016381246722784307
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .062 peak bounds 0.323159358279886 4046.52751903875
+  diagonals 0.7023400176705076 0.92 0.8285508973430523
+  absolute off-diagonals 0.03934988841957322 1.4116100345686294e-05 5.980163189e-06
+  row floor, reversed warp 0.6952429216546387 1.0496831283933583
+  |u,v,z labels| 0 0 2 cover / all-even 1033998 258994
+squared amplitude cap 3.428523620102421
+cutoff .0675 cover and stationary derivative caps 2466 1234
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009145385953156454
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009145385953156454
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.2810287745033267e-06
+Even nonaxial profile and warp forces in joint units 5.298808165996925e-06 3.877432926420466e-11
+mean and joint profile displacement bounds 2.4531296905163693e-06 1.0059261046888402e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7940274787703987 0.12320332684427283 0.003706989538572127 0.11949633730570071
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 2.5281591388306055e-08 7.705781403828318e-05
+  odd-sector curvature bracket 0.01638004866915399 0.016381247988173298
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .0675 peak bounds 0.3423712200795708 4547.702453592498
+  diagonals 0.6916277971820309 0.92 0.8146566871898513
+  absolute off-diagonals 0.04168104657880757 1.4126823965849057e-05 5.980163189e-06
+  row floor, reversed warp 0.6841110819738797 1.0330435413443408
+  |u,v,z labels| 0 0 2 cover / all-even 1126910 280854
+squared amplitude cap 3.4289575531367325
+cutoff u1- cover and stationary derivative caps 2495 1247
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009145845929657917
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009145845929657917
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.2810287745033267e-06
+Even nonaxial profile and warp forces in joint units 5.298808165996925e-06 3.877432926420466e-11
+mean and joint profile displacement bounds 2.4531327004104932e-06 1.0059262504495259e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7940274778729338 0.1231667276531297 0.0037075289321115007 0.1194591987210182
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 2.5281595044669286e-08 7.705781979756228e-05
+  odd-sector curvature bracket 0.01638004866845256 0.016381247988861848
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .068 peak bounds 0.3440186729606876 4592.516620684741
+  diagonals 0.6907037470452596 0.92 0.8134173195597514
+  absolute off-diagonals 0.04188094772664075 1.412774353622268e-05 5.980163189e-06
+  row floor, reversed warp 0.683151048710928 1.0316140009011663
+  |u,v,z labels| 0 0 2 cover / all-even 1126910 280854
+  |u,v,z labels| 2 0 0 cover / all-even 2 0
+squared amplitude cap 3.4289575652691227
+cutoff u1+ cover and stationary derivative caps 2495 1247
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009145845929657917
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009145845929657917
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.2810287745033267e-06
+Even nonaxial profile and warp forces in joint units 5.298808165996925e-06 3.877432926420466e-11
+mean and joint profile displacement bounds 2.4531327004104932e-06 1.0059262504495259e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7940274778729338 0.1231667276531297 0.0037075289321115007 0.1194591987210182
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 2.5281595044669286e-08 7.705781979756228e-05
+  odd-sector curvature bracket 0.01638004866845256 0.016381247988861848
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .068 peak bounds 0.3440186729606876 4592.516620684741
+  diagonals 0.6907037470452596 0.92 0.8134173195597514
+  absolute off-diagonals 0.04188094772664075 1.412774353622268e-05 5.980163189e-06
+  row floor, reversed warp 0.683151048710928 1.0316140009011663
+  |u,v,z labels| 0 0 2 cover / all-even 1126910 280854
+  |u,v,z labels| 2 0 0 cover / all-even 2 0
+squared amplitude cap 3.4289575652691227
+cutoff u2- cover and stationary derivative caps 2495 1247
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009145845929657917
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009145845929657917
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.2810287745033267e-06
+Even nonaxial profile and warp forces in joint units 5.298808165996925e-06 3.877432926420466e-11
+mean and joint profile displacement bounds 2.4531327004104932e-06 1.0059262504495259e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7940274778729338 0.1231667276531297 0.0037075289321115007 0.1194591987210182
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 2.5281595044669286e-08 7.705781979756228e-05
+  odd-sector curvature bracket 0.01638004866845256 0.016381247988861848
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .068 peak bounds 0.3440186729606876 4592.516620684741
+  diagonals 0.6907037470452596 0.92 0.8134173195597514
+  absolute off-diagonals 0.04188094772664075 1.412774353622268e-05 5.980163189e-06
+  row floor, reversed warp 0.683151048710928 1.0316140009011663
+  |u,v,z labels| 0 0 2 cover / all-even 1126910 280854
+  |u,v,z labels| 2 0 0 cover / all-even 4 2
+squared amplitude cap 3.4289575713353178
+cutoff u2+ cover and stationary derivative caps 2495 1247
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009145845929657917
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009145845929657917
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.2810287745033267e-06
+Even nonaxial profile and warp forces in joint units 5.298808165996925e-06 3.877432926420466e-11
+mean and joint profile displacement bounds 2.4535716208896168e-06 1.0087543742775082e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7940100647962859 0.12309204638521587 0.0037179862057699835 0.11937406017944588
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 2.831539306586584e-08 7.779613644979166e-05
+  odd-sector curvature bracket 0.016380044911134775 0.016381251122534843
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .068 peak bounds 0.3440186729606876 4592.516620684741
+  diagonals 0.6907037470452596 0.92 0.8134173195597514
+  absolute off-diagonals 0.04188094772664075 1.412774353622268e-05 5.980163189e-06
+  row floor, reversed warp 0.683151048710928 1.0316140009011663
+  |u,v,z labels| 0 0 2 cover / all-even 1184194 296546
+  |u,v,z labels| 2 0 0 cover / all-even 56086 14396
+squared amplitude cap 3.4293830501084797
+cutoff .068 cover and stationary derivative caps 2523 1262
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009146290066884953
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009146290066884953
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.2810287745033267e-06
+Even nonaxial profile and warp forces in joint units 5.298808165996925e-06 3.877432926420466e-11
+mean and joint profile displacement bounds 2.453610836240493e-06 1.0090676501536182e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7940081359214649 0.12304141658919349 0.0037197684484309482 0.11932164814076253
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 2.8403606549124383e-08 7.785791746942755e-05
+  odd-sector curvature bracket 0.016380044761534884 0.016381251219671655
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .068 peak bounds 0.3440186729606876 4592.516620684741
+  diagonals 0.6907037470452596 0.92 0.8134173195597514
+  absolute off-diagonals 0.04188094772664075 1.412774353622268e-05 5.980163189e-06
+  row floor, reversed warp 0.683151048710928 1.0316140009011663
+  |u,v,z labels| 0 0 2 cover / all-even 3401846 849450
+  |u,v,z labels| 2 0 0 cover / all-even 2275486 568924
+squared amplitude cap 3.444514009827834
+cutoff .075 cover and stationary derivative caps 3451 1726
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009161022263927147
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009161022263927147
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.2837270594477834e-06
+Even nonaxial profile and warp forces in joint units 5.3042170961759865e-06 3.88168216071438e-11
+mean and joint profile displacement bounds 2.453806401547221e-06 1.0099528848165001e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7940026854320331 0.12170660259794723 0.0037423873658123056 0.11796421523213492
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 2.8631195348456152e-08 7.802717853664848e-05
+  odd-sector curvature bracket 0.016380044345257357 0.016381251491760725
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .075 peak bounds 0.3690572562675488 5209.767661585587
+  diagonals 0.67655358897225 0.92 0.7962459038171227
+  absolute off-diagonals 0.044919117498006485 1.4141719498552414e-05 5.980163189e-06
+  row floor, reversed warp 0.6684540061031103 1.0098355135940282
+  |u,v,z labels| 0 0 2 cover / all-even 6946226 1735070
+  |u,v,z labels| 2 0 0 cover / all-even 5821066 1454348
+squared amplitude cap 3.4638411322247054
+cutoff .085 cover and stationary derivative caps 4558 2278
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.000917862715461325
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.000917862715461325
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.2868394956088245e-06
+Even nonaxial profile and warp forces in joint units 5.3104562259300356e-06 3.886583596532078e-11
+mean and joint profile displacement bounds 2.453970164629609e-06 1.010403249103537e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7939999124884399 0.12013329583707205 0.003767161154566901 0.11636613468250516
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 2.8736943722695965e-08 7.811074817071772e-05
+  odd-sector curvature bracket 0.01638004413075305 0.016381251634772873
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .085 peak bounds 0.43969978999056275 6471.702312322177
+  diagonals 0.635557691266635 0.92 0.760303735557854
+  absolute off-diagonals 0.0534908488894999 1.4181150538962725e-05 5.980163189e-06
+  row floor, reversed warp 0.6227953941517284 0.9478666852015404
+  |u,v,z labels| 0 0 2 cover / all-even 10937134 2735418
+  |u,v,z labels| 2 0 0 cover / all-even 9808994 2450908
+  |u,v,z labels| 2 0 2 cover / all-even 1491484 372680
+squared amplitude cap 3.4833786375426548
+cutoff .095 cover and stationary derivative caps 5678 2839
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009196473144597656
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009196473144597656
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.2903417817618678e-06
+Even nonaxial profile and warp forces in joint units 5.317476841490977e-06 3.89209896452877e-11
+mean and joint profile displacement bounds 2.454346788524464e-06 1.0121673450806553e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7939890507510011 0.1184925946738281 0.003797365649949886 0.11469522902387821
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 3.023494681950632e-08 7.854967475105724e-05
+  odd-sector curvature bracket 0.016380042171639745 0.016381253218475552
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .095 peak bounds 0.4700762112146637 7977.458419715567
+  diagonals 0.6174420694211895 0.92 0.7197346809530454
+  absolute off-diagonals 0.05717670937107301 1.4198105959864028e-05 5.980163189e-06
+  row floor, reversed warp 0.6023183914763222 0.9209820110413286
+  |u,v,z labels| 0 0 2 cover / all-even 13098730 3274310
+  |u,v,z labels| 2 0 0 cover / all-even 11967626 2993684
+  |u,v,z labels| 2 0 2 cover / all-even 5810724 1450480
+squared amplitude cap 3.4976380604818305
+cutoff .10 cover and stationary derivative caps 6478 3239
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009209241438069746
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009209241438069746
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.291809298127778e-06
+Even nonaxial profile and warp forces in joint units 5.320418596614412e-06 3.894409995793915e-11
+mean and joint profile displacement bounds 2.4544498086247893e-06 1.0123536726514217e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7939879035111811 0.11735363894511398 0.0038149509131093326 0.11353868803200465
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 3.027659208555336e-08 7.858392999114005e-05
+  odd-sector curvature bracket 0.016380042076958746 0.016381253283562717
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .10 peak bounds 0.4998818773096164 8853.491177356806
+  diagonals 0.599381969538675 0.92 0.6956104931907184
+  absolute off-diagonals 0.060793314697153565 1.4214742798356465e-05 5.980163189e-06
+  row floor, reversed warp 0.5822261396647636 0.8944633816292589
+  |u,v,z labels| 0 0 2 cover / all-even 14448346 3612810
+  |u,v,z labels| 0 2 0 cover / all-even 235098 59244
+  |u,v,z labels| 2 0 0 cover / all-even 13320062 3329612
+  |u,v,z labels| 2 0 2 cover / all-even 8509332 2124824
+squared amplitude cap 3.506173410574936
+cutoff .103 cover and stationary derivative caps 6948 3474
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009216751032536866
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009216751032536866
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.292778182415933e-06
+Even nonaxial profile and warp forces in joint units 5.322360803451012e-06 3.895935785852715e-11
+mean and joint profile displacement bounds 2.4548952380087476e-06 1.014979322302454e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7939717370908245 0.11660218398233403 0.0038348549249256855 0.11276732905740834
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 3.272595292864171e-08 7.925183163538206e-05
+  odd-sector curvature bracket 0.016380038951053357 0.016381255834279615
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .103 peak bounds 0.5171793661155987 9456.602262860342
+  diagonals 0.5887715403419667 0.92 0.6791405409060277
+  absolute off-diagonals 0.06289218374924054 1.4224397859467097e-05 5.980163189e-06
+  row floor, reversed warp 0.5705657560420582 0.8790103160070193
+  |u,v,z labels| 0 0 2 cover / all-even 17747058 4434598
+  |u,v,z labels| 0 2 0 cover / all-even 3538986 883680
+  |u,v,z labels| 2 0 0 cover / all-even 16623586 4155228
+  |u,v,z labels| 2 0 2 cover / all-even 15112284 3781680
+squared amplitude cap 3.528509947645139
+cutoff .11 cover and stationary derivative caps 8151 4076
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009236000121800432
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009236000121800432
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.2951711485619598e-06
+Even nonaxial profile and warp forces in joint units 5.327157697430393e-06 3.8997042069131975e-11
+mean and joint profile displacement bounds 2.455106117304875e-06 1.0157564004858205e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7939669525330075 0.11486561498222425 0.003863423300006422 0.11100219168221782
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 3.291171714894733e-08 7.9398683273395e-05
+  odd-sector curvature bracket 0.016380038589857343 0.016381256068028757
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .11 peak bounds 0.5768824964509828 10791.339055549508
+  diagonals 0.5514190672190783 0.92 0.6417702620378941
+  absolute off-diagonals 0.07013653314464613 1.4257722776069143e-05 5.980163189e-06
+  row floor, reversed warp 0.530319370512027 0.8253168021480187
+  |u,v,z labels| 0 0 2 cover / all-even 22846002 5709518
+  |u,v,z labels| 0 2 0 cover / all-even 8637570 2159216
+  |u,v,z labels| 2 0 0 cover / all-even 21722210 5431536
+  |u,v,z labels| 2 0 2 cover / all-even 25314556 6326120
+squared amplitude cap 3.5581070691245698
+cutoff .12 cover and stationary derivative caps 9720 4860
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009261165451840723
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009261165451840723
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.2984615277417993e-06
+Even nonaxial profile and warp forces in joint units 5.333753528342528e-06 3.904885865759006e-11
+mean and joint profile displacement bounds 2.455333129877607e-06 1.0163534313562674e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7939632765467564 0.112615265241622 0.003899237814949025 0.10871602742667298
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 3.304346686385302e-08 7.950848522064484e-05
+  odd-sector curvature bracket 0.016380038310802723 0.01638125625143447
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .12 peak bounds 0.6494742283225798 12574.718180538517
+  diagonals 0.5044779212950913 0.92 0.5921473959944168
+  absolute off-diagonals 0.07894477931099123 1.4298241814133471e-05 5.980163189e-06
+  row floor, reversed warp 0.48138466958788767 0.7592873013992397
+  |u,v,z labels| 0 0 2 cover / all-even 25563810 6389698
+  |u,v,z labels| 0 2 0 cover / all-even 11352470 2837740
+  |u,v,z labels| 0 2 2 cover / all-even 4576084 1143344
+  |u,v,z labels| 2 0 0 cover / all-even 24437190 6109936
+  |u,v,z labels| 2 0 2 cover / all-even 30740628 7681744
+  |u,v,z labels| 2 2 0 cover / all-even 2320172 580400
+squared amplitude cap 3.5783181579942056
+cutoff .125 cover and stationary derivative caps 10785 5392
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009278285721833221
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009278285721833221
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.2998535697988302e-06
+Even nonaxial profile and warp forces in joint units 5.336543989115867e-06 3.9070780407772375e-11
+mean and joint profile displacement bounds 2.4563255618034806e-06 1.0221578376884867e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7939275381638192 0.11088154897944576 0.003944614308795123 0.10693693467065064
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 3.823901957455927e-08 8.099319037945888e-05
+  odd-sector curvature bracket 0.016380031589165886 0.016381261672811946
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .125 peak bounds 0.6887575043390595 13428.007527386153
+  diagonals 0.4783776311482601 0.92 0.5682088503117444
+  absolute off-diagonals 0.08371139331030564 1.4320168836883373e-05 5.980163189e-06
+  row floor, reversed warp 0.45490348070280756 0.7232143923951379
+  |u,v,z labels| 0 0 2 cover / all-even 26963362 6740290
+  |u,v,z labels| 0 2 0 cover / all-even 12745918 3188504
+  |u,v,z labels| 0 2 2 cover / all-even 7370012 1844904
+  |u,v,z labels| 2 0 0 cover / all-even 25835950 6459156
+  |u,v,z labels| 2 0 2 cover / all-even 33541044 8388112
+  |u,v,z labels| 2 2 0 cover / all-even 5115084 1276488
+squared amplitude cap 3.5899371041463106
+cutoff .1275 cover and stationary derivative caps 11384 5692
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009287928598622218
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009287928598622218
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.3003154278340665e-06
+Even nonaxial profile and warp forces in joint units 5.3374698208633124e-06 3.907805370559912e-11
+mean and joint profile displacement bounds 2.45643740334322e-06 1.0226066435399712e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.793924774815689 0.1100059803158502 0.00395935992095391 0.10604662039489629
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 3.834235337035653e-08 8.107797506584036e-05
+  odd-sector curvature bracket 0.01638003138523658 0.016381261801594934
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .1275 peak bounds 0.7078545903136527 13847.152468154432
+  diagonals 0.46551224179363787 0.92 0.5564585445540814
+  absolute off-diagonals 0.08602862462559666 1.4330828391815759e-05 5.980163189e-06
+  row floor, reversed warp 0.44202997339563527 0.7055915297100464
+  |u,v,z labels| 0 0 2 cover / all-even 28387902 7097762
+  |u,v,z labels| 0 0 4 cover / all-even 1196354 299854
+  |u,v,z labels| 0 2 0 cover / all-even 14178014 3545184
+  |u,v,z labels| 0 2 2 cover / all-even 10227572 2557440
+  |u,v,z labels| 2 0 0 cover / all-even 27260886 6814516
+  |u,v,z labels| 2 0 2 cover / all-even 36397244 9097800
+  |u,v,z labels| 2 2 0 cover / all-even 7965988 1994384
+squared amplitude cap 3.6023530058297495
+cutoff .13 cover and stationary derivative caps 12015 6008
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.000929809731162074
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.000929809731162074
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.301236093174295e-06
+Even nonaxial profile and warp forces in joint units 5.3393153689229454e-06 3.909255225863353e-11
+mean and joint profile displacement bounds 2.4566516662953476e-06 1.0236839126602053e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7939181419484944 0.10905888256909689 0.00397729516503147 0.10508158740406542
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 3.899243949026203e-08 8.132937512143628e-05
+  odd-sector curvature bracket 0.016380030463468236 0.016381262500435916
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .13 peak bounds 0.7266292603343868 14366.280055738862
+  diagonals 0.45275114333874483 0.92 0.5421150035885683
+  absolute off-diagonals 0.08830673414262871 1.4341307981565193e-05 5.980163189e-06
+  row floor, reversed warp 0.4293738094121238 0.6882110549660364
+  |u,v,z labels| 0 0 2 cover / all-even 34369814 8591146
+  |u,v,z labels| 0 0 4 cover / all-even 7175586 1795766
+  |u,v,z labels| 0 2 0 cover / all-even 20159446 5041492
+  |u,v,z labels| 0 2 2 cover / all-even 22194444 5548800
+  |u,v,z labels| 2 0 0 cover / all-even 33246078 8310732
+  |u,v,z labels| 2 0 2 cover / all-even 48360804 12086992
+  |u,v,z labels| 2 2 0 cover / all-even 19940340 4983880
+  |u,v,z labels| 2 2 2 cover / all-even 3618600 901744
+  |u,v,z labels| 4 0 0 cover / all-even 2669966 666374
+squared amplitude cap 3.655016646320664
+cutoff .14 cover and stationary derivative caps 14611 7305
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009340047854257676
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009340047854257676
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.304429184433118e-06
+Even nonaxial profile and warp forces in joint units 5.345716178337025e-06 3.914283676586641e-11
+mean and joint profile displacement bounds 2.457686024324845e-06 1.0289652614251615e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7938856240898566 0.10511435010267946 0.004054937361641671 0.10105941274103779
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 4.2857557670758456e-08 8.261959344874714e-05
+  odd-sector curvature bracket 0.016380025208208866 0.01638126660091902
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .14 peak bounds 0.8056017115667029 16480.374344505537
+  diagonals 0.39784788515273123 0.92 0.4835943035412714
+  absolute off-diagonals 0.09788921375675808 1.4385388590678854e-05 5.980163189e-06
+  row floor, reversed warp 0.3761378115558496 0.614504432476468
+  |u,v,z labels| 0 0 2 cover / all-even 40796110 10201222
+  |u,v,z labels| 0 0 4 cover / all-even 13607838 3401846
+  |u,v,z labels| 0 2 0 cover / all-even 26588274 6646592
+  |u,v,z labels| 0 2 2 cover / all-even 35046428 8760848
+  |u,v,z labels| 2 0 0 cover / all-even 39672670 9918496
+  |u,v,z labels| 2 0 2 cover / all-even 61208036 15306552
+  |u,v,z labels| 2 0 4 cover / all-even 6828940 1704888
+  |u,v,z labels| 2 2 0 cover / all-even 32793952 8199552
+  |u,v,z labels| 2 2 2 cover / all-even 29319480 7335920
+  |u,v,z labels| 4 0 0 cover / all-even 9098846 2275486
+  |u,v,z labels| 4 0 2 cover / all-even 66916 16948
+squared amplitude cap 3.7255495514752166
+cutoff .15 cover and stationary derivative caps 17888 8945
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009393268245755736
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009393268245755736
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.3071343424218243e-06
+Even nonaxial profile and warp forces in joint units 5.351138886088594e-06 3.918543734487377e-11
+mean and joint profile displacement bounds 2.458472533832237e-06 1.0321679960122564e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7938659044926113 0.10023840728535077 0.004140643250184596 0.09609776403516618
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 4.485601263461925e-08 8.3373883603466e-05
+  odd-sector curvature bracket 0.01638002234665306 0.01638126877834176
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .15 peak bounds 0.894757272979652 18926.055436060986
+  diagonals 0.33348469989826696 0.92 0.4159895921186505
+  absolute off-diagonals 0.10870730710949732 1.4435153178096714e-05 5.980163189e-06
+  row floor, reversed warp 0.31390294946537933 0.5301312978190409
+  |u,v,z labels| 0 0 2 cover / all-even 47669434 11917378
+  |u,v,z labels| 0 0 4 cover / all-even 20476102 5120622
+  |u,v,z labels| 0 2 0 cover / all-even 33452342 8365516
+  |u,v,z labels| 0 2 2 cover / all-even 48787668 12196904
+  |u,v,z labels| 2 0 0 cover / all-even 46535522 11636604
+  |u,v,z labels| 2 0 2 cover / all-even 74957460 18738128
+  |u,v,z labels| 2 0 4 cover / all-even 20567500 5138624
+  |u,v,z labels| 2 2 0 cover / all-even 46519192 11624920
+  |u,v,z labels| 2 2 2 cover / all-even 56809896 14206496
+  |u,v,z labels| 4 0 0 cover / all-even 15964818 3989258
+  |u,v,z labels| 4 0 2 cover / all-even 13808180 3450020
+squared amplitude cap 3.803345334218371
+cutoff .16 cover and stationary derivative caps 21306 10653
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009449093770448823
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009449093770448823
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.3102588554634885e-06
+Even nonaxial profile and warp forces in joint units 5.357402224925603e-06 3.923464188865517e-11
+mean and joint profile displacement bounds 2.458925541752445e-06 1.0331108565443374e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7938600991942184 0.09525519876115711 0.004221384723079089 0.09103381403807802
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 4.5039400991591156e-08 8.354243920091256e-05
+  odd-sector curvature bracket 0.01638002190554825 0.01638126906481065
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .16 peak bounds 0.9904355368505493 21591.060329913023
+  diagonals 0.2616042381613513 0.92 0.3423855255579622
+  absolute off-diagonals 0.1203168620714052 1.4488558588268924e-05 5.980163189e-06
+  row floor, reversed warp 0.23993271442991007 0.4382139491319804
+  |u,v,z labels| 0 0 2 cover / all-even 54981998 13743954
+  |u,v,z labels| 0 0 4 cover / all-even 27790218 6946226
+  |u,v,z labels| 0 2 0 cover / all-even 40768278 10190044
+  |u,v,z labels| 0 2 2 cover / all-even 63411668 15856144
+  |u,v,z labels| 0 2 4 cover / all-even 9029204 2258792
+  |u,v,z labels| 2 0 0 cover / all-even 53855642 13463016
+  |u,v,z labels| 2 0 2 cover / all-even 89583468 22395016
+  |u,v,z labels| 2 0 4 cover / all-even 35199500 8798272
+  |u,v,z labels| 2 2 0 cover / all-even 61152784 15284040
+  |u,v,z labels| 2 2 2 cover / all-even 86047336 21519952
+  |u,v,z labels| 4 0 0 cover / all-even 23276426 5821066
+  |u,v,z labels| 4 0 2 cover / all-even 28434740 7106388
+  |u,v,z labels| 4 2 0 cover / all-even 8164 2568
+squared amplitude cap 3.8809525570423733
+cutoff .17 cover and stationary derivative caps 24609 12305
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009503346811143319
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009503346811143319
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.3129135781139783e-06
+Even nonaxial profile and warp forces in joint units 5.362723830966794e-06 3.9276448216598656e-11
+mean and joint profile displacement bounds 2.4599773807203764e-06 1.0378094710120777e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7938311692962217 0.09020963492934805 0.004316360199001296 0.08589327473034676
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 4.8864516178730965e-08 8.473678730950728e-05
+  odd-sector curvature bracket 0.016380016743449684 0.016381273129268504
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .17 peak bounds 1.0803537697291632 24221.381847437995
+  diagonals 0.19140090453966965 0.92 0.2699334441310904
+  absolute off-diagonals 0.13122749761649086 1.4538748881388398e-05 5.980163189e-06
+  row floor, reversed warp 0.1677654162198199 0.3505360611771691
+  |u,v,z labels| 0 0 2 cover / all-even 62736402 15681942
+  |u,v,z labels| 0 0 4 cover / all-even 35541930 8887874
+  |u,v,z labels| 0 2 0 cover / all-even 48519722 12127088
+  |u,v,z labels| 0 2 2 cover / all-even 78917748 19734104
+  |u,v,z labels| 0 2 4 cover / all-even 24534164 6136632
+  |u,v,z labels| 2 0 0 cover / all-even 61609202 15400144
+  |u,v,z labels| 2 0 2 cover / all-even 105083732 26276184
+  |u,v,z labels| 2 0 4 cover / all-even 50700060 12679808
+  |u,v,z labels| 2 2 0 cover / all-even 76672572 19168900
+  |u,v,z labels| 2 2 2 cover / all-even 117088936 29276048
+  |u,v,z labels| 2 2 4 cover / all-even 8319112 2078176
+  |u,v,z labels| 4 0 0 cover / all-even 31032114 7755546
+  |u,v,z labels| 4 0 2 cover / all-even 43947732 10987260
+  |u,v,z labels| 4 2 0 cover / all-even 15514216 3882244
+squared amplitude cap 3.967611456615414
+cutoff .18 cover and stationary derivative caps 28216 14109
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009562936491285946
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009562936491285946
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.3159869322654787e-06
+Even nonaxial profile and warp forces in joint units 5.368884617675088e-06 3.9324847114886733e-11
+mean and joint profile displacement bounds 2.460878716280279e-06 1.0419022491792794e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7938059696005001 0.08471498720912653 0.004417423409571448 0.08029756379955508
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 5.0822820802610007e-08 8.56299544044275e-05
+  odd-sector curvature bracket 0.016380013748576103 0.016381275292669216
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .18 peak bounds 1.1676616646060995 27103.494644305327
+  diagonals 0.12077834854009324 0.92 0.19102799427778094
+  absolute off-diagonals 0.14182139599188331 1.4587482143767266e-05 5.980163189e-06
+  row floor, reversed warp 0.09523590977941047 0.26420355969034204
+  |u,v,z labels| 0 0 2 cover / all-even 65145578 16283506
+  |u,v,z labels| 0 0 4 cover / all-even 37960546 9491222
+  |u,v,z labels| 0 2 0 cover / all-even 50936966 12736560
+  |u,v,z labels| 0 2 2 cover / all-even 83748204 20934944
+  |u,v,z labels| 0 2 4 cover / all-even 29369420 7342640
+  |u,v,z labels| 2 0 0 cover / all-even 64017438 16001380
+  |u,v,z labels| 2 0 2 cover / all-even 109921628 27477632
+  |u,v,z labels| 2 0 4 cover / all-even 55538052 13882160
+  |u,v,z labels| 2 2 0 cover / all-even 81494728 20369960
+  |u,v,z labels| 2 2 2 cover / all-even 126739040 31690376
+  |u,v,z labels| 2 2 4 cover / all-even 17973384 4494912
+  |u,v,z labels| 4 0 0 cover / all-even 33446290 8359174
+  |u,v,z labels| 4 0 2 cover / all-even 48774652 12193508
+  |u,v,z labels| 4 2 0 cover / all-even 20351676 5088476
+  |u,v,z labels| 4 2 2 cover / all-even 4443664 1113232
+squared amplitude cap 3.9975941732084816
+cutoff .183 cover and stationary derivative caps 29445 14722
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009583322134915599
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009583322134915599
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.3168607568915697e-06
+Even nonaxial profile and warp forces in joint units 5.370636269738737e-06 3.933860802466641e-11
+mean and joint profile displacement bounds 2.4612912687566267e-06 1.0437795281756456e-07
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7937944109824757 0.08280730282916868 0.00445426174113753 0.07835304108803115
+PASS extra wall inequality including the twist-4 magnetic projection.
+  beta curvature error, beta-chi mixed norm 5.227406253348303e-08 8.610991599261008e-05
+  odd-sector curvature bracket 0.016380011753286888 0.016381276837785973
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+new .183 peak bounds 1.1950899781724658 27939.277177444234
+  diagonals 0.09809207315125379 0.92 0.16805554254805194
+  absolute off-diagonals 0.14514953449459322 1.4602791998660958e-05 5.980163189e-06
+  row floor, reversed warp 0.07195055415022836 0.23683762778644749
+Diagnostic only at .184
+  |u,v,z labels| 0 0 2 cover / all-even 65965730 16490954
+  |u,v,z labels| 0 0 4 cover / all-even 38773874 9693742
+  |u,v,z labels| 0 2 0 cover / all-even 51754106 12939192
+  |u,v,z labels| 0 2 2 cover / all-even 85369116 21337296
+  |u,v,z labels| 0 2 4 cover / all-even 30994964 7749136
+  |u,v,z labels| 2 0 0 cover / all-even 64838578 16208860
+  |u,v,z labels| 2 0 2 cover / all-even 111530900 27888864
+  |u,v,z labels| 2 0 4 cover / all-even 57162140 14287152
+  |u,v,z labels| 2 2 0 cover / all-even 83125520 20779228
+  |u,v,z labels| 2 2 2 cover / all-even 129992056 32503776
+  |u,v,z labels| 2 2 4 cover / all-even 21225528 5303264
+  |u,v,z labels| 4 0 0 cover / all-even 34260402 8562794
+  |u,v,z labels| 4 0 2 cover / all-even 50401220 12602660
+  |u,v,z labels| 4 2 0 cover / all-even 21972184 5489720
+  |u,v,z labels| 4 2 2 cover / all-even 7688936 1917664
+squared amplitude cap 4.008199662619671
+new .184 peak bounds 1.2038508494128173 28215.34623738889
+  diagonals 0.09079550615565044 0.92 0.16048031856249442
+  absolute off-diagonals 0.14621257443767058 1.4607682115842518e-05 5.980163189e-06
+  row floor, reversed warp 0.06446263507475389 0.22807209545720294
+cut     means    profiles    least positive curvature lower/upper    other sectors    minus warp
+.01 2.4526107830790784e-06 1.0035861535006998e-07 0.016380050544914034 0.016381246535887038 0.683151048710928 1.0316140009011663
+.03 2.452731908367792e-06 1.0041180423989019e-07 0.016380050359978134 0.016381246645868586 0.7492088951511601 1.1321238946944052
+.062 2.452871065769589e-06 1.0044140169786387e-07 0.01638005024154192 0.016381246722784307 0.6952429216546387 1.0496831283933583
+.0675 2.4531296905163693e-06 1.0059261046888402e-07 0.01638004866915399 0.016381247988173298 0.6841110819738797 1.0330435413443408
+u1- 2.4531327004104932e-06 1.0059262504495259e-07 0.01638004866845256 0.016381247988861848 0.683151048710928 1.0316140009011663
+u1+ 2.4531327004104932e-06 1.0059262504495259e-07 0.01638004866845256 0.016381247988861848 0.683151048710928 1.0316140009011663
+u2- 2.4531327004104932e-06 1.0059262504495259e-07 0.01638004866845256 0.016381247988861848 0.683151048710928 1.0316140009011663
+u2+ 2.4535716208896168e-06 1.0087543742775082e-07 0.016380044911134775 0.016381251122534843 0.683151048710928 1.0316140009011663
+.068 2.453610836240493e-06 1.0090676501536182e-07 0.016380044761534884 0.016381251219671655 0.683151048710928 1.0316140009011663
+.075 2.453806401547221e-06 1.0099528848165001e-07 0.016380044345257357 0.016381251491760725 0.6684540061031103 1.0098355135940282
+.085 2.453970164629609e-06 1.010403249103537e-07 0.01638004413075305 0.016381251634772873 0.6227953941517284 0.9478666852015404
+.095 2.454346788524464e-06 1.0121673450806553e-07 0.016380042171639745 0.016381253218475552 0.6023183914763222 0.9209820110413286
+.10 2.4544498086247893e-06 1.0123536726514217e-07 0.016380042076958746 0.016381253283562717 0.5822261396647636 0.8944633816292589
+.103 2.4548952380087476e-06 1.014979322302454e-07 0.016380038951053357 0.016381255834279615 0.5705657560420582 0.8790103160070193
+.11 2.455106117304875e-06 1.0157564004858205e-07 0.016380038589857343 0.016381256068028757 0.530319370512027 0.8253168021480187
+.12 2.455333129877607e-06 1.0163534313562674e-07 0.016380038310802723 0.01638125625143447 0.48138466958788767 0.7592873013992397
+.125 2.4563255618034806e-06 1.0221578376884867e-07 0.016380031589165886 0.016381261672811946 0.45490348070280756 0.7232143923951379
+.1275 2.45643740334322e-06 1.0226066435399712e-07 0.01638003138523658 0.016381261801594934 0.44202997339563527 0.7055915297100464
+.13 2.4566516662953476e-06 1.0236839126602053e-07 0.016380030463468236 0.016381262500435916 0.4293738094121238 0.6882110549660364
+.14 2.457686024324845e-06 1.0289652614251615e-07 0.016380025208208866 0.01638126660091902 0.3761378115558496 0.614504432476468
+.15 2.458472533832237e-06 1.0321679960122564e-07 0.01638002234665306 0.01638126877834176 0.31390294946537933 0.5301312978190409
+.16 2.458925541752445e-06 1.0331108565443374e-07 0.01638002190554825 0.01638126906481065 0.23993271442991007 0.4382139491319804
+.17 2.4599773807203764e-06 1.0378094710120777e-07 0.016380016743449684 0.016381273129268504 0.1677654162198199 0.3505360611771691
+.18 2.460878716280279e-06 1.0419022491792794e-07 0.016380013748576103 0.016381275292669216 0.09523590977941047 0.26420355969034204
+.183 2.4612912687566267e-06 1.0437795281756456e-07 0.016380011753286888 0.016381276837785973 0.07195055415022836 0.23683762778644749
+PASS. See Reader.md for units, variational spaces and analytic inequalities.

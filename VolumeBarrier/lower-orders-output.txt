@@ -1,0 +1,24 @@
+At fixed flux, B0 is the original barrier. Negative slopes lower it.
+Simple estimates with ell_11=1. The energy unit in the solver is M4^2 D_ref.
+B0/M4^2=2.64146e-20, a=3.57236e-07, leading normal flux=3.57428e-07, Z=196.492
+Bulk a^8 / (4 M^6) in barrier units: 1.4105e-32
+Wall H^4 / (Z M^3) in barrier units: 2.5157e-08
+Shortest translation L=186.820, 2*pi/L=0.03363, (k/0.50)^7=6.230e-09
+|V_Cas(m)|/B0=976.41, rough winding correction / B0=6.083e-06
+Wall integrals: recomputing and comparing with saved endpoints
+Q0 energy / B0, minimum then saddle. Direct pair +1.991338083e-09, +2.589415595e-10. Winding -4.457856230e-02, -6.895318550e-03.
+Q1 energy / B0, minimum then saddle. Direct pair -5.230541248e-11, -5.625572566e-12. Winding -8.141471872e-05, -1.027791878e-05.
+Q2 energy / B0, minimum then saddle. Direct pair -5.054099051e-13, -4.711585756e-14. Winding +4.119831984e-07, +4.590030138e-08.
+Slopes per unit coefficient at M_UV*ell_11=1. The first two reflection coefficients are matched.
+ d        curvature               flux             direct sum          winding
+ 4   -2.67403945976e-03   +2.67403772736e-03   -1.73239652355e-09   +3.76832437493e-02
+ 6   -7.78756502862e-06   +7.78761170846e-06   +4.66798399143e-11   +7.11367999371e-05
+ 8   -5.70087214895e-08   +5.70091797835e-08   +4.58294047572e-13   -3.66082897036e-07
+Matched cubic phase, one insertion: -1.4798175216e-02 of B0
+Through three cubic insertions, extrema re-solved: -1.4750238% of B0
+Seventh-order winding slope per c_w, normalized by original B0
+The second column of slopes uses the shifted extrema and the mixed insertion.
+M_UV*ell_11=1.00   without cubic -3.66082897e-07   with cubic -3.63392942e-07
+M_UV*ell_11=0.50   without cubic -4.68586108e-05   with cubic -4.65142966e-05
+OM5 curvature norm estimate at M_UV*ell_11=1: 5.4391410e-10 + 6.6000287e-11 = 6.0991439e-10
+Lower-order checks passed.

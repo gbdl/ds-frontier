@@ -1,0 +1,23 @@
+Ricci identity verified for arbitrary a, b and N.
+R = 2*(-10*N(z)*Derivative(a(z), z)**2 - 24*N(z)*Derivative(a(z), z)*Derivative(b(z), z) - 4*N(z)*Derivative(a(z), (z, 2)) - 21*N(z)*Derivative(b(z), z)**2 - 6*N(z)*Derivative(b(z), (z, 2)) + 4*Derivative(N(z), z)*Derivative(a(z), z) + 6*Derivative(N(z), z)*Derivative(b(z), z))/N(z)**3
+After removing the total derivative, N v R gives (12*Derivative(a(z), z)**2 + 48*Derivative(a(z), z)*Derivative(b(z), z) + 30*Derivative(b(z), z)**2)*exp(4*a(z) + 6*b(z))/N(z)
+Left endpoint, epsilon = -1
+Columns  delta a', delta b', delta N, delta a, delta b   (delta N' vanishes)
+Einstein-Hilbert including orientation [8, 12, -8*Derivative(a(z), z)/N(z) - 12*Derivative(b(z), z)/N(z), 8*Derivative(a(z), z), 12*Derivative(b(z), z)]
+Einstein-Hilbert with epsilon factored out as in the paper [-8, -12, 8*Derivative(a(z), z)/N(z) + 12*Derivative(b(z), z)/N(z), -8*Derivative(a(z), z), -12*Derivative(b(z), z)]
+GHY including orientation [-8, -12, 8*Derivative(a(z), z)/N(z) + 12*Derivative(b(z), z)/N(z), -32*Derivative(a(z), z) - 48*Derivative(b(z), z), -48*Derivative(a(z), z) - 72*Derivative(b(z), z)]
+GHY with epsilon factored out as in the paper [8, 12, -8*Derivative(a(z), z)/N(z) - 12*Derivative(b(z), z)/N(z), 32*Derivative(a(z), z) + 48*Derivative(b(z), z), 48*Derivative(a(z), z) + 72*Derivative(b(z), z)]
+Sum including orientation [0, 0, 0, -24*Derivative(a(z), z) - 48*Derivative(b(z), z), -48*Derivative(a(z), z) - 60*Derivative(b(z), z)]
+Sum with epsilon factored out as in the paper [0, 0, 0, 24*Derivative(a(z), z) + 48*Derivative(b(z), z), 48*Derivative(a(z), z) + 60*Derivative(b(z), z)]
+Right endpoint, epsilon = 1
+Columns  delta a', delta b', delta N, delta a, delta b   (delta N' vanishes)
+Einstein-Hilbert including orientation [-8, -12, 8*Derivative(a(z), z)/N(z) + 12*Derivative(b(z), z)/N(z), -8*Derivative(a(z), z), -12*Derivative(b(z), z)]
+Einstein-Hilbert with epsilon factored out as in the paper [-8, -12, 8*Derivative(a(z), z)/N(z) + 12*Derivative(b(z), z)/N(z), -8*Derivative(a(z), z), -12*Derivative(b(z), z)]
+GHY including orientation [8, 12, -8*Derivative(a(z), z)/N(z) - 12*Derivative(b(z), z)/N(z), 32*Derivative(a(z), z) + 48*Derivative(b(z), z), 48*Derivative(a(z), z) + 72*Derivative(b(z), z)]
+GHY with epsilon factored out as in the paper [8, 12, -8*Derivative(a(z), z)/N(z) - 12*Derivative(b(z), z)/N(z), 32*Derivative(a(z), z) + 48*Derivative(b(z), z), 48*Derivative(a(z), z) + 72*Derivative(b(z), z)]
+Sum including orientation [0, 0, 0, 24*Derivative(a(z), z) + 48*Derivative(b(z), z), 48*Derivative(a(z), z) + 60*Derivative(b(z), z)]
+Sum with epsilon factored out as in the paper [0, 0, 0, 24*Derivative(a(z), z) + 48*Derivative(b(z), z), 48*Derivative(a(z), z) + 60*Derivative(b(z), z)]
+Mixed stress / rho_w [-1, -1, -1, -1, 1, 1, -1, -1, -1, -1]
+Principal curvatures / (kappa_11^2 rho_w) [-1/3, -1/3, -1/3, -1/3, 5/3, 5/3, -1/3, -1/3, -1/3, -1/3]
+n(log u), k_6 in the same units -2/3 2
+Appendix D.4 passed for both normals.

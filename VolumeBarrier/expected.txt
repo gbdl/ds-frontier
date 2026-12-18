@@ -1,0 +1,31 @@
+Fixed flux, image cutoff 2200
+Reference volume ratio, barrier / minimum 2.194495325119293 1.0154726473558047
+minimum lengths and shears (array([1.68235644e+06, 8.27637596e+03, 1.85306653e+02, 1.22617309e+02,
+       1.24352195e+03, 9.32368673e+01, 1.96491810e+02]), array([ 8.83045763e-08,  9.94630066e-06, -6.03952438e-04]))
+saddle lengths and shears (array([2.18365789e+06, 9.16027737e+03, 2.03885064e+02, 1.31602322e+02,
+       1.32097082e+03, 1.05301853e+02, 2.11860422e+02]), array([ 4.96815378e-08,  7.18998100e-06, -4.78692597e-04]))
+Term                                      p   Planck scale    paper scale
+B (Riem2)^2                               6  -1.819663e-32  -1.022406e-31
+B G8                                      6  -2.421906e-33  -1.360786e-32
+B (dG2)^2                                 6  -6.031799e-34  -3.389060e-33
+Riem.HH                                   3  +1.099945e-07  +8.799559e-07
+H2.H2                                     3  -2.794305e-09  -2.235444e-08
+R.I                                       5  +2.973085e-12  +9.513871e-11
+I2                                        7  -1.268369e-14  -1.623512e-12
+Q background                              7  +4.582940e-13  +5.866164e-11
+Q winding                                 7  -3.660829e-07  -4.685861e-05
+First order change in percent per unit wall action coefficient -0.0046858610820589616
+First order change in percent per unit positive phase coefficient (action coefficient -1/2) 0.0023429305410294808
+Separate direct terms at Planck scale -5.700872148950887e-08 5.700917978355644e-08
+Winding / barrier at paper wall scale, minimum then saddle [5.27338494e-05 5.87523858e-06]
+Plane R^2 unit-norm estimate at Planck scale [5.43914101e-10 6.60002867e-11] sum 6.099143875248772e-10
+Wall products at d = 4 count 3 largest estimate 2.3881248042798256e-06 R0 H0 H0
+Wall products at d = 6 count 18 largest estimate 2.3302409364636183e-08 R2 H0 H0
+Wall products at d = 8 count 52 largest estimate 4.309684748751393e-10 R0 R0 R2
+Finite change in percent at unit wall action coefficient -0.004685805646154062
+Unit wall coefficient, fractional changes in barrier, minimum energy, volume at minimum, relaxed log-volume second derivative [-4.68580565e-05  5.35492534e-05  7.07538148e-06 -2.80598662e-05]
+wall fraction lost 0.01 coefficient 213.94957503939509 changes [-0.01        0.01143276  0.00151628 -0.00599629]
+Equivalent M ell_11 for this term alone at c=1 0.23231024976410475
+wall fraction lost 0.1 coefficient 2190.5305829993395 changes [-0.1         0.11478534  0.01576983 -0.0607715 ]
+bulk fraction lost 0.01 coefficient 9.824401689254583e+28 changes [-0.01        0.01058818  0.00205878 -0.00547199]
+Barrier checks passed.

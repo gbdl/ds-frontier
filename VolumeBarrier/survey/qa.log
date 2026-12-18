@@ -1,0 +1,10 @@
+No verified merger for the exploratory ninth-order reflection at cutoff 1450
+No verified merger for the exploratory ninth-order reflection at cutoff 2200
+dBoverB largest relative difference between cutoffs (0.00011609756551389516, 'P mismatch')
+dlogvol largest relative difference between cutoffs (6.612481831025363e-05, 'P mismatch')
+dKoverK largest relative difference between cutoffs (9.650021797225072e-05, 'P mismatch')
+c_1percent largest relative difference between cutoffs (0.00011609597881045985, 'P mismatch')
+c_merger largest relative difference between cutoffs (0.0001321095655371085, 'B G8')
+E, B, q, t8t8 coefficient 0.0010068615211599186 0.0010224403344129551 248.05021344239853 215.25
+wall slope at 0, finite change at +1, finite change at 1% coefficient -3.6608289703424695e-07 -3.660832635418982e-07 -0.009999999999778485
+all checks passed

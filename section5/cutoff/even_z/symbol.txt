@@ -1,0 +1,4 @@
+5/4 projector trace: (10068, 279)
+9/4 projector trace: (30516, 847)
+Exact symbol, wall lift, duality and curvature checks passed.
+Even z symbol passed. Pure z has 9 metric, 8 internal form, one external dual and one constrained warp.

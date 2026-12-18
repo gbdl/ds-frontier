@@ -1,0 +1,65 @@
+General five-direction bulk and four-direction wall Gram tests passed.
+Lowest orbital doublet {'A': ((1, 0), (0, 1)), 'B': ((0, 1), (1, 0)), 'X': ((1, 0), (0, 1))}
+Four times the spin-lowering projector at zero companion momentum ((0, 0), (0, 0))
+PASS. Neither lowest spin-lowering mode survives.
+Largest integrated second-variation discrepancy 5.551115123125783e-17
+Winding representatives 1557006
+Finite-sum center gradient, Hessian error from identity, cubic norm 2.270796427788974e-07 3.926520182202708e-06 86.89402284443361
+Uniform field derivative bounds 0.0022202531504019905 0.008040659224714928 0.03170996165272969
+Uniform field derivative bounds 0.09572590577588874 0.09587313335795744 0.09694075067667245
+Uniform field derivative bounds 0.0015761519019435232 0.0037100297082915045 0.010048514977435245
+Uniform field derivative bounds 0.09566142285904666 0.09566142285904666 0.09566142285904666
+Winding value tail, full gradient, fourth derivative bound, homogeneous floor 4.08830998676189e-09 3.231549274678018e-07 936345.7218009488 0.9866222715510289
+Peak h derivative bounds, rms gradient 3.477278540983381 89.83011123054337 0.029910483285994945
+Slice rms bound on the fit residual 0.027358539529088136
+xy slice rms cap, bulk 0.04062595971853928
+Peak gradient cap in k units 77876.5271961257
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+  |u,v,z labels| 0 0 2 cover / all-even 22846002 5709518
+  |u,v,z labels| 0 2 0 cover / all-even 8637570 2159216
+  |u,v,z labels| 2 0 0 cover / all-even 21722210 5431536
+  |u,v,z labels| 2 0 2 cover / all-even 25314556 6326120
+squared amplitude cap 3.5581070691245698
+cutoff 0.12 cover and stationary derivative caps 9720 4860
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.2984615277417993e-06
+Even nonaxial profile and warp forces in joint units 5.333753528342528e-06 3.904885865759006e-11
+Origin profile forces, chi and warp (joint units) 2.2702925183366794e-05 5.606192867947381e-09
+Variance value, gradient, Hessian bounds 2.155032629032031e-10 7.317645259826804e-09 2.992381107392555e-07
+Linear coefficient and derivatives (joint units) 2.270853137623474e-05 0.0004944386678166524 0.014626926386160855
+Even transverse Fourier rows including wall 2.2984615277417993e-06
+Even nonaxial profile and warp forces in joint units 5.333753528342528e-06 3.904885865759006e-11
+j2 contributions: x, other xy, 002, 020, 200, 202 2.270853137623474e-05 5.333792577201185e-06 1.3047545970486685e-06 1.928985602941664e-06 2.347106590585127e-06 1.2682353374800957e-06
+j2 three groups and combined 2.270853137623474e-05 5.333792577201185e-06 3.541285110475749e-06 2.3593800896755093e-05
+j1: finite sum, tail bound, homogeneous bound, matched correction 2.270796427788974e-07 9.607528468890443e-08 3.231549274678018e-07 7.317645259826804e-09
+M11 deductions: fitted energy, linear term, higher terms 2.992381107392555e-07 2.0690239661028005e-06 7.364004186831599e-05
+Mixing: at matched profiles, allowance for moving 0.0005511163385464734 0.05070008055046654
+strain error, other error, linear square floor, curvature cost 0.1430136104685732 0.09024318667725384 0.35668168592644706 0.03802905029055365
+profile and reversed warp at zero, drift 0.31835434396541373 2.9981772992409463 0.0009261165451840723
+Physical and sign-reversed warp floors after drift and conversion 0.3158410862831285 2.982264926782283
+Bounds underlying the five rows: j1, j2, M11, |M12|, M22 3.304725727276286e-07 2.3593800896755093e-05 0.9799239916960548 0.051251196889013015 0.3158410862831285
+Displacement bounds (means, profiles including warp) 4.437141987889336e-06 7.565311550276268e-05
+Joint profile displacement in original gradient units 1.029300751459926e-07
+Absolute energy change in D_ref units 8.93616377040117e-10
+Max log length change 1.0560397931176619e-05
+Tree, retained Casimir magnitude, winding tail, localization error 0.9993348174548364 0.9983279760733529 4.08830998676189e-09 2.155032629032031e-10
+Starting energy bounds in D_ref units 0.0010068370776703235 0.0010068415969868361
+Final energy bounds in D_ref units 0.0010068361840539464 0.0010068424906032132
+Final V/M4^2 in inverse Planck length squared 2.6011424202695903e-20 2.601158713121479e-20
+Shift as a fraction of starting energy < 8.875481414607982e-07
+strain error, other error, linear square floor, curvature cost 0.19887664790027865 0.17712416120475805 0.28381638203743487 0.08189459045239637
+profile and reversed warp at zero, drift 0.20162349991455877 2.9981772992409463 0.0009261165451840723
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+Complementary neutral sectors .12 peak bounds 0.6494742283225798 12574.718180538517
+  diagonals 0.5044779212950913 0.92 0.5921473959944168
+  absolute off-diagonals 0.07894477931099123 1.4298241814133471e-05 5.980163189e-06
+  row floor, reversed warp 0.48138466958788767 0.7592873013992397
+metric positive, divergence loss, curvature loss, other losses 0.7735001646423524 0.0973309657417229 0.15380287186970626 0.01788840573583197
+wall positive and bulk loss 0.94810095 0.3559535540055832
+flux g, wall w, linear lift j 0.024479736872606076 4.803258171543562e-06 4.60012553e-06
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7938792530880158 0.11211694344826915 0.003951878279135159 0.108165065169134
+PASS extra wall inequality including the twist-4 magnetic projection.
+PASS: five bounds, displacement, energy, neutral sectors and wall.
+Read the proof for the electric dual, flat angles and assumptions.

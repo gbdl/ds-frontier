@@ -1,0 +1,873 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,booktabs}
+\setlength{\textwidth}{460pt}
+\setlength{\topmargin}{-1.2cm}
+\setlength{\textheight}{640pt}
+\setlength{\oddsidemargin}{10pt}
+\linespread{1.1}
+\newcommand{\lp}{\ell_{11}}
+\newcommand{\dd}{\mathrm{d}}
+\begin{document}
+\paragraph{How much does each interaction change the barrier?}
+Call the minimum $m$, the nearby saddle toward larger volume $s$, and
+the barrier $B_0=V_0(s)-V_0(m)$. Add one interaction with coefficient
+$c$ and call its contribution to the potential $c\,U$. To first order
+there is a particularly simple calculation. Evaluate $U$ at the two
+unperturbed stationary points and subtract.
+\[
+ S=\frac{U(s)-U(m)}{B_0},\qquad
+ \frac{B(c)-B_0}{B_0}=cS+O(c^2).
+\]
+Moving either point gives zero at this order since $dV_0=0$ there.
+Every signed entry below is this fraction for $c=+1$ to first order.
+A negative entry lowers the barrier. For example $-3.66\times10^{-7}$
+means a loss of $0.366$ parts per million of the barrier.
+
+We use the same two points throughout, with fixed flux integers.
+They are stationary in the seven lengths and three shears of the leading
+potential, with the exact flux component minimized and $b=0$.
+The saddle has $2.19$ times the volume at the minimum and
+$B_0=0.00102244\,M_4^2 D_{\rm ref}$.
+The result concerns this barrier and these starting fields.
+For a local scalar $O_d$ our Lorentzian convention is
+\[
+ -\frac{c}{4\kappa_{11}^2}
+ \int\sqrt{-g}\,O_d\,
+ \begin{cases}
+ \lp^{d-2} &\text{bulk},\\
+ \lp^{d-1} &\text{Ho\v{r}ava--Witten (HW) wall},\\
+ \lp^{d+3} &\text{OM5}.
+ \end{cases}
+\]
+A derivative $D$ or four-form $G$ counts one, curvature or gauge strength
+$F$ counts two. A squared $p$-form includes $1/p!$.
+A unit coefficient multiplies the \emph{whole expression printed in its row}.
+We combine terms with known relative weights before taking the difference.
+For several unconstrained terms a conservative estimate adds
+$|c_i S_i|$. Alternative ways of writing the same term count only once.
+
+\paragraph{Why the starting order differs in the bulk and on the wall.}
+Short distance interactions in a smooth bulk patch respect the 32
+supercharges of the parent theory. Up to field redefinitions there
+is no independent $R^2$ or $R^3$ correction. The leading local
+correction contains $R^4$ and related flux terms (Metsaev,
+hep-th/0410239, after Eq.~(4.28), and Wang and Yin, arXiv:1505.05861,
+Sec.~4.4). A winding path can detect the global breaking of supersymmetry.
+The wall itself preserves only 16 supercharges locally. Its action
+includes curvature squared (Moss, arXiv:0810.1662). We separate
+the effect of this matched coupling from the sensitivity to unknown
+higher derivative terms. See \texttt{LowerOrders.md} and run
+\texttt{python3 -B check\_lower\_orders.py} in the package directory.
+
+\paragraph{The HW wall.}
+An interaction can change the energy of the background directly.
+It can also change the reflection of a wave going around the compact
+space, and hence its Casimir energy. Here are both calculations for the
+same normalization. Write $H=\iota_n G$ on the wall, $P=-D^aD_a$, and
+\[
+ Q_j=\mathcal R_{abcd}P^j\mathcal R^{abcd}
+       -\frac{2}{3!}(D_aH_{bcd})P^j(D^aH^{bcd}),\qquad j=0,1,2.
+\]
+This is a choice of curved-space representative of the common flat
+two-wave coupling. The same flat amplitude can have different nonlinear extensions.
+Other curvature, flux and gauge contractions are tested separately.
+
+\begin{center}\small
+\begin{tabular}{@{}llrrl@{}}
+\toprule
+Term & $\Delta\delta$ for $c=1$ & Direct $S$ & Winding $S$ & Flat phase\\
+\midrule
+$Q_0$ & $-2x^3$ & $-1.73\times10^{-9}$ & $+3.77\times10^{-2}$ & matched\\
+$Q_1$ & $+2x^5$ & $+4.67\times10^{-11}$ & $+7.11\times10^{-5}$ & fixed to zero\\
+$Q_2$ & $-2x^7$ & $+4.58\times10^{-13}$ & $-3.66\times10^{-7}$ & free in this test\\
+\bottomrule
+\end{tabular}
+\end{center}
+$x=p_n\lp$ and the reflected wave carries $e^{2i\delta}$.
+The first two rows give sensitivities to changing inputs already fixed
+in the calculation. Neither is an extra unit uncertainty.
+For $Q_2$, the separate direct entries are
+$-5.7008721\times10^{-8}$ and $+5.7009180\times10^{-8}$.
+One can see the leading cancellation by linearizing the pure source
+profile about $K=1$. Choose axes so that the wavevector of a nonzero
+Fourier component $K_k$ lies along the first of the four base directions.
+The metric strains transverse to it are $2(K-1)/3$ in three directions
+and $-(K-1)/3$ in six. Thus the curvature square has weight
+$3(2/3)^2+6(1/3)^2=2$ multiplying $|k|^4|K_k|^2$.
+The flux is the dual of the gradient on the four base directions,
+so $|DH|^2$ has weight one. The two terms cancel for each $k$,
+also after multiplying both by $|k|^{2j}$. The direct column keeps
+the nonlinear metric, the twist and the applied fluxes. Adding the magnitudes of the paired direct and winding
+answers gives less than $3.67\times10^{-7}$ for these two contributions.
+
+Sixteen local supercharges relate the reflected polarizations at an
+isolated flat wall. For the common amplitude the supertrace cancels on
+contractible and periodic paths. A supersymmetry-breaking translation
+has length $L>0$ and contributes $e^{-L^2/(4\tau)}$ in proper time
+$\tau$. This suppresses the short-distance region even with derivatives.
+For an even graviton write $y=e^{-ip_n z}+A e^{ip_n z}$.
+Integrating the bulk gradient term by parts gives $y'(0)=ip_n(A-1)$
+in the boundary condition. Free reflection has $A=1$. Varying $Q_2$
+on the wall gives a contribution proportional to $p_n^8 y(0)$,
+since the two curvatures and two boxes supply eight derivatives.
+Balancing it against the normal derivative gives the seventh power
+in $A-1$. Insert the resulting
+phase once at each wall hit and sum the translated images.
+In barrier units this gives $+4.59\times10^{-8}$ at the saddle and
+$+4.12\times10^{-7}$ at the minimum. Their difference is the winding
+entry above. This column covers straight translations with the flat
+amplitude. It does not include scattering on the curved background.
+
+In these units the matched phase $+(\pi/4)x^3$ corresponds to
+$-\pi/8$ times the unit $Q_0$ reflection insertion. Multiplying the
+first winding slope above by $-\pi/8$ gives $-0.0148$. Keeping up to
+three insertions of this phase and solving again for the two extrema
+lowers the barrier by $1.475\%$ in the translation calculation.
+The fifth-order coefficient vanishes by matching. The first free
+analytic term is therefore the seventh power. At the wall scale
+$M_{\rm UV}\ell_{11}=0.50$ used in the paper, multiply its unit winding
+slope by $2^7$. This gives $-4.69\times10^{-5}$. Including the cubic
+phase in the extrema and the term with one insertion of each phase
+changes it to $-4.65\times10^{-5}$ in units of the original barrier.
+
+\paragraph{Which contractions on the wall?}
+The three ways to contract one curvature with two $H$'s give three
+different answers. Indices and factors matter. Write
+$J_{ab}=H_{aij}H_b{}^{ij}/2$, $L_{abcd}=H_{abm}H_{cd}{}^m$,
+$T_{ab}=\mathrm{tr}(F_{ai}F_b{}^i)/2$, $I=T^a{}_a/2$,
+and $u=|H|^2$. Use $H=\iota_{+\hat z}G$ for signed terms odd in $H$.
+The direct calculation integrates over the wall with the periodic
+profile $K$, the nil twist and the applied fields. We approximate the
+transverse lattice as rectangular and external space as flat.
+
+\begin{center}\small
+\begin{tabular}{@{}lr@{\qquad}lr@{}}
+\toprule
+Wall term & Direct $S$ & Wall term & Direct $S$\\
+\midrule
+$\mathcal R u$ & $+1.39\times10^{-9}$ & $\mathcal R^2$ (scalar) & $-6.96\times10^{-10}$\\
+$\mathcal R_{ab}J^{ab}$ & $+1.24\times10^{-8}$ & $u^2$ & $-2.79\times10^{-9}$\\
+$\mathcal R_{abcd}L^{abcd}$ & $+1.10\times10^{-7}$ & $J_{ab}J^{ab}$ & $-8.38\times10^{-9}$\\
+$(dH)_{abcd}L^{abcd}$ & $+3.76\times10^{-10}$ & $L_{abcd}L^{acbd}$ & $-1.67\times10^{-8}$\\
+\midrule
+$\mathrm{tr}(\mathrm{Ric}^3)$ & $+8.82\times10^{-12}$ & $\mathcal R I$ & $+2.97\times10^{-12}$\\
+$\mathrm{tr}(\mathrm{Riem}^3)$ & $+6.16\times10^{-11}$ & $\mathcal R_{ab}T^{ab}$ & $+2.99\times10^{-12}$\\
+$u^3$ & $-3.86\times10^{-22}$ & $u I$ & $-5.96\times10^{-12}$\\
+\midrule
+$u^4$ & $-5.56\times10^{-35}$ & $\mathcal R_{abcd}^2 I$ & $-8.02\times10^{-19}$\\
+$\mathcal R^2 I$ & $-2.02\times10^{-25}$ & $t_8(\mathrm{tr} F^2)^2$ & $-1.22\times10^{-12}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Groups have $d=4,6,8$. The Riemann cube contracts adjacent index pairs
+with no factor of $1/2$. On this field the last term is $96 I^2$.
+There is no independent flat $F^3$ vertex with sixteen supercharges.
+The gauge kinetic term is already matched. In the loop, changing the
+two-gauge-particle coupling by a factor $1+c x^2/(4\pi)$ in the
+$\mathcal R_{ab}T^{ab}$ normalization gives $S=-2.43\times10^{-12}$
+from the $E_8$ logarithm at subtraction scale $1/\lp$. The analytic
+part runs with this scale.
+
+\paragraph{Smooth bulk.}
+Maximal local supersymmetry puts the first correction at $d=8$.
+Here is one explicit contraction for each of the nine even-flux
+field contents in the reduced bulk list (arXiv:2102.00639).
+Set $r=R^a{}_a$, $A=R_{abcd}R^{abcd}$, $g=|G|^2$ and $h=|DG|^2$.
+We evaluate the homogeneous fields throughout. This tests the smooth
+contribution and leaves the localized bulk correction open. Scalar Ricci terms can be traded by field
+redefinitions with the corresponding induced interactions.
+\begin{center}\small
+\begin{tabular}{@{}lr@{\quad}lr@{\quad}lr@{}}
+\toprule
+Term & Direct $S$ & Term & Direct $S$ & Term & Direct $S$\\
+\midrule
+$A^2$ & $-1.82\times10^{-32}$ & $rg^3$ & $+1.21\times10^{-33}$ & $rgh$ & $+6.03\times10^{-34}$\\
+$rAg$ & $+3.31\times10^{-33}$ & $g^4$ & $-2.42\times10^{-33}$ & $g^2h$ & $-1.21\times10^{-33}$\\
+$Ag^2$ & $-6.64\times10^{-33}$ & $Ah$ & $-3.31\times10^{-33}$ & $h^2$ & $-6.03\times10^{-34}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the linked four-field terms a useful check is
+$t_8t_8(R+Y)^4$ restricted to the part even in $Y$, with
+$Y_{abij}=D_{[a}(\iota_{\hat z}G)_{b]ij}$ (weight $1/2$).
+In the representative of arXiv:1304.3137 the three contributions are
+\[
+ \underbrace{-5.18\times10^{-31}}_{R^4}
+ \quad\underbrace{+3.47\times10^{-31}}_{6R^2Y^2}
+ \quad\underbrace{-2.03\times10^{-31}}_{Y^4}
+ \simeq -3.74\times10^{-31}.
+\]
+The part with two smooth fields and four derivatives on a winding
+wave gives $S=-8.71\times10^{-24}$ in the same normalization.
+Odd-flux contractions require $\epsilon_{11}$ and vanish on this
+internal product with flat external directions. $C_3\wedge X_8$
+also vanishes there. Its anomaly coefficient is fixed.
+
+\paragraph{Frozen OM5.}
+For the isolated flat plane with 16 supercharges, fixed one-point
+couplings and no massless localized multiplet, the polarization
+argument in \texttt{survey/Amplitudes.md} excludes an independent
+two-derivative elastic response. We test four-derivative tides.
+Keep the tension and charge fixed and subtract the plane's own field
+before evaluating an incident tide. A useful metric normalization is
+$R_T^2-2\mathrm{Ric}_T^2-R_N^2+2\bar R_{ij}\bar R^{ij}$,
+where $T,N$ refer to tangent and normal bundle curvature, and
+$\bar R_{ij}=R^a{}_{iaj}$ traces over tangent directions.
+The metric part on the leading harmonic tide gives $S=-1.89\times10^{-10}$.
+The corresponding test of a common forward amplitude on translated
+images gives $+5.48\times10^{-16}$. The corresponding flux tide must be included to infer a force.
+In the auxiliary flat supersymmetric problem that force vanishes.
+
+Here a product with unspecified indices admits an upper estimate
+instead of a unique signed answer. The table gives such estimates
+for the direct term at $d=4$, including the regular periodic field,
+nil twist and applied flux. Each contraction has multilinear norm
+at most one in the tensor norms above. Normal derivatives remain.
+\begin{center}\small
+\begin{tabular}{@{}lr@{\qquad}lr@{}}
+\toprule
+Product & $|S|$ at most & Product & $|S|$ at most\\
+\midrule
+$R^2$ & $6.11\times10^{-10}$ & $RG^2$ & $3.28\times10^{-16}$\\
+$R\,DG$ & $2.76\times10^{-10}$ & $G^2 DG$ & $1.49\times10^{-16}$\\
+$(DG)^2$ & $1.25\times10^{-10}$ & $G^4$ & $1.77\times10^{-22}$\\
+$(DR)G$ & $3.14\times10^{-15}$ & $G D^2G$ & $2.41\times10^{-15}$\\
+$D^2 R$ & $3.34\times10^{-9}$ & $D^3 G$ & $2.34\times10^{-9}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+To reproduce a bound, replace the contraction by the product of its
+tensor norms, include the same measure and prefactor, and \emph{add}
+the two positive endpoint integrals divided by $B_0$. For a literal
+contraction that takes traces, also bound its index factors. For example,
+on the wall the two norm integrals for $\mathcal R H^2$ are
+$2.65\times10^{-7}$ and $3.31\times10^{-8}$ in barrier units. Their
+sum bounds a contraction of unit norm by $2.99\times10^{-7}$. The
+three signed answers above use the indices and factors actually shown. The
+accompanying operator list gives both conventions, product by product
+through $d=8$, with separate entries in the data for every derivative
+distribution. Bounds on the individual terms need no cancellation.
+Use the signed combined rows when the relative coefficients are fixed.
+These numerical estimates cover the displayed contributions. They
+do not bound the full near-source bulk action, the full one-sided
+junction data, or all loop diagrams of a nonlinear completion.
+
+\paragraph{A check on the cancellation at a localized source.}
+For the wall metric term $\mathcal R_{abcd}^2$ alone we find
+$S=-2.67\times10^{-3}$. For the paired quadratic representative
+$\mathcal R_{abcd}^2-2|D H|^2$ we find $-1.73\times10^{-9}$.
+The large contributions cancel already on the linear monopole because
+the metric and the magnetic field are both fixed by $K$.
+
+There is a simple nonlinear check. Take the terms even in $H$ in the
+ten-dimensional dual curvature interaction of Chang, Sezgin and Tanii
+(arXiv:2209.03981, eq.~(5.8)), put $\widetilde H=H/2$ in their notation
+and normalize to the same flat graviton matrix element. With
+$J_{ab}=H_{aij}H_b{}^{ij}/2$ and $L_{abcd}=H_{abm}H_{cd}{}^m$ this gives
+\[
+ O=2\mathcal R_{abcd}^2-4\mathcal R_{ab}^2-2\mathcal R_{ab}J^{ab}
+       -2|DH|^2+\tfrac1{12}L_{abcd}L^{acbd}.
+\]
+Keep just the pure five-plane profile for a moment. On the wall,
+$ds^2=K^{2/3}ds_4^2+K^{-1/3}ds_6^2$ with flat reference metrics,
+and $H=\pm K^{-1/3}*_4 dK$. The four directions here are tangent to
+the wall and transverse to the plane. Put $f=\log K$, $g_i=\partial_i f$
+and $P_{ij}=\partial_i\partial_j f$. Direct substitution gives
+\[
+ \sqrt{|\gamma|}\,O=\partial_i\!\left[e^{-f}
+ \left(-\tfrac23(g_i\,\mathrm{tr}\,P-P_{ij}g_j)
+                    +\tfrac{10}9 g_i|g|^2\right)\right].
+\]
+Its integral is zero at each endpoint for \emph{any} smooth positive
+periodic $K$ of this form. Restoring the nil twist and applied fluxes
+gives $S=-2.74\times10^{-9}$ for $O$. This test shows how much it can
+matter to combine terms before estimating them. Identifying the physical
+HW answer still requires matching the nonlinear boundary action, the
+three-form boundary condition and flux periods in the same variables
+(see Moss, arXiv:0810.1662). The comparison concerns this volume barrier.
+Stability in other directions requires the coupled analysis.
+
+% BEGIN GENERATED LOOKUP
+\clearpage
+\noindent\textbf{Direct fractional change per unit coefficient. Numerical upper estimates.}\par\smallskip
+\begingroup\small
+\textbf{Smooth bulk and frozen OM5.} In the bulk use the homogeneous fields. For the plane use the regular incident fields and split all indices into tangent and normal ones. The fixed-plane reflection keeps an even number of normal indices on a differentiated curvature and an odd number on a differentiated four-form, counting the derivative indices. Normal derivatives cannot be dropped by integration by parts. Plane $d=2$ rows are tests of ingredients with tension and charge fixed.
+\par\smallskip $D^j$ distributes $j$ derivatives in all ways and orders over the product. Each number bounds the magnitude for any one contraction on the stated fields, taking the largest estimate over distributions. The first column of estimates uses unit multilinear norm. The second allows an ordinary literal index contraction, including trace and form factors. Signed examples and symmetry relations take precedence. A zero here refers only to this direct test. Some products are redundant or have no nonzero contraction.\par\medskip
+\endgroup
+\noindent
+\begin{minipage}[t]{.488\linewidth}\scriptsize\setlength{\tabcolsep}{2.5pt}\begin{tabular}{@{}rlrr@{}}\toprule
+$d$ & Product & Norm & Literal\\\midrule
+\multicolumn{4}{@{}l}{\textit{Smooth bulk}}\\
+8 & $G^{8}$ & $2.63\times10^{-33}$ & $8.72\times10^{-28}$\\
+8 & $RG^{6}$ & $4.35\times10^{-33}$ & $6.62\times10^{-28}$\\
+8 & $R^{2}G^{4}$ & $7.21\times10^{-33}$ & $5.02\times10^{-28}$\\
+8 & $R^{3}G^{2}$ & $1.20\times10^{-32}$ & $3.81\times10^{-28}$\\
+8 & $R^{4}$ & $1.98\times10^{-32}$ & $2.90\times10^{-28}$\\
+8 & $D(G^{7})$ & $0$ & $0$\\
+8 & $D(RG^{5})$ & $0$ & $0$\\
+8 & $D(R^{2}G^{3})$ & $0$ & $0$\\
+8 & $D(R^{3}G)$ & $0$ & $0$\\
+8 & $D^{2}(G^{6})$ & $1.61\times10^{-32}$ & $2.45\times10^{-27}$\\
+8 & $D^{2}(RG^{4})$ & $2.66\times10^{-32}$ & $1.86\times10^{-27}$\\
+8 & $D^{2}(R^{2}G^{2})$ & $4.41\times10^{-32}$ & $1.41\times10^{-27}$\\
+8 & $D^{2}(R^{3})$ & $7.30\times10^{-32}$ & $3.22\times10^{-28}$\\
+8 & $D^{3}(G^{5})$ & $0$ & $0$\\
+8 & $D^{3}(RG^{3})$ & $0$ & $0$\\
+8 & $D^{3}(R^{2}G)$ & $0$ & $0$\\
+8 & $D^{4}(G^{4})$ & $1.95\times10^{-31}$ & $1.36\times10^{-26}$\\
+8 & $D^{4}(RG^{2})$ & $3.22\times10^{-31}$ & $1.03\times10^{-26}$\\
+8 & $D^{4}(R^{2})$ & $5.34\times10^{-31}$ & $7.10\times10^{-28}$\\
+8 & $D^{5}(G^{3})$ & $0$ & $0$\\
+8 & $D^{5}(RG)$ & $0$ & $0$\\
+8 & $D^{6}(G^{2})$ & $3.91\times10^{-30}$ & $3.80\times10^{-26}$\\
+8 & $D^{6}(R)$ & $0$ & $0$\\
+8 & $D^{7}(G)$ & $0$ & $0$\\
+\multicolumn{4}{@{}l}{\textit{Frozen OM5}}\\
+2 & $G^{2}$ & $1.45\times10^{-9}$ & $3.47\times10^{-8}$\\
+2 & $R$ & $2.72\times10^{-3}$ & $2.99\times10^{-2}$\\
+2 & $D(G)$ & $1.23\times10^{-3}$ & $2.19\times10^{-1}$\\
+4 & $G^{4}$ & $1.77\times10^{-22}$ & $1.02\times10^{-19}$\\
+4 & $RG^{2}$ & $3.28\times10^{-16}$ & $8.65\times10^{-14}$\\
+4 & $R^{2}$ & $6.10\times10^{-10}$ & $7.38\times10^{-8}$\\
+4 & $D(G^{3})$ & $1.49\times10^{-16}$ & $6.33\times10^{-13}$\\
+4 & $D(RG)$ & $2.76\times10^{-10}$ & $5.41\times10^{-7}$\\
+4 & $D^{2}(G^{2})$ & $1.25\times10^{-10}$ & $3.30\times10^{-8}$\\
+4 & $D^{2}(R)$ & $3.34\times10^{-9}$ & $1.22\times10^{-7}$\\
+4 & $D^{3}(G)$ & $2.34\times10^{-9}$ & $4.57\times10^{-6}$\\
+6 & $G^{6}$ & $2.22\times10^{-35}$ & $3.07\times10^{-31}$\\
+6 & $RG^{4}$ & $4.08\times10^{-29}$ & $2.59\times10^{-25}$\\
+\bottomrule\end{tabular}\end{minipage}\hfill%
+\begin{minipage}[t]{.488\linewidth}\scriptsize\setlength{\tabcolsep}{2.5pt}\begin{tabular}{@{}rlrr@{}}\toprule
+$d$ & Product & Norm & Literal\\\midrule
+\multicolumn{4}{@{}l}{\textit{Frozen OM5}}\\
+6 & $R^{2}G^{2}$ & $7.51\times10^{-23}$ & $2.19\times10^{-19}$\\
+6 & $R^{3}$ & $1.39\times10^{-16}$ & $1.85\times10^{-13}$\\
+6 & $D(G^{5})$ & $1.85\times10^{-29}$ & $1.89\times10^{-24}$\\
+6 & $D(RG^{3})$ & $3.40\times10^{-23}$ & $1.60\times10^{-18}$\\
+6 & $D(R^{2}G)$ & $6.29\times10^{-17}$ & $1.36\times10^{-12}$\\
+6 & $D^{2}(G^{4})$ & $1.54\times10^{-23}$ & $9.74\times10^{-20}$\\
+6 & $D^{2}(RG^{2})$ & $2.85\times10^{-17}$ & $8.26\times10^{-14}$\\
+6 & $D^{2}(R^{2})$ & $6.58\times10^{-12}$ & $2.64\times10^{-9}$\\
+6 & $D^{3}(G^{3})$ & $1.29\times10^{-17}$ & $6.04\times10^{-13}$\\
+6 & $D^{3}(RG)$ & $2.98\times10^{-12}$ & $6.41\times10^{-8}$\\
+6 & $D^{4}(G^{2})$ & $1.35\times10^{-12}$ & $3.91\times10^{-9}$\\
+6 & $D^{4}(R)$ & $2.15\times10^{-10}$ & $2.61\times10^{-8}$\\
+6 & $D^{5}(G)$ & $1.38\times10^{-10}$ & $8.92\times10^{-7}$\\
+8 & $G^{8}$ & $2.82\times10^{-48}$ & $9.36\times10^{-43}$\\
+8 & $RG^{6}$ & $5.16\times10^{-42}$ & $7.85\times10^{-37}$\\
+8 & $R^{2}G^{4}$ & $9.45\times10^{-36}$ & $6.59\times10^{-31}$\\
+8 & $R^{3}G^{2}$ & $1.74\times10^{-29}$ & $5.55\times10^{-25}$\\
+8 & $R^{4}$ & $3.20\times10^{-23}$ & $4.68\times10^{-19}$\\
+8 & $D(G^{7})$ & $2.34\times10^{-42}$ & $5.74\times10^{-36}$\\
+8 & $D(RG^{5})$ & $4.28\times10^{-36}$ & $4.82\times10^{-30}$\\
+8 & $D(R^{2}G^{3})$ & $7.85\times10^{-30}$ & $4.06\times10^{-24}$\\
+8 & $D(R^{3}G)$ & $1.45\times10^{-23}$ & $3.43\times10^{-18}$\\
+8 & $D^{2}(G^{6})$ & $1.94\times10^{-36}$ & $2.94\times10^{-31}$\\
+8 & $D^{2}(RG^{4})$ & $3.55\times10^{-30}$ & $2.48\times10^{-25}$\\
+8 & $D^{2}(R^{2}G^{2})$ & $6.54\times10^{-24}$ & $2.09\times10^{-19}$\\
+8 & $D^{2}(R^{3})$ & $1.51\times10^{-18}$ & $6.64\times10^{-15}$\\
+8 & $D^{3}(G^{5})$ & $1.61\times10^{-30}$ & $1.82\times10^{-24}$\\
+8 & $D^{3}(RG^{3})$ & $2.96\times10^{-24}$ & $1.53\times10^{-18}$\\
+8 & $D^{3}(R^{2}G)$ & $6.80\times10^{-19}$ & $1.62\times10^{-13}$\\
+8 & $D^{4}(G^{4})$ & $1.34\times10^{-24}$ & $9.32\times10^{-20}$\\
+8 & $D^{4}(RG^{2})$ & $3.08\times10^{-19}$ & $9.83\times10^{-15}$\\
+8 & $D^{4}(R^{2})$ & $1.54\times10^{-13}$ & $2.04\times10^{-10}$\\
+8 & $D^{5}(G^{3})$ & $1.40\times10^{-19}$ & $7.19\times10^{-14}$\\
+8 & $D^{5}(RG)$ & $6.93\times10^{-14}$ & $4.95\times10^{-9}$\\
+8 & $D^{6}(G^{2})$ & $3.14\times10^{-14}$ & $4.64\times10^{-10}$\\
+8 & $D^{6}(R)$ & $1.64\times10^{-11}$ & $6.56\times10^{-9}$\\
+8 & $D^{7}(G)$ & $1.01\times10^{-11}$ & $2.16\times10^{-7}$\\
+\bottomrule\end{tabular}\end{minipage}\hfill%
+\clearpage
+\noindent\textbf{Direct fractional change per unit coefficient. Numerical upper estimates.}\par\smallskip
+\begingroup\small
+\textbf{Intrinsic HW wall.} $R$ is intrinsic, $H=\iota_nG$, $F$ is the wall gauge strength and all derivatives are tangential. For the quadratic terms use the paired answer and the matched phase in the main text. The $d=2$ terms enter the normal constraint and the definition of measured length. The gauge kinetic term is fixed. An odd number of $F$'s vanishes on this Cartan field.
+\par\smallskip $D^j$ distributes $j$ derivatives in all ways and orders over the product. Each number bounds the magnitude for any one contraction on the stated fields, taking the largest estimate over distributions. The first column of estimates uses unit multilinear norm. The second allows an ordinary literal index contraction, including trace and form factors. Signed examples and symmetry relations take precedence. A zero here refers only to this direct test. Some products are redundant or have no nonzero contraction.\par\medskip
+\endgroup
+\noindent
+\begin{minipage}[t]{.488\linewidth}\scriptsize\setlength{\tabcolsep}{2.5pt}\begin{tabular}{@{}rlrr@{}}\toprule
+$d$ & Product & Norm & Literal\\\midrule
+2 & $H^{2}$ & $3.51\times10^{4}$ & $2.11\times10^{5}$\\
+2 & $R$ & $6.07\times10^{5}$ & $6.07\times10^{6}$\\
+2 & $D(H)$ & $0$ & $0$\\
+4 & $F^{2}$ & $6.30\times10^{1}$ & $2.52\times10^{2}$\\
+4 & $H^{4}$ & $4.80\times10^{-9}$ & $1.73\times10^{-7}$\\
+4 & $RH^{2}$ & $2.99\times10^{-7}$ & $1.80\times10^{-5}$\\
+4 & $R^{2}$ & $7.36\times10^{-3}$ & $7.36\times10^{-1}$\\
+4 & $D(H^{3})$ & $1.56\times10^{-7}$ & $7.24\times10^{-6}$\\
+4 & $D(RH)$ & $0$ & $0$\\
+4 & $D^{2}(H^{2})$ & $4.06\times10^{-3}$ & $2.44\times10^{-1}$\\
+4 & $D^{2}(R)$ & $0$ & $0$\\
+4 & $D^{3}(H)$ & $0$ & $0$\\
+6 & $F^{3}$ & $0$ & $0$\\
+6 & $H^{2}F^{2}$ & $8.60\times10^{-12}$ & $2.07\times10^{-10}$\\
+6 & $H^{6}$ & $6.99\times10^{-22}$ & $1.51\times10^{-19}$\\
+6 & $RF^{2}$ & $1.50\times10^{-10}$ & $5.99\times10^{-9}$\\
+6 & $RH^{4}$ & $4.05\times10^{-19}$ & $1.46\times10^{-16}$\\
+6 & $R^{2}H^{2}$ & $1.31\times10^{-14}$ & $7.81\times10^{-12}$\\
+6 & $R^{3}$ & $6.71\times10^{-10}$ & $6.71\times10^{-7}$\\
+6 & $D(HF^{2})$ & $8.62\times10^{-11}$ & $2.67\times10^{-9}$\\
+6 & $D(H^{5})$ & $2.04\times10^{-19}$ & $5.67\times10^{-17}$\\
+6 & $D(RH^{3})$ & $1.44\times10^{-14}$ & $3.03\times10^{-12}$\\
+6 & $D(R^{2}H)$ & $5.09\times10^{-10}$ & $2.60\times10^{-7}$\\
+6 & $D^{2}(F^{2})$ & $2.25\times10^{-10}$ & $8.97\times10^{-9}$\\
+6 & $D^{2}(H^{4})$ & $7.16\times10^{-15}$ & $2.58\times10^{-12}$\\
+6 & $D^{2}(RH^{2})$ & $7.29\times10^{-10}$ & $1.53\times10^{-7}$\\
+6 & $D^{2}(R^{2})$ & $2.98\times10^{-5}$ & $9.42\times10^{-3}$\\
+6 & $D^{3}(H^{3})$ & $3.65\times10^{-10}$ & $1.70\times10^{-7}$\\
+6 & $D^{3}(RH)$ & $4.93\times10^{-5}$ & $1.16\times10^{-2}$\\
+6 & $D^{4}(H^{2})$ & $2.47\times10^{-5}$ & $4.68\times10^{-3}$\\
+6 & $D^{4}(R)$ & $0$ & $0$\\
+6 & $D^{5}(H)$ & $0$ & $0$\\
+8 & $F^{4}$ & $1.56\times10^{-14}$ & $2.49\times10^{-13}$\\
+8 & $H^{2}F^{3}$ & $0$ & $0$\\
+8 & $H^{4}F^{2}$ & $1.23\times10^{-24}$ & $1.77\times10^{-22}$\\
+\bottomrule\end{tabular}\end{minipage}\hfill%
+\begin{minipage}[t]{.488\linewidth}\scriptsize\setlength{\tabcolsep}{2.5pt}\begin{tabular}{@{}rlrr@{}}\toprule
+$d$ & Product & Norm & Literal\\\midrule
+8 & $H^{8}$ & $1.31\times10^{-34}$ & $1.69\times10^{-31}$\\
+8 & $RF^{3}$ & $0$ & $0$\\
+8 & $RH^{2}F^{2}$ & $7.70\times10^{-23}$ & $1.85\times10^{-20}$\\
+8 & $RH^{6}$ & $8.19\times10^{-31}$ & $1.77\times10^{-27}$\\
+8 & $R^{2}F^{2}$ & $1.88\times10^{-18}$ & $7.49\times10^{-16}$\\
+8 & $R^{2}H^{4}$ & $2.74\times10^{-26}$ & $9.83\times10^{-23}$\\
+8 & $R^{3}H^{2}$ & $1.25\times10^{-21}$ & $7.49\times10^{-18}$\\
+8 & $R^{4}$ & $8.94\times10^{-17}$ & $8.94\times10^{-13}$\\
+8 & $D(HF^{3})$ & $0$ & $0$\\
+8 & $D(H^{3}F^{2})$ & $4.02\times10^{-23}$ & $7.46\times10^{-21}$\\
+8 & $D(H^{7})$ & $4.10\times10^{-31}$ & $6.85\times10^{-28}$\\
+8 & $D(RHF^{2})$ & $2.07\times10^{-18}$ & $2.91\times10^{-16}$\\
+8 & $D(RH^{5})$ & $3.09\times10^{-26}$ & $3.81\times10^{-23}$\\
+8 & $D(R^{2}H^{3})$ & $1.09\times10^{-21}$ & $2.90\times10^{-18}$\\
+8 & $D(R^{3}H)$ & $5.15\times10^{-17}$ & $3.47\times10^{-13}$\\
+8 & $D^{2}(F^{3})$ & $0$ & $0$\\
+8 & $D^{2}(H^{2}F^{2})$ & $1.04\times10^{-18}$ & $2.48\times10^{-16}$\\
+8 & $D^{2}(H^{6})$ & $1.55\times10^{-26}$ & $3.33\times10^{-23}$\\
+8 & $D^{2}(RF^{2})$ & $1.01\times10^{-13}$ & $1.28\times10^{-11}$\\
+8 & $D^{2}(RH^{4})$ & $1.56\times10^{-21}$ & $1.96\times10^{-18}$\\
+8 & $D^{2}(R^{2}H^{2})$ & $5.93\times10^{-17}$ & $1.55\times10^{-13}$\\
+8 & $D^{2}(R^{3})$ & $3.37\times10^{-12}$ & $1.07\times10^{-8}$\\
+8 & $D^{3}(HF^{2})$ & $5.04\times10^{-14}$ & $1.57\times10^{-11}$\\
+8 & $D^{3}(H^{5})$ & $7.80\times10^{-22}$ & $2.18\times10^{-18}$\\
+8 & $D^{3}(RH^{3})$ & $1.04\times10^{-16}$ & $1.38\times10^{-13}$\\
+8 & $D^{3}(R^{2}H)$ & $4.31\times10^{-12}$ & $1.31\times10^{-8}$\\
+8 & $D^{4}(F^{2})$ & $1.35\times10^{-13}$ & $1.70\times10^{-11}$\\
+8 & $D^{4}(H^{4})$ & $5.18\times10^{-17}$ & $5.90\times10^{-14}$\\
+8 & $D^{4}(RH^{2})$ & $8.24\times10^{-12}$ & $5.06\times10^{-9}$\\
+8 & $D^{4}(R^{2})$ & $3.81\times10^{-7}$ & $3.81\times10^{-4}$\\
+8 & $D^{5}(H^{3})$ & $4.12\times10^{-12}$ & $6.06\times10^{-9}$\\
+8 & $D^{5}(RH)$ & $7.68\times10^{-7}$ & $4.66\times10^{-4}$\\
+8 & $D^{6}(H^{2})$ & $3.84\times10^{-7}$ & $2.31\times10^{-4}$\\
+8 & $D^{6}(R)$ & $0$ & $0$\\
+8 & $D^{7}(H)$ & $0$ & $0$\\
+\bottomrule\end{tabular}\end{minipage}\hfill%
+\clearpage
+\noindent\textbf{Direct fractional change per unit coefficient. Numerical upper estimates.}\par\smallskip
+\begingroup\small
+\textbf{HW wall with normal data left explicit.} Use projections of the smooth ambient $R,G$ and their derivatives. Derivatives on $F$ and the second fundamental form $K$ are tangential. Every row with $K$ tests only the Yang--Mills part $K_{ab}=(\pi\lp^3/2)(2T_{ab}-I\gamma_{ab}/3)$, with other factors on the incident geometry. This is an alternative to the intrinsic list. The full one-sided junction conditions impose relations and add terms.
+\par\smallskip $D^j$ distributes $j$ derivatives in all ways and orders over the product. Each number bounds the magnitude for any one contraction on the stated fields, taking the largest estimate over distributions. The first column of estimates uses unit multilinear norm. The second allows an ordinary literal index contraction, including trace and form factors. Signed examples and symmetry relations take precedence. A zero here refers only to this direct test. Some products are redundant or have no nonzero contraction.\par\medskip
+\endgroup
+\noindent
+\begin{minipage}[t]{.488\linewidth}\scriptsize\setlength{\tabcolsep}{2.5pt}\begin{tabular}{@{}rlrr@{}}\toprule
+$d$ & Product & Norm & Literal\\\midrule
+1 & $G$ & $0$ & $0$\\
+1 & $K$ & $2.51\times10^{2}$ & $8.33\times10^{2}$\\
+2 & $G^{2}$ & $3.51\times10^{4}$ & $8.42\times10^{5}$\\
+2 & $GK$ & $0$ & $0$\\
+2 & $K^{2}$ & $2.48\times10^{-13}$ & $2.73\times10^{-12}$\\
+2 & $R$ & $6.82\times10^{5}$ & $7.50\times10^{6}$\\
+2 & $D(G)$ & $0$ & $0$\\
+2 & $D(K)$ & $0$ & $0$\\
+3 & $G^{3}$ & $0$ & $0$\\
+3 & $G^{2}K$ & $3.43\times10^{-11}$ & $2.73\times10^{-9}$\\
+3 & $GK^{2}$ & $0$ & $0$\\
+3 & $K^{3}$ & $2.55\times10^{-28}$ & $9.29\times10^{-27}$\\
+3 & $RG$ & $0$ & $0$\\
+3 & $RK$ & $6.70\times10^{-10}$ & $2.45\times10^{-8}$\\
+3 & $D(G^{2})$ & $0$ & $0$\\
+3 & $D(GK)$ & $3.98\times10^{-10}$ & $2.15\times10^{-8}$\\
+3 & $D(K^{2})$ & $0$ & $0$\\
+3 & $D(R)$ & $0$ & $0$\\
+3 & $D^{2}(G)$ & $0$ & $0$\\
+3 & $D^{2}(K)$ & $0$ & $0$\\
+4 & $F^{2}$ & $6.30\times10^{1}$ & $2.52\times10^{2}$\\
+4 & $G^{4}$ & $4.80\times10^{-9}$ & $2.77\times10^{-6}$\\
+4 & $G^{3}K$ & $0$ & $0$\\
+4 & $G^{2}K^{2}$ & $3.52\times10^{-26}$ & $9.28\times10^{-24}$\\
+4 & $GK^{3}$ & $0$ & $0$\\
+4 & $K^{4}$ & $2.69\times10^{-43}$ & $3.25\times10^{-41}$\\
+4 & $RG^{2}$ & $3.82\times10^{-7}$ & $1.01\times10^{-4}$\\
+4 & $RGK$ & $0$ & $0$\\
+4 & $RK^{2}$ & $6.91\times10^{-25}$ & $8.36\times10^{-23}$\\
+4 & $R^{2}$ & $1.80\times10^{-2}$ & $2.18\times10^{0}$\\
+4 & $D(G^{3})$ & $1.86\times10^{-7}$ & $7.25\times10^{-5}$\\
+4 & $D(G^{2}K)$ & $0$ & $0$\\
+4 & $D(GK^{2})$ & $4.09\times10^{-25}$ & $7.31\times10^{-23}$\\
+4 & $D(K^{3})$ & $0$ & $0$\\
+4 & $D(RG)$ & $1.41\times10^{-2}$ & $1.46\times10^{0}$\\
+\bottomrule\end{tabular}\end{minipage}\hfill%
+\begin{minipage}[t]{.488\linewidth}\scriptsize\setlength{\tabcolsep}{2.5pt}\begin{tabular}{@{}rlrr@{}}\toprule
+$d$ & Product & Norm & Literal\\\midrule
+4 & $D(RK)$ & $0$ & $0$\\
+4 & $D^{2}(G^{2})$ & $6.35\times10^{-3}$ & $1.68\times10^{0}$\\
+4 & $D^{2}(GK)$ & $0$ & $0$\\
+4 & $D^{2}(K^{2})$ & $1.09\times10^{-24}$ & $3.95\times10^{-23}$\\
+4 & $D^{2}(R)$ & $9.31\times10^{2}$ & $3.40\times10^{4}$\\
+4 & $D^{3}(G)$ & $4.21\times10^{2}$ & $7.53\times10^{4}$\\
+4 & $D^{3}(K)$ & $0$ & $0$\\
+5 & $GF^{2}$ & $0$ & $0$\\
+5 & $G^{5}$ & $0$ & $0$\\
+5 & $G^{4}K$ & $4.89\times10^{-24}$ & $9.35\times10^{-21}$\\
+5 & $G^{3}K^{2}$ & $0$ & $0$\\
+5 & $G^{2}K^{3}$ & $3.70\times10^{-41}$ & $3.24\times10^{-38}$\\
+5 & $GK^{4}$ & $0$ & $0$\\
+5 & $KF^{2}$ & $6.21\times10^{-14}$ & $8.23\times10^{-13}$\\
+5 & $K^{5}$ & $2.87\times10^{-58}$ & $1.15\times10^{-55}$\\
+5 & $RG^{3}$ & $0$ & $0$\\
+5 & $RG^{2}K$ & $3.93\times10^{-22}$ & $3.44\times10^{-19}$\\
+5 & $RGK^{2}$ & $0$ & $0$\\
+5 & $RK^{3}$ & $7.31\times10^{-40}$ & $2.94\times10^{-37}$\\
+5 & $R^{2}G$ & $0$ & $0$\\
+5 & $R^{2}K$ & $1.83\times10^{-17}$ & $7.33\times10^{-15}$\\
+5 & $D(F^{2})$ & $0$ & $0$\\
+5 & $D(G^{4})$ & $0$ & $0$\\
+5 & $D(G^{3}K)$ & $1.91\times10^{-22}$ & $2.47\times10^{-19}$\\
+5 & $D(G^{2}K^{2})$ & $0$ & $0$\\
+5 & $D(GK^{3})$ & $4.33\times10^{-40}$ & $2.57\times10^{-37}$\\
+5 & $D(K^{4})$ & $0$ & $0$\\
+5 & $D(RG^{2})$ & $0$ & $0$\\
+5 & $D(RGK)$ & $1.43\times10^{-17}$ & $4.90\times10^{-15}$\\
+5 & $D(RK^{2})$ & $0$ & $0$\\
+5 & $D(R^{2})$ & $0$ & $0$\\
+5 & $D^{2}(G^{3})$ & $0$ & $0$\\
+5 & $D^{2}(G^{2}K)$ & $6.44\times10^{-18}$ & $5.64\times10^{-15}$\\
+5 & $D^{2}(GK^{2})$ & $0$ & $0$\\
+\bottomrule\end{tabular}\end{minipage}\hfill%
+\clearpage
+\noindent\textbf{Direct fractional change per unit coefficient. Numerical upper estimates.}\par\smallskip
+\begingroup\small
+\textbf{HW wall with normal data left explicit.} Use projections of the smooth ambient $R,G$ and their derivatives. Derivatives on $F$ and the second fundamental form $K$ are tangential. Every row with $K$ tests only the Yang--Mills part $K_{ab}=(\pi\lp^3/2)(2T_{ab}-I\gamma_{ab}/3)$, with other factors on the incident geometry. This is an alternative to the intrinsic list. The full one-sided junction conditions impose relations and add terms.
+\par\smallskip $D^j$ distributes $j$ derivatives in all ways and orders over the product. Each number bounds the magnitude for any one contraction on the stated fields, taking the largest estimate over distributions. The first column of estimates uses unit multilinear norm. The second allows an ordinary literal index contraction, including trace and form factors. Signed examples and symmetry relations take precedence. A zero here refers only to this direct test. Some products are redundant or have no nonzero contraction.\par\medskip
+\endgroup
+\noindent
+\begin{minipage}[t]{.488\linewidth}\scriptsize\setlength{\tabcolsep}{2.5pt}\begin{tabular}{@{}rlrr@{}}\toprule
+$d$ & Product & Norm & Literal\\\midrule
+5 & $D^{2}(K^{3})$ & $1.15\times10^{-39}$ & $1.39\times10^{-37}$\\
+5 & $D^{2}(RG)$ & $0$ & $0$\\
+5 & $D^{2}(RK)$ & $9.30\times10^{-13}$ & $1.13\times10^{-10}$\\
+5 & $D^{3}(G^{2})$ & $0$ & $0$\\
+5 & $D^{3}(GK)$ & $4.21\times10^{-13}$ & $2.50\times10^{-10}$\\
+5 & $D^{3}(K^{2})$ & $0$ & $0$\\
+5 & $D^{3}(R)$ & $0$ & $0$\\
+5 & $D^{4}(G)$ & $0$ & $0$\\
+5 & $D^{4}(K)$ & $0$ & $0$\\
+6 & $F^{3}$ & $0$ & $0$\\
+6 & $G^{2}F^{2}$ & $8.60\times10^{-12}$ & $8.26\times10^{-10}$\\
+6 & $G^{6}$ & $6.99\times10^{-22}$ & $9.66\times10^{-18}$\\
+6 & $G^{5}K$ & $0$ & $0$\\
+6 & $G^{4}K^{2}$ & $5.13\times10^{-39}$ & $3.25\times10^{-35}$\\
+6 & $G^{3}K^{3}$ & $0$ & $0$\\
+6 & $G^{2}K^{4}$ & $3.94\times10^{-56}$ & $1.15\times10^{-52}$\\
+6 & $GKF^{2}$ & $0$ & $0$\\
+6 & $GK^{5}$ & $0$ & $0$\\
+6 & $K^{2}F^{2}$ & $6.39\times10^{-29}$ & $2.81\times10^{-27}$\\
+6 & $K^{6}$ & $3.08\times10^{-73}$ & $4.09\times10^{-70}$\\
+6 & $RF^{2}$ & $1.68\times10^{-10}$ & $7.40\times10^{-9}$\\
+6 & $RG^{4}$ & $5.73\times10^{-19}$ & $3.63\times10^{-15}$\\
+6 & $RG^{3}K$ & $0$ & $0$\\
+6 & $RG^{2}K^{2}$ & $4.16\times10^{-37}$ & $1.21\times10^{-33}$\\
+6 & $RGK^{3}$ & $0$ & $0$\\
+6 & $RK^{4}$ & $7.84\times10^{-55}$ & $1.05\times10^{-51}$\\
+6 & $R^{2}G^{2}$ & $3.40\times10^{-14}$ & $9.86\times10^{-11}$\\
+6 & $R^{2}GK$ & $0$ & $0$\\
+6 & $R^{2}K^{2}$ & $1.92\times10^{-32}$ & $2.56\times10^{-29}$\\
+6 & $R^{3}$ & $4.04\times10^{-9}$ & $5.38\times10^{-6}$\\
+6 & $D(GF^{2})$ & $9.97\times10^{-11}$ & $6.48\times10^{-9}$\\
+6 & $D(G^{5})$ & $2.61\times10^{-19}$ & $2.45\times10^{-15}$\\
+6 & $D(G^{4}K)$ & $0$ & $0$\\
+6 & $D(G^{3}K^{2})$ & $2.02\times10^{-37}$ & $8.67\times10^{-34}$\\
+6 & $D(G^{2}K^{3})$ & $0$ & $0$\\
+\bottomrule\end{tabular}\end{minipage}\hfill%
+\begin{minipage}[t]{.488\linewidth}\scriptsize\setlength{\tabcolsep}{2.5pt}\begin{tabular}{@{}rlrr@{}}\toprule
+$d$ & Product & Norm & Literal\\\midrule
+6 & $D(GK^{4})$ & $4.63\times10^{-55}$ & $9.10\times10^{-52}$\\
+6 & $D(KF^{2})$ & $0$ & $0$\\
+6 & $D(K^{5})$ & $0$ & $0$\\
+6 & $D(RG^{3})$ & $2.74\times10^{-14}$ & $6.59\times10^{-11}$\\
+6 & $D(RG^{2}K)$ & $0$ & $0$\\
+6 & $D(RGK^{2})$ & $1.50\times10^{-32}$ & $1.71\times10^{-29}$\\
+6 & $D(RK^{3})$ & $0$ & $0$\\
+6 & $D(R^{2}G)$ & $1.83\times10^{-9}$ & $3.59\times10^{-6}$\\
+6 & $D(R^{2}K)$ & $0$ & $0$\\
+6 & $D^{2}(F^{2})$ & $2.25\times10^{-10}$ & $9.87\times10^{-9}$\\
+6 & $D^{2}(G^{4})$ & $1.24\times10^{-14}$ & $7.83\times10^{-11}$\\
+6 & $D^{2}(G^{3}K)$ & $0$ & $0$\\
+6 & $D^{2}(G^{2}K^{2})$ & $6.77\times10^{-33}$ & $1.97\times10^{-29}$\\
+6 & $D^{2}(GK^{3})$ & $0$ & $0$\\
+6 & $D^{2}(K^{4})$ & $1.23\times10^{-54}$ & $4.92\times10^{-52}$\\
+6 & $D^{2}(RG^{2})$ & $1.80\times10^{-9}$ & $2.40\times10^{-6}$\\
+6 & $D^{2}(RGK)$ & $0$ & $0$\\
+6 & $D^{2}(RK^{2})$ & $9.68\times10^{-28}$ & $3.89\times10^{-25}$\\
+6 & $D^{2}(R^{2})$ & $1.50\times10^{-4}$ & $6.00\times10^{-2}$\\
+6 & $D^{3}(G^{3})$ & $8.14\times10^{-10}$ & $3.49\times10^{-6}$\\
+6 & $D^{3}(G^{2}K)$ & $0$ & $0$\\
+6 & $D^{3}(GK^{2})$ & $4.38\times10^{-28}$ & $8.61\times10^{-25}$\\
+6 & $D^{3}(K^{3})$ & $0$ & $0$\\
+6 & $D^{3}(RG)$ & $1.62\times10^{-4}$ & $1.33\times10^{-1}$\\
+6 & $D^{3}(RK)$ & $0$ & $0$\\
+6 & $D^{4}(G^{2})$ & $7.29\times10^{-5}$ & $2.12\times10^{-1}$\\
+6 & $D^{4}(GK)$ & $0$ & $0$\\
+6 & $D^{4}(K^{2})$ & $6.98\times10^{-28}$ & $8.44\times10^{-26}$\\
+6 & $D^{4}(R)$ & $1.79\times10^{1}$ & $2.17\times10^{3}$\\
+6 & $D^{5}(G)$ & $8.10\times10^{0}$ & $4.80\times10^{3}$\\
+6 & $D^{5}(K)$ & $0$ & $0$\\
+7 & $GF^{3}$ & $0$ & $0$\\
+7 & $G^{3}F^{2}$ & $0$ & $0$\\
+7 & $G^{7}$ & $0$ & $0$\\
+\bottomrule\end{tabular}\end{minipage}\hfill%
+\clearpage
+\noindent\textbf{Direct fractional change per unit coefficient. Numerical upper estimates.}\par\smallskip
+\begingroup\small
+\textbf{HW wall with normal data left explicit.} Use projections of the smooth ambient $R,G$ and their derivatives. Derivatives on $F$ and the second fundamental form $K$ are tangential. Every row with $K$ tests only the Yang--Mills part $K_{ab}=(\pi\lp^3/2)(2T_{ab}-I\gamma_{ab}/3)$, with other factors on the incident geometry. This is an alternative to the intrinsic list. The full one-sided junction conditions impose relations and add terms.
+\par\smallskip $D^j$ distributes $j$ derivatives in all ways and orders over the product. Each number bounds the magnitude for any one contraction on the stated fields, taking the largest estimate over distributions. The first column of estimates uses unit multilinear norm. The second allows an ordinary literal index contraction, including trace and form factors. Signed examples and symmetry relations take precedence. A zero here refers only to this direct test. Some products are redundant or have no nonzero contraction.\par\medskip
+\endgroup
+\noindent
+\begin{minipage}[t]{.488\linewidth}\scriptsize\setlength{\tabcolsep}{2.5pt}\begin{tabular}{@{}rlrr@{}}\toprule
+$d$ & Product & Norm & Literal\\\midrule
+7 & $G^{6}K$ & $7.32\times10^{-37}$ & $3.36\times10^{-32}$\\
+7 & $G^{5}K^{2}$ & $0$ & $0$\\
+7 & $G^{4}K^{3}$ & $5.47\times10^{-54}$ & $1.15\times10^{-49}$\\
+7 & $G^{3}K^{4}$ & $0$ & $0$\\
+7 & $G^{2}KF^{2}$ & $8.81\times10^{-27}$ & $2.81\times10^{-24}$\\
+7 & $G^{2}K^{5}$ & $4.23\times10^{-71}$ & $4.07\times10^{-67}$\\
+7 & $GK^{2}F^{2}$ & $0$ & $0$\\
+7 & $GK^{6}$ & $0$ & $0$\\
+7 & $KF^{3}$ & $0$ & $0$\\
+7 & $K^{3}F^{2}$ & $6.73\times10^{-44}$ & $9.82\times10^{-42}$\\
+7 & $K^{7}$ & $3.31\times10^{-88}$ & $1.46\times10^{-84}$\\
+7 & $RGF^{2}$ & $0$ & $0$\\
+7 & $RG^{5}$ & $0$ & $0$\\
+7 & $RG^{4}K$ & $6.05\times10^{-34}$ & $1.27\times10^{-29}$\\
+7 & $RG^{3}K^{2}$ & $0$ & $0$\\
+7 & $RG^{2}K^{3}$ & $4.46\times10^{-52}$ & $4.30\times10^{-48}$\\
+7 & $RGK^{4}$ & $0$ & $0$\\
+7 & $RKF^{2}$ & $1.74\times10^{-25}$ & $2.53\times10^{-23}$\\
+7 & $RK^{5}$ & $8.47\times10^{-70}$ & $3.74\times10^{-66}$\\
+7 & $R^{2}G^{3}$ & $0$ & $0$\\
+7 & $R^{2}G^{2}K$ & $3.56\times10^{-29}$ & $3.43\times10^{-25}$\\
+7 & $R^{2}GK^{2}$ & $0$ & $0$\\
+7 & $R^{2}K^{3}$ & $2.06\times10^{-47}$ & $9.07\times10^{-44}$\\
+7 & $R^{3}G$ & $0$ & $0$\\
+7 & $R^{3}K$ & $4.19\times10^{-24}$ & $1.85\times10^{-20}$\\
+7 & $D(F^{3})$ & $0$ & $0$\\
+7 & $D(G^{2}F^{2})$ & $0$ & $0$\\
+7 & $D(G^{6})$ & $0$ & $0$\\
+7 & $D(G^{5}K)$ & $2.76\times10^{-34}$ & $8.55\times10^{-30}$\\
+7 & $D(G^{4}K^{2})$ & $0$ & $0$\\
+7 & $D(G^{3}K^{3})$ & $2.17\times10^{-52}$ & $3.09\times10^{-48}$\\
+7 & $D(G^{2}K^{4})$ & $0$ & $0$\\
+7 & $D(GKF^{2})$ & $1.03\times10^{-25}$ & $2.22\times10^{-23}$\\
+7 & $D(GK^{5})$ & $5.00\times10^{-70}$ & $3.26\times10^{-66}$\\
+7 & $D(K^{2}F^{2})$ & $0$ & $0$\\
+\bottomrule\end{tabular}\end{minipage}\hfill%
+\begin{minipage}[t]{.488\linewidth}\scriptsize\setlength{\tabcolsep}{2.5pt}\begin{tabular}{@{}rlrr@{}}\toprule
+$d$ & Product & Norm & Literal\\\midrule
+7 & $D(K^{6})$ & $0$ & $0$\\
+7 & $D(RF^{2})$ & $0$ & $0$\\
+7 & $D(RG^{4})$ & $0$ & $0$\\
+7 & $D(RG^{3}K)$ & $2.86\times10^{-29}$ & $2.29\times10^{-25}$\\
+7 & $D(RG^{2}K^{2})$ & $0$ & $0$\\
+7 & $D(RGK^{3})$ & $1.61\times10^{-47}$ & $6.06\times10^{-44}$\\
+7 & $D(RK^{4})$ & $0$ & $0$\\
+7 & $D(R^{2}G^{2})$ & $0$ & $0$\\
+7 & $D(R^{2}GK)$ & $1.90\times10^{-24}$ & $1.24\times10^{-20}$\\
+7 & $D(R^{2}K^{2})$ & $0$ & $0$\\
+7 & $D(R^{3})$ & $0$ & $0$\\
+7 & $D^{2}(GF^{2})$ & $0$ & $0$\\
+7 & $D^{2}(G^{5})$ & $0$ & $0$\\
+7 & $D^{2}(G^{4}K)$ & $1.30\times10^{-29}$ & $2.72\times10^{-25}$\\
+7 & $D^{2}(G^{3}K^{2})$ & $0$ & $0$\\
+7 & $D^{2}(G^{2}K^{3})$ & $7.25\times10^{-48}$ & $6.98\times10^{-44}$\\
+7 & $D^{2}(GK^{4})$ & $0$ & $0$\\
+7 & $D^{2}(KF^{2})$ & $2.72\times10^{-25}$ & $3.37\times10^{-23}$\\
+7 & $D^{2}(K^{5})$ & $1.33\times10^{-69}$ & $1.77\times10^{-66}$\\
+7 & $D^{2}(RG^{3})$ & $0$ & $0$\\
+7 & $D^{2}(RG^{2}K)$ & $1.87\times10^{-24}$ & $8.25\times10^{-21}$\\
+7 & $D^{2}(RGK^{2})$ & $0$ & $0$\\
+7 & $D^{2}(RK^{3})$ & $1.04\times10^{-42}$ & $1.38\times10^{-39}$\\
+7 & $D^{2}(R^{2}G)$ & $0$ & $0$\\
+7 & $D^{2}(R^{2}K)$ & $1.54\times10^{-19}$ & $2.04\times10^{-16}$\\
+7 & $D^{3}(F^{2})$ & $0$ & $0$\\
+7 & $D^{3}(G^{4})$ & $0$ & $0$\\
+7 & $D^{3}(G^{3}K)$ & $8.44\times10^{-25}$ & $1.20\times10^{-20}$\\
+7 & $D^{3}(G^{2}K^{2})$ & $0$ & $0$\\
+7 & $D^{3}(GK^{3})$ & $4.67\times10^{-43}$ & $3.05\times10^{-39}$\\
+7 & $D^{3}(K^{4})$ & $0$ & $0$\\
+7 & $D^{3}(RG^{2})$ & $0$ & $0$\\
+7 & $D^{3}(RGK)$ & $1.66\times10^{-19}$ & $4.52\times10^{-16}$\\
+7 & $D^{3}(RK^{2})$ & $0$ & $0$\\
+\bottomrule\end{tabular}\end{minipage}\hfill%
+\clearpage
+\noindent\textbf{Direct fractional change per unit coefficient. Numerical upper estimates.}\par\smallskip
+\begingroup\small
+\textbf{HW wall with normal data left explicit.} Use projections of the smooth ambient $R,G$ and their derivatives. Derivatives on $F$ and the second fundamental form $K$ are tangential. Every row with $K$ tests only the Yang--Mills part $K_{ab}=(\pi\lp^3/2)(2T_{ab}-I\gamma_{ab}/3)$, with other factors on the incident geometry. This is an alternative to the intrinsic list. The full one-sided junction conditions impose relations and add terms.
+\par\smallskip $D^j$ distributes $j$ derivatives in all ways and orders over the product. Each number bounds the magnitude for any one contraction on the stated fields, taking the largest estimate over distributions. The first column of estimates uses unit multilinear norm. The second allows an ordinary literal index contraction, including trace and form factors. Signed examples and symmetry relations take precedence. A zero here refers only to this direct test. Some products are redundant or have no nonzero contraction.\par\medskip
+\endgroup
+\noindent
+\begin{minipage}[t]{.488\linewidth}\scriptsize\setlength{\tabcolsep}{2.5pt}\begin{tabular}{@{}rlrr@{}}\toprule
+$d$ & Product & Norm & Literal\\\midrule
+7 & $D^{3}(R^{2})$ & $0$ & $0$\\
+7 & $D^{4}(G^{3})$ & $0$ & $0$\\
+7 & $D^{4}(G^{2}K)$ & $7.47\times10^{-20}$ & $7.20\times10^{-16}$\\
+7 & $D^{4}(GK^{2})$ & $0$ & $0$\\
+7 & $D^{4}(K^{3})$ & $7.44\times10^{-43}$ & $2.99\times10^{-40}$\\
+7 & $D^{4}(RG)$ & $0$ & $0$\\
+7 & $D^{4}(RK)$ & $1.81\times10^{-14}$ & $7.25\times10^{-12}$\\
+7 & $D^{5}(G^{2})$ & $0$ & $0$\\
+7 & $D^{5}(GK)$ & $8.18\times10^{-15}$ & $1.61\times10^{-11}$\\
+7 & $D^{5}(K^{2})$ & $0$ & $0$\\
+7 & $D^{5}(R)$ & $0$ & $0$\\
+7 & $D^{6}(G)$ & $0$ & $0$\\
+7 & $D^{6}(K)$ & $0$ & $0$\\
+8 & $F^{4}$ & $1.56\times10^{-14}$ & $2.49\times10^{-13}$\\
+8 & $G^{2}F^{3}$ & $0$ & $0$\\
+8 & $G^{4}F^{2}$ & $1.23\times10^{-24}$ & $2.83\times10^{-21}$\\
+8 & $G^{8}$ & $1.31\times10^{-34}$ & $4.32\times10^{-29}$\\
+8 & $G^{7}K$ & $0$ & $0$\\
+8 & $G^{6}K^{2}$ & $7.78\times10^{-52}$ & $1.19\times10^{-46}$\\
+8 & $G^{5}K^{3}$ & $0$ & $0$\\
+8 & $G^{4}K^{4}$ & $5.86\times10^{-69}$ & $4.09\times10^{-64}$\\
+8 & $G^{3}KF^{2}$ & $0$ & $0$\\
+8 & $G^{3}K^{5}$ & $0$ & $0$\\
+8 & $G^{2}K^{2}F^{2}$ & $9.26\times10^{-42}$ & $9.78\times10^{-39}$\\
+8 & $G^{2}K^{6}$ & $4.55\times10^{-86}$ & $1.46\times10^{-81}$\\
+8 & $GKF^{3}$ & $0$ & $0$\\
+8 & $GK^{3}F^{2}$ & $0$ & $0$\\
+8 & $GK^{7}$ & $0$ & $0$\\
+8 & $K^{2}F^{3}$ & $0$ & $0$\\
+8 & $K^{4}F^{2}$ & $7.18\times10^{-59}$ & $3.48\times10^{-56}$\\
+8 & $K^{8}$ & $3.57\times10^{-103}$ & $5.23\times10^{-99}$\\
+8 & $RF^{3}$ & $0$ & $0$\\
+8 & $RG^{2}F^{2}$ & $9.85\times10^{-23}$ & $1.04\times10^{-19}$\\
+8 & $RG^{6}$ & $1.23\times10^{-30}$ & $1.86\times10^{-25}$\\
+8 & $RG^{5}K$ & $0$ & $0$\\
+\bottomrule\end{tabular}\end{minipage}\hfill%
+\begin{minipage}[t]{.488\linewidth}\scriptsize\setlength{\tabcolsep}{2.5pt}\begin{tabular}{@{}rlrr@{}}\toprule
+$d$ & Product & Norm & Literal\\\midrule
+8 & $RG^{4}K^{2}$ & $6.49\times10^{-49}$ & $4.52\times10^{-44}$\\
+8 & $RG^{3}K^{3}$ & $0$ & $0$\\
+8 & $RG^{2}K^{4}$ & $4.83\times10^{-67}$ & $1.55\times10^{-62}$\\
+8 & $RGKF^{2}$ & $0$ & $0$\\
+8 & $RGK^{5}$ & $0$ & $0$\\
+8 & $RK^{2}F^{2}$ & $1.84\times10^{-40}$ & $8.87\times10^{-38}$\\
+8 & $RK^{6}$ & $9.17\times10^{-85}$ & $1.35\times10^{-80}$\\
+8 & $R^{2}F^{2}$ & $4.58\times10^{-18}$ & $2.22\times10^{-15}$\\
+8 & $R^{2}G^{4}$ & $7.48\times10^{-26}$ & $5.21\times10^{-21}$\\
+8 & $R^{2}G^{3}K$ & $0$ & $0$\\
+8 & $R^{2}G^{2}K^{2}$ & $3.80\times10^{-44}$ & $1.22\times10^{-39}$\\
+8 & $R^{2}GK^{3}$ & $0$ & $0$\\
+8 & $R^{2}K^{4}$ & $2.23\times10^{-62}$ & $3.26\times10^{-58}$\\
+8 & $R^{3}G^{2}$ & $7.61\times10^{-21}$ & $2.44\times10^{-16}$\\
+8 & $R^{3}GK$ & $0$ & $0$\\
+8 & $R^{3}K^{2}$ & $4.45\times10^{-39}$ & $6.52\times10^{-35}$\\
+8 & $R^{4}$ & $1.35\times10^{-15}$ & $1.97\times10^{-11}$\\
+8 & $D(GF^{3})$ & $0$ & $0$\\
+8 & $D(G^{3}F^{2})$ & $4.79\times10^{-23}$ & $7.47\times10^{-20}$\\
+8 & $D(G^{7})$ & $5.53\times10^{-31}$ & $1.25\times10^{-25}$\\
+8 & $D(G^{6}K)$ & $0$ & $0$\\
+8 & $D(G^{5}K^{2})$ & $2.96\times10^{-49}$ & $3.05\times10^{-44}$\\
+8 & $D(G^{4}K^{3})$ & $0$ & $0$\\
+8 & $D(G^{3}K^{4})$ & $2.35\times10^{-67}$ & $1.11\times10^{-62}$\\
+8 & $D(G^{2}KF^{2})$ & $0$ & $0$\\
+8 & $D(G^{2}K^{5})$ & $0$ & $0$\\
+8 & $D(GK^{2}F^{2})$ & $1.09\times10^{-40}$ & $7.75\times10^{-38}$\\
+8 & $D(GK^{6})$ & $5.40\times10^{-85}$ & $1.17\times10^{-80}$\\
+8 & $D(KF^{3})$ & $0$ & $0$\\
+8 & $D(K^{3}F^{2})$ & $0$ & $0$\\
+8 & $D(K^{7})$ & $0$ & $0$\\
+8 & $D(RGF^{2})$ & $3.57\times10^{-18}$ & $1.48\times10^{-15}$\\
+8 & $D(RG^{5})$ & $6.24\times10^{-26}$ & $3.49\times10^{-21}$\\
+8 & $D(RG^{4}K)$ & $0$ & $0$\\
+\bottomrule\end{tabular}\end{minipage}\hfill%
+\clearpage
+\noindent\textbf{Direct fractional change per unit coefficient. Numerical upper estimates.}\par\smallskip
+\begingroup\small
+\textbf{HW wall with normal data left explicit.} Use projections of the smooth ambient $R,G$ and their derivatives. Derivatives on $F$ and the second fundamental form $K$ are tangential. Every row with $K$ tests only the Yang--Mills part $K_{ab}=(\pi\lp^3/2)(2T_{ab}-I\gamma_{ab}/3)$, with other factors on the incident geometry. This is an alternative to the intrinsic list. The full one-sided junction conditions impose relations and add terms.
+\par\smallskip $D^j$ distributes $j$ derivatives in all ways and orders over the product. Each number bounds the magnitude for any one contraction on the stated fields, taking the largest estimate over distributions. The first column of estimates uses unit multilinear norm. The second allows an ordinary literal index contraction, including trace and form factors. Signed examples and symmetry relations take precedence. A zero here refers only to this direct test. Some products are redundant or have no nonzero contraction.\par\medskip
+\endgroup
+\noindent
+\begin{minipage}[t]{.488\linewidth}\scriptsize\setlength{\tabcolsep}{2.5pt}\begin{tabular}{@{}rlrr@{}}\toprule
+$d$ & Product & Norm & Literal\\\midrule
+8 & $D(RG^{3}K^{2})$ & $3.06\times10^{-44}$ & $8.11\times10^{-40}$\\
+8 & $D(RG^{2}K^{3})$ & $0$ & $0$\\
+8 & $D(RGK^{4})$ & $1.74\times10^{-62}$ & $2.18\times10^{-58}$\\
+8 & $D(RKF^{2})$ & $0$ & $0$\\
+8 & $D(RK^{5})$ & $0$ & $0$\\
+8 & $D(R^{2}G^{3})$ & $4.05\times10^{-21}$ & $1.63\times10^{-16}$\\
+8 & $D(R^{2}G^{2}K)$ & $0$ & $0$\\
+8 & $D(R^{2}GK^{2})$ & $2.02\times10^{-39}$ & $4.36\times10^{-35}$\\
+8 & $D(R^{2}K^{3})$ & $0$ & $0$\\
+8 & $D(R^{3}G)$ & $6.07\times10^{-16}$ & $1.32\times10^{-11}$\\
+8 & $D(R^{3}K)$ & $0$ & $0$\\
+8 & $D^{2}(F^{3})$ & $0$ & $0$\\
+8 & $D^{2}(G^{2}F^{2})$ & $1.62\times10^{-18}$ & $1.71\times10^{-15}$\\
+8 & $D^{2}(G^{6})$ & $2.83\times10^{-26}$ & $4.29\times10^{-21}$\\
+8 & $D^{2}(G^{5}K)$ & $0$ & $0$\\
+8 & $D^{2}(G^{4}K^{2})$ & $1.39\times10^{-44}$ & $9.64\times10^{-40}$\\
+8 & $D^{2}(G^{3}K^{3})$ & $0$ & $0$\\
+8 & $D^{2}(G^{2}K^{4})$ & $7.84\times10^{-63}$ & $2.51\times10^{-58}$\\
+8 & $D^{2}(GKF^{2})$ & $0$ & $0$\\
+8 & $D^{2}(GK^{5})$ & $0$ & $0$\\
+8 & $D^{2}(K^{2}F^{2})$ & $2.87\times10^{-40}$ & $1.19\times10^{-37}$\\
+8 & $D^{2}(K^{6})$ & $1.44\times10^{-84}$ & $6.33\times10^{-81}$\\
+8 & $D^{2}(RF^{2})$ & $2.34\times10^{-13}$ & $3.41\times10^{-11}$\\
+8 & $D^{2}(RG^{4})$ & $4.01\times10^{-21}$ & $1.28\times10^{-16}$\\
+8 & $D^{2}(RG^{3}K)$ & $0$ & $0$\\
+8 & $D^{2}(RG^{2}K^{2})$ & $1.99\times10^{-39}$ & $2.91\times10^{-35}$\\
+8 & $D^{2}(RGK^{3})$ & $0$ & $0$\\
+8 & $D^{2}(RK^{4})$ & $1.12\times10^{-57}$ & $4.91\times10^{-54}$\\
+8 & $D^{2}(R^{2}G^{2})$ & $2.98\times10^{-16}$ & $8.77\times10^{-12}$\\
+8 & $D^{2}(R^{2}GK)$ & $0$ & $0$\\
+8 & $D^{2}(R^{2}K^{2})$ & $1.62\times10^{-34}$ & $7.14\times10^{-31}$\\
+8 & $D^{2}(R^{3})$ & $4.06\times10^{-11}$ & $1.80\times10^{-7}$\\
+8 & $D^{3}(GF^{2})$ & $1.06\times10^{-13}$ & $7.54\times10^{-11}$\\
+8 & $D^{3}(G^{5})$ & $1.82\times10^{-21}$ & $1.87\times10^{-16}$\\
+\bottomrule\end{tabular}\end{minipage}\hfill%
+\begin{minipage}[t]{.488\linewidth}\scriptsize\setlength{\tabcolsep}{2.5pt}\begin{tabular}{@{}rlrr@{}}\toprule
+$d$ & Product & Norm & Literal\\\midrule
+8 & $D^{3}(G^{4}K)$ & $0$ & $0$\\
+8 & $D^{3}(G^{3}K^{2})$ & $8.97\times10^{-40}$ & $4.24\times10^{-35}$\\
+8 & $D^{3}(G^{2}K^{3})$ & $0$ & $0$\\
+8 & $D^{3}(GK^{4})$ & $5.04\times10^{-58}$ & $1.09\times10^{-53}$\\
+8 & $D^{3}(KF^{2})$ & $0$ & $0$\\
+8 & $D^{3}(K^{5})$ & $0$ & $0$\\
+8 & $D^{3}(RG^{3})$ & $3.51\times10^{-16}$ & $6.36\times10^{-12}$\\
+8 & $D^{3}(RG^{2}K)$ & $0$ & $0$\\
+8 & $D^{3}(RGK^{2})$ & $1.75\times10^{-34}$ & $1.59\times10^{-30}$\\
+8 & $D^{3}(RK^{3})$ & $0$ & $0$\\
+8 & $D^{3}(R^{2}G)$ & $3.07\times10^{-11}$ & $3.98\times10^{-7}$\\
+8 & $D^{3}(R^{2}K)$ & $0$ & $0$\\
+8 & $D^{4}(F^{2})$ & $1.35\times10^{-13}$ & $1.97\times10^{-11}$\\
+8 & $D^{4}(G^{4})$ & $1.59\times10^{-16}$ & $1.11\times10^{-11}$\\
+8 & $D^{4}(G^{3}K)$ & $0$ & $0$\\
+8 & $D^{4}(G^{2}K^{2})$ & $7.89\times10^{-35}$ & $2.52\times10^{-30}$\\
+8 & $D^{4}(GK^{3})$ & $0$ & $0$\\
+8 & $D^{4}(K^{4})$ & $8.02\times10^{-58}$ & $1.07\times10^{-54}$\\
+8 & $D^{4}(RG^{2})$ & $3.72\times10^{-11}$ & $4.43\times10^{-7}$\\
+8 & $D^{4}(RGK)$ & $0$ & $0$\\
+8 & $D^{4}(RK^{2})$ & $1.90\times10^{-29}$ & $2.52\times10^{-26}$\\
+8 & $D^{4}(R^{2})$ & $3.83\times10^{-6}$ & $5.09\times10^{-3}$\\
+8 & $D^{5}(G^{3})$ & $1.69\times10^{-11}$ & $2.96\times10^{-7}$\\
+8 & $D^{5}(G^{2}K)$ & $0$ & $0$\\
+8 & $D^{5}(GK^{2})$ & $8.57\times10^{-30}$ & $5.59\times10^{-26}$\\
+8 & $D^{5}(K^{3})$ & $0$ & $0$\\
+8 & $D^{5}(RG)$ & $4.69\times10^{-6}$ & $1.13\times10^{-2}$\\
+8 & $D^{5}(RK)$ & $0$ & $0$\\
+8 & $D^{6}(G^{2})$ & $2.13\times10^{-6}$ & $2.05\times10^{-2}$\\
+8 & $D^{6}(GK)$ & $0$ & $0$\\
+8 & $D^{6}(K^{2})$ & $7.16\times10^{-30}$ & $2.88\times10^{-27}$\\
+8 & $D^{6}(R)$ & $6.95\times10^{-1}$ & $2.79\times10^{2}$\\
+8 & $D^{7}(G)$ & $3.15\times10^{-1}$ & $6.18\times10^{2}$\\
+8 & $D^{7}(K)$ & $0$ & $0$\\
+\bottomrule\end{tabular}\end{minipage}\hfill%
+\end{document}

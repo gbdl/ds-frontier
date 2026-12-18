@@ -1,0 +1,292 @@
+{
+  "eq:trial-direct-fit": [
+    "equation",
+    "r_n=2\\avg{\\rho\\cos(4\\pi nx)},f(x)=-c\\sum_{\\substack{n\\geq1\\\\k_n\\leq@/\\lp}}\\frac{r_n}{k_n^2}\\cos(4\\pi nx),k_n=\\frac{4\\pi n}{X}.",
+    [
+      1
+    ]
+  ],
+  "eq:susy-scale": [
+    "equation",
+    "M_{\\rm SUSY}\\simeq\\frac{@}{\\lp}\\simeq@M_4\\simeq@k_x\\simeq@H_4.",
+    [
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "eq:flux-to-lightest-momentum": [
+    "equation",
+    "\\frac{\\ell_B}{k_x}\\simeq\\frac{a}{k_x}=\\frac{2F}{\\pi Y}\\simeq@.",
+    [
+      1
+    ]
+  ],
+  "eq:leading-source-amplitude": [
+    "equation",
+    "|h_Q|\\simeq\\frac{a}{Q}\\frac{\\ell_B}{Q}\\simeq@.",
+    [
+      1
+    ]
+  ],
+  "eq:transverse-profile-rms": [
+    "equation",
+    "\\sqrt{\\avg{(h-h_x)^2}}\\le r\\equiv\\frac{Y}{4\\pi}\\sqrt{a\\ell_B}\\simeq\\frac{F}{\\pi X}\\simeq\\frac{1244}{\\pi(@)}\\simeq@.",
+    [
+      1,
+      1
+    ]
+  ],
+  "eq:wall-profile-rms": [
+    "equation",
+    "r+\\frac Z2\\sqrt{a\\ell_B}=r\\left(1+\\frac{2\\pi Z}{Y}\\right)\\simeq@r.",
+    [
+      1
+    ]
+  ],
+  "eq:long-mode-rms-response": [
+    "equation",
+    "\\epsilon_{\\rm rms}\\sim\\frac{2E_+}{Q^2}h_{x,\\rm rms}\\simeq(@)(@)\\simeq@.",
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "eq:HW-mean-energy": [
+    "equation",
+    "\\mathcal E_{\\rm HW}=\\frac{2q}{3Z(XU)^2}\\simeq\\frac{@}{\\lp^2}.",
+    [
+      1
+    ]
+  ],
+  "eq:HW-normal-energy-change": [
+    "equation",
+    "\\frac{|\\Delta\\mathcal E|}{\\mathcal E_{\\rm HW}}\\lesssim\\mathcal E_{\\rm HW}L_z^2\\simeq(@)(98)^2\\simeq@.",
+    [
+      1,
+      1
+    ]
+  ],
+  "eq:scaled-kk-amplitudes": [
+    "equation",
+    "\\tilde a_k=\\frac{|k|}{u_0k_0}a_k,k_0=\\frac{2\\pi}{X_*},u_0\\simeq@,",
+    [
+      1
+    ]
+  ],
+  "eq:coupled-shift-inequalities": [
+    "equation",
+    "r_1\\le\\frac{j_1+@r_2}{@},r_2\\le\\frac{j_2+@r_1}{@}.",
+    [
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "eq:eftprofilebounds": [
+    "equation",
+    "\\frac{\\sqrt{\\avg{|e|^2}}}{|\\mathcal P_0|}<@,@<K_*<@.",
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "eq:bulk-loop-scale": [
+    "align",
+    "\\text{bulksupergravity}&\\left(\\frac{L_{11}}{256\\kappa_{11}^2}\\right)^{1/9}\\simeq\\frac{@}{\\lp},\\\\\\text{wallcontributiontogravity}&\\left(\\frac{L_{10}}{16\\cdot248\\kappa_{11}^2}\\right)^{1/9}\\simeq\\frac{@}{\\lp},\\label{eq:wall-gravity-loop-scale}\\\\\\text{wallYang--Mills}&\\left(\\frac{L_{10}}{16\\cdot30\\lambda_b^2}\\right)^{1/6}\\simeq\\frac{@}{\\lp}.\\label{eq:wall-gauge-loop-scale}",
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "eq:reduced-stiffness-estimate": [
+    "equation",
+    "@s^2+@r^2-2(@)sr\\gtrsim@(s^2+r^2).",
+    [
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "eq:volume-barrier-ratios": [
+    "equation",
+    "\\frac{\\vol_7(s)}{\\vol_7(m)}\\simeq@,B_0\\equiv V_{\\rm ref}(s)-V_{\\rm ref}(m)\\simeq@V_{\\rm ref}(m).",
+    [
+      1,
+      1
+    ]
+  ],
+  "eq:wall-operator-scaling": [
+    "equation",
+    "\\frac{|U_i(m)|}{B_0}\\sim\\frac{a^4}{ZM_{\\rm UV}^3(B_0/M_4^2)}\\sim@.",
+    [
+      1
+    ]
+  ],
+  "eq:wall-winding-endpoints": [
+    "equation",
+    "\\frac{U_w(m)}{B_0}\\simeq@,\\frac{U_w(s)}{B_0}\\simeq@.",
+    [
+      1,
+      1
+    ]
+  ],
+  "eq:cubic-reflection-estimate": [
+    "equation",
+    "\\frac{\\pi}{4}\\left(@^3+\\frac{2(@)^2}{98}\\right)\\simeq@.",
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "eq:inverse-trial-warp": [
+    "equation",
+    "\\frac{1}{K_*}=@+\\delta w,|\\delta w|<@.",
+    [
+      1,
+      1
+    ]
+  ],
+  "eq:efttoybounds": [
+    "equation",
+    "|J\\cdot\\delta\\chi|\\le\\|e_*/K_*\\|_2\\sqrt{\\mathcal C_{\\rm toy}},\\tfrac12\\delta\\chi^TH\\delta\\chi\\ge\\frac{\\mathcal C_{\\rm toy}}{@}.",
+    [
+      1
+    ]
+  ],
+  "eq:efttoydrop": [
+    "equation",
+    "E_{\\rm toy}[0,0]-\\min_{\\psi,c}E_{\\rm toy}[\\psi,c]=\\tfrac12J^TH^{-1}J\\le\\frac{@}{4}\\|e_*/K_*\\|_2^2.",
+    [
+      1
+    ]
+  ],
+  "eq:force-overlap-estimate": [
+    "equation",
+    "\\left|\\avg{\\frac{e_*\\cdot\\delta e}{2K_*}}\\right|\\le@\\sqrt D\\sqrt{\\mathcal C_{\\rm ref}}\\le@\\sqrt{E_{\\rm ppm}\\mathcal C_{\\rm ref}}.",
+    [
+      1,
+      1
+    ]
+  ],
+  "eq:eftclassicalforcesparts": [
+    "equation",
+    "\\underbrace{@+@}_{\\text{fluxandcurvature}}+\\underbrace{@}_{\\text{wallstress}}+\\underbrace{@}_{I^{-2}}=@.",
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "eq:eftclassicalstiffness": [
+    "equation",
+    "\\underbrace{|J_{\\rm cl}(0)\\cdot\\delta\\chi|\\lesssim@\\sqrt{E_{\\rm ppm}\\mathcal C_{\\rm ref}}}_{\\text{tadpoleatthematchedfields}}\\underbrace{\\tfrac12\\delta\\chi^TH_{\\rm cl}(\\chi)\\delta\\chi\\gtrsim@\\mathcal C_{\\rm ref}}_{\\text{stiffnessthroughoutthetestedrange}}.",
+    [
+      1,
+      1
+    ]
+  ],
+  "eq:eftclassicalbulkchange": [
+    "equation",
+    "\\frac{E_{\\rm cl}(\\delta\\chi)-E_{\\rm cl}(0)}{E_{\\rm ppm}}\\gtrsim-@|\\tau|+@\\tau^2\\ge-\\frac{@^2}{4(@)}.",
+    [
+      -1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "eq:short-mode-slope-estimates": [
+    "equation",
+    "\\begin{aligned}\\text{Bulkincludingwarp}&\\sqrt{@^2+@^2}<@<@,\\\\\\text{Wall}&@+@=@<@.\\end{aligned}",
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "eq:short-mode-displacement-check": [
+    "equation",
+    "\\begin{aligned}&(@/2+@\\cdot@+@\\cdot@+@\\cdot@)/@,\\\\&(@/2+@\\cdot@+@\\cdot@+@\\cdot@)/@.\\end{aligned}",
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "eq:eftshortwavedisplacements": [
+    "equation",
+    "\\begin{aligned}\\text{Bulkincludingwarp}&@\\times@<@<@,\\\\\\text{Wall}&@\\times@<@<@.\\end{aligned}",
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "eq:eftlongdisplacements": [
+    "equation",
+    "\\begin{aligned}\\text{Bulkincludingwarp}&\\frac{J_B+2(@)(@)}{2(@)}<@<@,\\\\\\text{Wall}&\\frac{J_A}{2(@)}<@<@.\\end{aligned}",
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "eq:eft-packet-bulk": [
+    "equation",
+    "@-@-@-@=@.",
+    [
+      1,
+      -1,
+      -1,
+      -1,
+      1
+    ]
+  ],
+  "eq:eftappendixsum": [
+    "equation",
+    "\\frac{|\\mathcal V_{\\rm rel}(\\phi)-\\mathcal V_0(\\phi)|}{10^{-6}\\mathcal D(\\phi)}\\lesssim@+@+27+7+@<279.",
+    [
+      1,
+      1,
+      1
+    ]
+  ]
+}

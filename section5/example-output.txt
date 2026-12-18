@@ -1,0 +1,644 @@
+Python 3.12.16, NumPy 2.2.6, SciPy 1.17.1
+[Calculated here] Evaluate a formula or inequality with the stated inputs. A computed bound need not be attained.
+[Model input or derived bound] Use the model data, a result from another calculation or a stated analytic estimate. The source identifies the input.
+[Estimated by EFT] Use matching or power counting to estimate an interaction. The guide explains the adverse choices and what remains a judgment.
+[Reserved as an allowance] Set aside room in a comparison. The allowance is neither a predicted correction nor a threshold for instability.
+
+How much can the homogeneous potential change while preserving the well?
+
+check_sector.py
+[Calculated here] Clock, shift, glide squares and inverse central phases
+[Calculated here] Twisted orders 4 then 2. Cone classes 1 and 3 cancel modulo 4.
+Charge -32 on the cover. Periods -1/3, -1/6. Qs step 4. n1 step 4/3.
+See Sector.md for the integral extension and the scope of these checks.
+
+check_exact_flux.py
+At fixed wall, links and p3prime, mixed pair changes modulo 8: [(0, 0), (4, 4)]
+[Calculated here] Wall Nil CS 1/2. Closing volume 1/4 modulo 1/2.
+Wall shifts modulo 8: 0 0 0 0 4 -4/3
+Sweep shifts modulo 8: 4 4 4 4 4 0
+Independent steps from 4 4 4 4 0 -4/3 : 0 0 -1 -1 9996 1
+Allowed together: 4 4 -4 -4 79968 20/3 . See Exact.md for the chain construction.
+
+check_minimum.py
+[Model input or derived bound] Part 2 and §4 fix the flux sector. L_REF and D_REF in check_minimum.py set the coordinates and energy units.
+[Calculated here] fit and hessian evaluate the homogeneous potential and its first two derivatives. These are the 11 homogeneous directions.
+Representatives = 943986 ; each has multiplicity 16
+Lengths = [1.68235529e+06 8.27637389e+03 1.85306608e+02 1.22617285e+02
+ 1.24352175e+03 9.32368359e+01 1.96491773e+02]
+Shears and nonflat Wilson amplitude = [ 8.83047004e-08  9.94630872e-06 -6.03952781e-04  0.00000000e+00]
+Energy / D_ref = 0.0010068417312866656 ; max absolute gradient = 3.363457909982188e-13
+Hessian eigenvalues = [1.63806644e-02 1.10059331e-01 8.58554687e-01 2.06501113e+00
+ 2.71493098e+00 5.96067430e+00 7.48837908e+00 2.41290590e+03
+ 2.46924035e+03 2.52744832e+03 2.22058538e+04]
+
+check_finite_well.py
+[Reserved as an allowance] Part 2 reports the tested allowance in local D units on the existence grid. The two endpoint shifts can have opposite signs.
+[Calculated here] reference_basis, the winding tail and the Taylor bounds test the whole region. Compare the Wilson cost with 810 ppm.
+Winding representatives = 29765 ; omitted tail / D_ref = 3.7106416458228644e-06
+Basis eigenvalues = [1.10548130e-01 8.59952348e-01 2.06832585e+00 2.71924270e+00
+ 5.97069876e+00 7.50115957e+00 2.41617861e+03 2.47305650e+03
+ 2.53090282e+03 2.22374434e+04]
+Lower r3/ell - dx*dy = 0.01426724506678646
+Flux 2 / leading Casimir magnitude at trial = 0.3354594793178855
+Displayed example upper trial / D_ref = 0.0014118986617168705
+Flux 3 shift from 79966 to 79972 at trial, ppm = 49.411669284086486
+Upper central trial / D_ref = 0.001461310385214798 < 0.001462
+Positive floor in divided units = 0.0004890994037410392
+Side excess above upper trial = 0.0001201929573810982
+End excesses above upper trial = [0.00030704 0.00011415]
+Minimum beta-face gain in ppm of local Casimir >= 924.6798811196464
+Vacuum grid (allowance, centers, first, last, transverse radius): 0.000279 79 -0.13 0.18 0.05
+[Estimated by EFT] Use the 279 ppm estimate from Table 3 at each geometry. The later checks give the budget.
+[Calculated here] Test the lower energy throughout the well and the upper energy at the central trial. Convert to H using the four-dimensional Einstein equation.
+Corrected minimum, conditional on the local EFT estimate in ppm = 279
+Number of cells checked = 79
+D_ref / M4^2 = 6.971110571417161e-32
+Minimum lower bound on excess above the quoted lower endpoint (divided units) = 7.192287195835855e-05
+Cell lower bound and central trial upper bound on V_min/M4^4 = 4.200538134092503e-35 8.964140790738768e-35
+Conservative V_min/M4^4 range = 4.2e-35 9e-35
+H4/M4 limits from the quoted energy endpoints = 3.741657386773941e-18 5.477225575051661e-18
+Conservative H4/M4 range = 3.7e-18 5.5e-18
+Existence grid (allowance, centers, first, last, transverse radius): 0.000405 79 -0.13 0.18 0.05
+
+check_geometry.py
+[Model input or derived bound] Charged wall field in part 8 gives the analytic orbital, spin and stress estimates used in charged_floor.
+[Calculated here] Minimize the lower estimate over spin fractions and geometry slabs.
+Charged polarization, combined wave before losses at the nominal solution: 0.4372682015659645
+Upper sqrt(D), lower k: 6.1797677737140946e-09 3.1878925482888718e-06
+[Estimated by EFT] Charged wall field. Estimate the two interaction losses on the same projected wave, including adverse mixing.
+[Calculated here] Subtract the largest eigenvalue of the combined loss from the classical bound on the full wave.
+Including estimated interactions and further neutral motion, loss norm 0.3148273340646069
+box, radius 1.82, before 0.33162648, after 0.01679914
+sensitivity, radius 1.41, before 0.42549184, after 0.11066451
+nominal stationary, radius 1.35, before 0.43726820, after 0.12244087
+[Calculated here] First cubic wall phase on straight bulk windings, ppm <= 26.93602822961497
+[Calculated here] Part 2 bounds each ratio over 80 slabs. Values in parentheses are rounded outward for later use.
+|P0|/sqrt(D): <= 1.7109324 (use 1.763)
+wall energy/D: <= 0.37656372 (use 0.395)
+D/k^2: <= 2.296761e-06 (use 2.39e-06)
+absolute winding coefficient: <= 0.69733721 (use 0.77)
+
+How accurate is the starting energy?
+
+check_warp_overlap.py
+[Model input or derived bound] Part 2 supplies the region. Part 3 uses the periodic Poisson solution with radius 16.
+[Calculated here] Bound the full excursion of h and the overlap, including the change to K*. Round the overlap up to 0.039.
+Reference Hessian: 29765 winding representatives
+Central geometry: c/k^2 = 0.00915449459063
+Whole neighborhood: c <= 1.69882029278e-13, c/k^2 <= 0.0102027702265
+Short heat integral <= 0.00409778044428; pure-x amplitude <= 0.00839144216091
+Other long modes <= 0.000228097722579; max h - min h <= 0.0171411401501
+Overlap coefficient for 1+h <= 0.0387907544658
+Correction for K_* <= 3.07557459976e-06; total <= 0.0387938300404
+
+check_flux_square.py
+[Model input or derived bound] Part 3 uses check_warp_overlap.py for the geometry and Poisson bounds.
+[Calculated here] profile_bounds adds upper estimates of omitted harmonics and the Bianchi correction. The energy ratio here is relative to the mean square.
+RMS bounds: non-x h 3.89432011e-05, omitted x harmonics 1.60979948e-09, Bianchi correction 3.43859694e-07
+0.9872819 <= K_* <= 1.0044246
+RMS(P_* - K_* P0) / |P0| <= 3.92870608e-05
+Residual square / mean square energy <= 1.56335605e-09
+In units |P0|^2: |linear coefficient| <= 1.98965769e-05; quadratic coefficient >= 0.248898726
+
+check_classical_remainder.py
+[Model input or derived bound] Part 2 defines the region. Part 3 uses profile_bounds in check_flux_square.py.
+[Calculated here] Divide the bulk and wall bounds by a lower bound on local D and add their magnitudes.
+Trial cylinder (-0.13, 0.18), transverse radius 0.05, |b| <= 0.35
+Lower bound on local D(phi): 1.30339187e-17 (Planck units)
+Bulk absolute remainder bound: 0.00341553567 ppm
+Wall mean normalization:       0.000152715184 ppm
+Wall residual square:          0.00165803236 ppm
+Wall absolute remainder bound: 0.00181074755 ppm
+Sum of absolute bounds:        0.00522628322 ppm of local D(phi)
+[Reserved as an allowance] Table 3 keeps 0.30 ppm. Compare the sum above and the regulator tests in check_source_profiles.py.
+PASS: below 0.30 ppm throughout the trial region.
+
+check_source_profiles.py
+[Calculated here] Part 3 repeats the classical energy test across regulator radii and peak densities. The charge and tension are fixed.
+One-sided numerical bounds over the full trial cylinder
+ R    peak/avg    K_min     bulk_ppm     wall_ppm    total_ppm    |slope|     quadratic
+16      1.000  0.987282  0.00341554  0.00181075  0.00522628   1.990e-05   0.2488987
+16      3.500  0.982826  0.00431469  0.00225124  0.00656593   2.241e-05   0.2488987
+16      7.875  0.977541  0.00539080  0.00277887  0.00816967   2.512e-05   0.2488987
+12      1.000  0.981832  0.00451620  0.00235001  0.00686620   2.294e-05   0.2488987
+12      3.500  0.971270  0.00668198  0.00341242  0.01009440   2.806e-05   0.2488987
+12      7.875  0.958743  0.00930968  0.00470280  0.01401248   3.333e-05   0.2488987
+ 7      1.000  0.943770  0.01253951  0.00629010  0.01882961   3.899e-05   0.2488987
+ 7      3.500  0.890558  0.02488423  0.01236294  0.03724717   5.655e-05   0.2488987
+ 7      7.875  0.827448  0.04157000  0.02057792  0.06214792   7.582e-05   0.2488987
+The last row covers the whole class with peak/average <= 63/8 and 7 <= R <= 16.
+Fixed-fit transfer, <|delta K|> <= 8.6979599e-12, wall <= 4.34897995e-12
+Absolute energy change in ppm, bulk <= 2.36534692e-05, wall <= 4.59388784e-06, sum <= 2.82473571e-05
+Formal small-ball stress tests at fixed fit, in the regulated classical model only
+R=2 uniform, K_min >= 0.0055342065, |change| <= 0.00354114621 ppm
+R=2.5 parabolic, K_min >= 0.10763597, |change| <= 0.000186429118 ppm
+R=3 quartic, K_min >= 0.22370036, |change| <= 9.20859719e-05 ppm
+
+What drives the profiles and what resists motion?
+
+check_toy.py
+[Calculated here] Part 4 compares the exact toy minimum with the force and stiffness bound for the same deformation.
+Exact energy drop J H^-1 J/2 = 0.0001130429
+Using force and stiffness bounds gives at most 0.00011358841.
+Multiplying the reference cost by 100 gives the same bound.
+
+check_classical_forces.py
+[Calculated here] Part 4 sharpens the part 3 Poisson bound for the force. In each comparison the number on the right is the adopted upper limit.
+1. Uniform Poisson and frame bounds at matching radius 16
+  RMS(e) / |P0|                                 3.3887454e-05  <= 3.4e-05
+  max |e| / |P0|                                0.021109531  <= 0.022
+  RMS of pure-x fit                             0.003752767  <= 0.00376
+  RMS(K-1)                                      0.0037532608  <= 0.00376
+  max coframe change                            1.0634068e-05  <= 1.08e-05
+  RMS(K_wall - K_wall,x)                        2.5394126e-06  <= 3.31e-06
+  |mean K_wall - 1|                             1.5351796e-10  <= 2e-10
+[Model input or derived bound] Part 2, check_geometry.py, supplies the energy ratios. Classical.md notes 2–4 and check_classical_action.py give the frame, pressure and induced-flux estimates. The script uses those coefficients.
+[Calculated here] Contract the estimates with the profiles. Round the joint bulk–warp and wall bounds up to 0.20 and 0.07, respectively.
+2. Analytic inputs and contractions (ppm per unit displacement)
+  |P0|/k                                        0.0025345031  <= 0.0026
+  |P0|/sqrt(D) <= 1.763, wall energy/D <= 0.395, sqrt(D)/k <= 0.001545962
+  gradient factors 2.04, sqrt(2), form factor 1.47
+  relative pressure RMS 0.0046, wall trace 1.002, mean trace 0.0003
+  bulk: mismatch terms                          0.060733305  <= 0.066
+  bulk: change of frame                         0.044842152  <= 0.05
+  bulk: wall stress                             0.018106884  <= 0.02
+  warp: bulk and wall stress                    0.017047416  <= 0.021
+  bulk: Einstein normalization                  0.01926971  <= 0.021
+  warp: Einstein normalization                  0.013625742  <= 0.015
+  Separate rounded slope bounds: bulk 0.157, warp 0.036
+  joint bulk and warp, Euclidean norm           0.16107452  <= 0.2
+  Wall derivative factors 1.006, 1.105, lift 0.00354, fit fraction 0.01
+  wall: magnetic term                           0.019506329  <= 0.026
+  wall: induced bulk flux                       0.031312595  <= 0.04
+  wall sum                                      0.066  <= 0.07
+PASS. Conditional on the stated analytic inputs. Radius transfer,
+loop corrections and the full stiffness calculation are separate.
+
+check_stiffness.py
+[Calculated here] Three classical norm inputs. See Inputs.md.
+Fourier peak per rms gradient through 0.36 <= 2100065.61 (use 2170000).
+Wall mean and rms in gap units <= 0.000234585, 1.000000028 (use 0.00030, 1.002).
+Frame eigenvalue sum per Frobenius norm <= 1.425950 (use 1.47).
+[Model input or derived bound] Parts 3–4 supply the Poisson bounds and the two linearized Bianchi inequalities.
+[Calculated here] Part 5 solves those inequalities in bianchi_rows and bounds the two losses at the matched fields.
+Bianchi estimates per sqrt(C_ref): S <= 2.068282, ||grad delta K|| <= 2.030290
+Matched weights and mismatch: loss <= 0.0128267 (use 0.014)
+Second variation of P:         loss <= 0.0154501 (use 0.0175)
+[Model input or derived bound] Part 5, check_motion.py, tests the 0.0285 loss against the change of the quadratic cost in the displacement range.
+[Reserved as an allowance] Keep 0.004 for smaller wall stress and Einstein normalization terms.
+[Calculated here] Subtract all four losses from 1. Part 4 supplies 0.157 for the bulk-only example.
+Through-motion estimate 0.0285; small-term reserve 0.004.
+Classical bulk floor 0.936; bulk-only drop <= 0.006584 ppm.
+[Model input or derived bound] Part 5 and check_stiffness.py give the shear, second flux variation and initial mixing estimates. check_motion.py tests the changes from motion.
+[Calculated here] Round the cost down for the wall (0.847) and warp magnitude (1.484), and the mixing up (0.014).
+Leading wall estimate 0.898577, adverse second CS lift 0.002873
+Mixed coupling <= 0.013465 (use 0.014).
+
+check_classical_action.py
+[Calculated here] Wall wave sums.
+  untwisted non-x fourth sum (root)       59901271.2 <= 93100000
+[Calculated here] Fixed-mean neutral scalar chart, radius 16.
+  background twist and flux / k           0.103535028 <= 0.1041
+  Bianchi wedge with twist / k            0.101009335 <= 0.10412
+  variation of the two frames             0.300667264 <= 0.3062
+  mean mismatch / k                       0.00253450306 <= 0.00255
+  coexact flux coefficient                0.142848771 <= 0.1473
+  transverse source coefficient           0.144639581 <= 0.1473
+  change of transverse Hodge star         0.0775876601 <= 0.078
+[Calculated here] Relative stress variations and wall derivative bounds.
+  rms bulk pressure change                0.0037928941 <= 0.0046
+  rms wall pressure change                0.00375570475 <= 0.0046
+  rms wall pressure/K change              5.19956499e-06 <= 0.0046
+  peak magnetic amplitude / k             0.000852311536 <= 0.000884
+  wall curl shear                         0.100994296 <= 0.102
+  self-dual or anti-self-dual curl        1.00508699 <= 1.006
+  full curl                               1.10100267 <= 1.105
+  connection peak per unit r              0.0436314137 <= 0.04683
+  curl peak per unit r                    0.00812861084 <= 0.00908
+  twisted inverse fourth sum (root)       5249139.66 <= 5300000
+  commutator coefficient                  0.191153039 <= 0.24
+[Calculated here] Lift from the wall to the bulk, linear to cubic.
+  linear lift, rms                        0.00340931878 <= 0.00354
+  linear lift from short wall wave        9.44963433e-07 <= 2e-06
+  quadratic lift, k times L1              2.21065463 <= 2.22
+  quadratic lift, rms                     0.141252279 <= 0.174
+  cubic lift, rms                         0.0611449503 <= 0.072
+  mean lift / linear cap                  0.00806719603 <= 0.01
+[Calculated here] Matched classical Hessian in gradient units.
+  warp loss at matched fields             3.7414608e-05 <= 0.01
+  wall metric + Planck normalization      5.56938915e-05 <= 0.004
+  warp loss across displacement           0.00413741461 <= 0.016
+  bulk-wall (wall stress)                 0.00703262407 <= 0.0075
+  bulk-wall (induced flux)                0.00179502658 <= 0.0022
+  warp-wall total                         0.00350299775 <= 0.004
+[Calculated here] Additional wall modes at the displaced background.
+  displaced F peak                        8.40880482e-06 <= 1.15e-05
+  charged curl spin ratio at high gap     0.000668526449 <= 0.0008
+  added-mode wall lift                    0.000555713996 <= 0.002
+  wall trace for a fibre harmonic         133.158838 <= 134
+[Calculated here] Tangential derivatives of the Poisson field at the wall.
+  non-x gradient, fourth norm             2.09253088e-07 <= 2.1e-07
+  tangential Hessian, rms                 1.49851734e-10 <= 1.5e-10
+  pure-x gradient before weighting        8.3713835e-08 <= 9e-08
+  flux variation per gradient unit        5.64710456 <= 7
+  smooth normal flux                      4.88334296e-07 <= 5.2e-07
+  rough change from retained fields       6.02802519e-07 <= 8e-07
+  untwisted non-x fourth sum (root)       59901271.2 <= 93100000
+[Estimated by EFT] Allow a further 1e-9 rms regular wall momentum through .36.
+  Paying full tangential coherence costs 3.9728633890007456e-07 in fourth norm.
+  rough pressure incl. this impulse       1.33027614e-06 <= 2e-06
+  smooth cap / charged gap                0.00506323328 <= 0.0055
+[Calculated here] Band overlaps from the matched fields.
+Band separation: heat oscillation, density, tail gradient 0.0029302910273651325 6.949967150200662e-09 2.1699552918207556e-06
+Band overlap above .085 and .12; low alias, high gradient 0.005886591943817685 0.005878906377825702 501379.11763840803 2.2441653900963898e-08
+T multiplier (low projected high, high full) 0.035917064698742146 0.01662805826288559
+Radius 27 gradient multiplier for fibre gap .011: 0.0015943176197744618
+Radius 16 gradient multiplier for fibre gap .011: 0.006086430809053042
+Matched scalar comparison at radius 16. Rows long, columns short.
+Order: physical bulk, warp, wall. Estimated absolute entries:
+[[4.49681012e-02 2.95530580e-02 2.73792950e-04]
+ [1.97843150e-02 3.74146080e-05 9.45465630e-05]
+ [8.82765065e-03 3.50299775e-03 1.34536465e-02]]
+Caps used for the energy comparison:
+[[0.07   0.038  0.001 ]
+ [0.025  0.0005 0.001 ]
+ [0.011  0.0045 0.014 ]]
+  average change on long ray / cap        0.262295082 <= 0.37
+[Calculated here] Transfer and frame contractions. See Classical.md for scope.
+Band counts (square roots): 36407.25, 565408.77. Sobolev constant 2578.537.
+Displaced gradient multiplier per unit tag: 0.000382408477.
+Radial gradient transfer: 0.004593 long, 0.010347 both bands.
+Transfer due to metric: peak 2.47582718e-05, gradient multiplier 5.95924925e-05.
+Long bands: V_K, frame minimum, maximum, connection, divergence, flux
+  0.0070301 0.9913424 1.0035564 0.0114910 0.0293674 0.0104768
+Both bands: V_K, frame minimum, maximum, connection, divergence, flux
+  0.0127844 0.9817993 1.0035564 0.0184249 0.0518688 0.0169250
+Wall weight distortion estimate 0.016052 < 0.020.
+Extra metric coupling: derivative 0.073315, curvature 0.046426, tension 0.009760, total with flux 0.129952.
+Given relative flux weights [.96,1.12], reference bulk costs 0.900663, 0.801910 and mixed cap 0.153783.
+[Model input or derived bound] Test the pressure with the stated tensor bounds.
+  Pressure majorant and mixed wall half-Hessian: 0.059520058495137425 0.00486881171014793
+The independent calculation uses the same directed interval and transverse ellipsoid.
+
+check_motion.py
+[Model input or derived bound] Classical.md notes 2–5 explain the bounds on field amplitudes, induced flux and changes of frame used in envelope.
+[Calculated here] Differentiate the bounding function at two widths. Take block norms and compare with the caps used in check_stiffness.py.
+Widths 0.0137 0.00245 physical bulk, warp, wall
+[[0.01645237 0.00994435 0.00178588]
+ [0.00994435 0.00258722 0.00078088]
+ [0.00178588 0.00078088 0.02660903]]
+Widths 0.021 0.00305 physical bulk, warp, wall
+[[0.02524593 0.01525438 0.00232462]
+ [0.01525438 0.00397058 0.00101041]
+ [0.00232462 0.00101041 0.03839856]]
+[Model input or derived bound] Part 7 explains the initial overlap estimates in check_motion.py and the fraction 0.37 used along the long displacement.
+[Calculated here] Combine those overlaps with the allowed change. The full and averaged couplings serve different tests.
+Long-short coupling norms, fraction 1.0 : [0.11931687 0.0043127  0.01485797 0.0581    ]
+Long-short coupling norms, fraction 0.37 : [0.09623369 0.00246603 0.01298491 0.030317  ]
+Averaged classical couplings to the short gauge drive 0.001991211806363208 0.02119216297945002
+
+How large are representative loop and source terms?
+
+check_loop_ingredients.py
+[Model input or derived bound] Parts 2–3 supply the geometry and the long x profile.
+[Calculated here] Part 6 checks representative winding, polarization and infrared terms. The signed change at the fit is only one part of the bulk row.
+Leading short-cycle Casimir response to the pure-x Poisson field: -4.47416 ppm
+Polarization traces: {'translation_trace_max_error_orders_0_to_3': 2.842170943040401e-14, 'rotation_zero': 0.0, 'rotation_one': 0.0, 'rotation_two_example': -2.0, 'translation_four_example': 1.5}
+Charged wall fluctuation at the fitted geometry: {'minimum_bound': np.float64(0.33394792776666954), 'xi': 0, 'BL': np.float64(1.3436309059956414e-08)}
+Long-wavelength wall loop quadratic estimates: {'vector_ghost': np.float64(0.008156447450647863), 'fermion_square': 0.001501448325008181, 'seagull': 0.0004586173078829705}
+
+wall_recipe.py
+[Model input or derived bound] Part 6 gives the probe weights in wall_recipe.py, including coherent addition of normal harmonics.
+[Calculated here] Integrate the leading wall estimates with and without profile insertions. Compare the larger result with the 23 ppm EFT estimate.
+Allow displaced-profile insertions: True
+ppm, bulk slope, wall slope, bulk loss, wall loss, mixed: [8.11675595805808, 0.2800501582738079, 0.1603427781268467, 0.0035786407464682957, 0.0033759812933067197, 0.002683430993633626]
+Allow displaced-profile insertions: False
+ppm, bulk slope, wall slope, bulk loss, wall loss, mixed: [1.3970148685339225, 0.13000667773918606, 0.03468197754665653, 0.002366967574467689, 0.0010530501387627969, 0.001310447406298511]
+
+check_sources.py
+[Model input or derived bound] Classical.md note 6 gives the matching argument for the HW phase. check_wall_pressure.py computes the wall derivatives.
+[Estimated by EFT] Part 6 uses h₇ = 128 in Planck units, from a wall scale of 0.50, and takes magnitudes before cancellation.
+[Calculated here] Evaluate the leading HW contribution per invariant and the density of waves that can probe a plane.
+HW leading energy estimate per invariant 6.389 ppm; quadratic loss 0.01488
+These test the principal terms only, using phase and curvature inputs.
+Geometric estimate for mode count / cell volume: 2.152e-08 < 3.12e-08
+[Estimated by EFT] Part 6 allows flux and tidal amplitudes to grow by factors 4 and 9 with local coefficients 10 and 24.
+[Calculated here] Insert these estimates in the quadratic loss. The 0.026 stiffness allowance exceeds the amplified example.
+Estimated OM5 quadratic losses before/after short-wave response: 0.0010008290323939744 0.01818642251626391 use .026
+This tests the stiffness estimate, not the 4 ppm starting energy.
+Regular image tide, range over heat splits and resolutions: 4.8373e-07 4.9867e-07 use 8e-07
+Matched magnetic fraction, mean-frame lower bound: 0.991607
+
+check_eft_scales.py
+[Calculated here] Wall derivative rms scales for orders 3, 4, 7: 9.057855848258102e-12 8.162170708709232e-13 1.9267205249660594e-15
+[Estimated by EFT] Use cubic and seventh-order phases and metric/form factors 6,4.
+[Calculated here] Wall phase ppm per invariant, slopes long and short: 6.420270089889675 0.4464116079987371 0.8091897575783901
+[Estimated by EFT] Incident flux and tide, after self subtraction: 5e-7 and 8e-07.
+[Calculated here] OM5 example in ppm, doubling both amplitudes, short cost: 0.10257244905047662 0.4102897962019065 0.05148605387281153
+[Calculated here] IR illustration with EFT heat densities, ppm: 5.241107228028258
+[Calculated here] Massive winding example, ppm: 0.16958301471659173
+[Calculated here] Cubic wall phase, kinetic scale at 0.12 0.027094976640158388
+[Calculated here] Cubic wall phase, kinetic scale at 0.2 0.07526382400043999
+[Calculated here] Coupled short cost lower estimate: 0.831
+[Estimated by EFT] High tangential momentum fraction 1/3, relative increase 60%.
+[Calculated here] Relative change in the joint amplitude: 0.08320512061812813
+Extra inverse response for a 0.35 loss from 0.83: 0.7291666666666667
+
+check_two_loop.py
+[Calculated here] Two-loop power integrals, with the sizes and choices in Higher.md
+Probe order: B/A long bulk/wall, H/R short bulk/wall.
+ppm jB jA jH jR BB AA BA BH AR BR AH HH RR HR
+One periodic integrand before the measure and ppm conversions 0.00065983 0.0107148 0.0109742 0.00487632 0.00253278 0.529962 0.593165 0.505224
+Gaussian width 1.11
+YY periodic 4.95504 0.0785322 0.12842 0.0360319 0.0209623 0.00338476 0.00865196 0.00457477 0.00139258 0.0024019 0.00098189 0.0018727 8.48118e-07 0.000928487 6.2368e-07
+YY+BW 15.2078 0.232974 0.229548 0.0613088 0.0260375 0.00553101 0.0103184 0.00626713 0.00431101 0.00358872 0.0021402 0.00437238 0.00288126 0.00115656 0.000711961
+BB 14.4626 0.192599 0 0.000329876 0 0.0013081 0 0 7.92952e-06 0 0 0 1.51311e-05 0 0
+Gaussian width 1.15
+YY periodic 7.17719 0.112882 0.253737 0.049231 0.028882 0.00457443 0.0168597 0.00666791 0.00267278 0.00386924 0.00137098 0.00404524 1.8658e-06 0.00127793 1.60033e-06
+YY+BW 21.5595 0.329356 0.395502 0.0865258 0.0366615 0.00809108 0.019981 0.00954842 0.0105669 0.00642825 0.00364846 0.0111955 0.0159577 0.00240688 0.00398418
+BB 20.6062 0.273619 0 0.000463761 0 0.00185308 0 0 1.1658e-05 0 0 0 2.37827e-05 0 0
+Coincidences at Gaussian width 1.15
+YY soft before cancellation, then ppm, jB, BB 15.8952 0.0020615 1.57692e-05 2.67323e-07
+BW soft: ppm, jB, BB for each of two bubbles 0.411963 0.00191413 4.44688e-06 2.63955 0.0122644 2.84924e-05
+K=0.12 hard tangent: jU jA UU AA UA one-hard+long
+YY 0.000314603 0.000220799 1.43997e-06 7.34005e-07 1.00048e-06 4.01961e-06
+BW 3.02841e-06 2.0878e-06 1.19289e-08 5.18575e-09 7.59551e-09 3.86574e-08
+BW normal, coefficient 1.6 then 5.35 5.24911e-06 1.75517e-05
+BB reflected then identity: jU, UL 9.44305e-08 5.27064e-10 1.15814e-07 6.28045e-10
+K=0.36 hard tangent: jU jA UU AA UA one-hard+long
+YY 0.0680576 0.017396 0.00246938 0.000190566 0.000675904 0.000865165
+BW 0.0857856 0.0227406 0.000497381 3.51772e-05 0.000129477 0.00110523
+BW normal, coefficient 1.6 then 5.35 0.110887 0.370779
+BB reflected then identity: jU, UL 0.00336914 1.88048e-05 0.0123962 6.72231e-05
+BW tangent, width 1.11 0.0732933 0.0196187
+BW shortest: j translation, j rotation, UL translation, UL rotation 0.0090575 0.000665032 0.000139324 2.61634e-05
+TT projected at unit subtraction scale: jU jA UU AA UA one-hard+long 0.0074185 0.00214513 4.39201e-05 4.32976e-06 1.32081e-05 0.000100889
+Projected example divided by aggregate BW power estimate 0.0864772 0.0943301 0.0883029 0.123084 0.102011 0.0912839
+Normal large-coefficient test, one long insertion 0.00194824
+Double counting (excluded): extra K sqrt(t) on the WHOLE coefficient 15 0.922113 0.266638
+Two-hard response through the short box: bulk and wall force 0.0429038 0.0116591
+Illustrative subtotal of hard forces (normal 1.6, shortest .02) 0.327634 0.0517958
+Same subtotal plus TT illustration 0.33569 0.0541332
+Example next wall order before cancellation, ppm 2.68272
+Reflected shifted-log tangent per pair, seagull, two vertical masters 0.739138 0.0900765 0.0107389 0.0187545
+Leading tangent, figure, vertical and length-stressed sum 4.43483 1.62138 1.9362 11.7323
+Bulk soft returns: three-leg mark, force and cost at 13 ppm 14.7347 0.191551 0.00141122
+[Estimated by EFT] Remaining insertions and collective allowances are explained in Higher.md
+Additional separated allowances in table order 1 0.01 0.05 0 0 0.001 0.001 0.001 0 0 0.001
+Sensitivity: long, original, joint, largest box fraction, ppm 0.470454 0.110836 0.0313437 0.898757 280
+
+check_boundary.py
+[Calculated here] Even and odd kernels, cosine integral and TT log moment
+TT coefficient 0.57214
+Hard slopes including displacement before adding projection 0.327634 0.0517958
+Per TT unit: force 0.00805584 0.0023374
+Per TT unit: HH costs 4.39201e-05 4.32976e-06 1.32081e-05
+Per TT unit: LH costs BH BR AH AR 0.000100889 3.038e-05 0.000192292 6.89687e-05
+Force budget exhausted at TT multiples 8.98303 9.49955
+Extra short orbital test on the normal transfer, HH RR HR 0.00777226 0 0.00344145
+Normal insertion BH AH and shortest bulk arc AH 0.00141502 0.00186364 0.000282755
+1 TT units: force 0.33569 0.0541332
+1 TT units: HH tangent costs 0.00301068 0.000230073 0.000818589
+1 TT units: LH tangent costs BH BR AH AR 0.00207128 0.000549705 0.00285501 0.000818359
+1 TT units: tested LH subtotal BH BR AH AR 0.0160532 0.00419816 0.0161969 0.00724661
+1 TT units: tested HH subtotal 0.0189684 0.00263695 0.00480277
+8 TT units: force 0.392081 0.070495
+8 TT units: HH tangent costs 0.00331812 0.000260382 0.000911045
+8 TT units: LH tangent costs BH BR AH AR 0.00277751 0.000762364 0.00420106 0.00130114
+8 TT units: tested LH subtotal BH BR AH AR 0.0167594 0.00441082 0.0175429 0.00772939
+8 TT units: tested HH subtotal 0.0192758 0.00266726 0.00489523
+Band envelope for tested terms, 8 TT units: force 0.393421 0.0708255
+Band envelope for tested terms, 8 TT units: LH 0.0167763 0.00441499 0.0175628 0.00773441
+Band envelope for tested terms, 8 TT units: HH 0.0192758 0.00266726 0.00489523
+Two-short envelope including the extra normal orbital test 0.0270481 0.00266726 0.00833667
+[Estimated by EFT] Power weights and coefficient multiples. See Boundary.md.
+
+check_off_shell.py
+[Calculated here] Polarization identities, scalar orbital examples and conditional sensitivity
+Periodic wall contact, vector, ghost and spin weights: [22.5, -6.75, 0.25, -16]
+Bulk curvature trace for 1 flips: -10, tested on 55 sections
+Bulk curvature trace for 4 flips: 2, tested on 55 sections
+Bulk curvature trace for 5 flips: 6, tested on 55 sections
+Orbital sampled mixed coefficient 0.1253334, force 0.471253, quadratic 0.0012559
+Cut 950, broadening 1, two-gradient moment 5.0725e+06, example at 2.6e-7: 0.3429 ppm
+Cut 950, broadening 1.15, two-gradient moment 1.36975e+07, example at 2.6e-7: 0.9260 ppm
+Cut 1900, broadening 1, two-gradient moment 5.07321e+06, example at 2.6e-7: 0.3429 ppm
+Cut 1900, broadening 1.15, two-gradient moment 1.36994e+07, example at 2.6e-7: 0.9261 ppm
+Five-axis thermal sum over the well, width 1, moment <= 6.03012e+06, example 0.4076 ppm
+Five-axis thermal sum over the well, width 1.18, moment <= 1.95686e+07, example 1.3228 ppm
+Frozen three-line orbital, mixed derivative / value 0.840682
+Higher-loop wall slopes .491, .163 and one-loop short wall .200.
+Original averaged couplings .0035, .037. Box fractions precede added-mode motion.
+Restricted-pairing long coefficient 0.473216, warp 1.156285, total 279 ppm
+Fractions of allowed displacement (long bulk, wall, short bulk, wall) 0.867175 0.641271 0.898757 0.898588
+Height alone reaches the short box at 1.490948
+Hold the independent 0.28 short floor, added sector, force and L,B,H fixed.
+Individual thresholds for restricted pairings and higher-loop derivatives
+  amplitude, printed .47: 1.825094
+  f, printed .47: 1.030708
+  f, joint .030: 1.117225
+  f, added-force motion: 1.571055
+  f, box: 1.666963
+1.50 times those derivatives: long coefficient 0.419915, largest box fraction 0.974613, total 287
+Full original 0.08957987, joint 0.02165095, motion using added force 13.119120 < 14
+Extra .04 in bulk short slope: box fraction 0.903011, total 279
+[Estimated by EFT] Full loop derivatives, core response and collective short-wave gains
+
+What follows from the combined estimates?
+
+force_and_stiffness_inputs.py
+[Estimated by EFT] Part 6 assumes ordinary local coefficients. Using scales of 0.50 on the wall and 0.75 in the bulk, in inverse Planck lengths, weakens UV suppression.
+[Calculated here] Add the two estimated sets of higher-loop contributions and illustrate the momentum dependence.
+Higher loops: wall lines + bulk only, before rounding [69, 1.15, 0.491, 0.77, 0.163, 0.026, 0.028, 0.022, 0.026, 0.017, 0.021]
+Example sixth powers at .10 and .36 for wall scale .50: 6.400000000000002e-05 0.13931406950399997
+[Estimated by EFT] Physical.md and part 6 explain each row of Tables 3–4. Energy, slope and stiffness need separate estimates. All losses enter with adverse signs.
+[Estimated by EFT] Local HW. check_sources.py gives about 6.39 ppm per leading invariant. Two leading invariants add to less than 13 ppm in magnitude. Allow 25 for all terms.
+[Estimated by EFT] OM5. Subtract the isolated field and allow a response to the weak incident tide. The 4 ppm is a matching estimate. check_sources.py tests a derivative, not that energy.
+[Estimated by EFT] Wall loop. wall_recipe.py gives about 8.12 ppm with profile insertions. Use 23 to include other images, local terms and mixed propagation.
+[Estimated by EFT] Bulk loop. Allow about 19 for lengths, 20 for spin and sources, 49 for reflection and wall interactions. Round up to 90. check_loop_ingredients.py tests the leading term.
+[Estimated by EFT] Higher loops. Add 35 for diagrams with wall lines and 34 for bulk diagrams without cancellation. Individual estimates and derivative roundings use power counting.
+[Estimated by EFT] Local operators. The lower UV scales enlarge unknown short-distance terms. The choice of 11 ppm still requires a coefficient estimate.
+[Estimated by EFT] Low momenta. Include the long proper-time tails of both loops once, beyond the 90 and 23. The wall test in check_loop_ingredients.py covers only part of this row.
+[Reserved as an allowance] Part 6 sets aside 1 ppm and small derivative allowances for residual normalization and smaller effects.
+These are EFT inputs. Last three columns give bulk, wall and mixed long-short costs.
+                       ppm     long(B,A)    short(B,A)    long(B,A,mix)      long-short
+Local HW terms              25.000 1.000 0.045 1.260 0.060 0.035 0.012 0.009 0.070 0.012 0.010
+OM5 tidal response          4.000 0.150 0.042 0.220 0.023 0.026 0.003 0.007 0.020 0.001 0.004
+Wall one loop               23.000 0.560 0.380 1.290 0.200 0.015 0.016 0.015 0.022 0.013 0.020
+Bulk one loop               90.000 1.440 0.056 1.300 0.031 0.020 0.007 0.008 0.018 0.006 0.005
+Higher loops                69.000 1.150 0.490 0.770 0.160 0.026 0.028 0.022 0.026 0.017 0.021
+Local and threshold terms   11.000 0.190 0.030 0.760 0.030 0.007 0.004 0.003 0.009 0.004 0.003
+Long-wavelength loops       7.000 0.170 0.110 0.190 0.012 0.002 0.022 0.004 0.003 0.002 0.006
+Normalization and other     1.000 0.014 0.012 0.016 0.013 0.002 0.002 0.002 0.002 0.002 0.002
+[Calculated here] Sum the adopted rows. The 230 ppm includes 7 for low momenta and excludes the classical 0.30.
+Combined EFT estimates: Estimate(value_ppm=230.0, long_bulk_force=4.6739999999999995, long_wall_force=1.165, short_bulk_force=5.806, short_wall_force=0.529, bulk_cost=0.133, wall_cost=0.094, mixing_cost=0.06999999999999999)
+Combined long-short costs: (0.17, 0.057, 0.07100000000000001)
+
+check_relaxation.py
+Long and short wall slope sums 1.165, 0.529 before the classical drive.
+[Model input or derived bound] Parts 4–6 supply 0.20 and 0.07, the classical costs, the couplings from check_motion.py and Table 4. Part 7 gives the tested ranges and leading short costs.
+[Estimated by EFT] Part 7 increases short displacements by 34% and inverse stiffness by 80% for omitted interactions, including repeated wall scattering. These are separate estimates.
+[Calculated here] Solve the comparison for motion in both bands. Keep the larger magnitude of the downward and upward energy bounds.
+Short displacement bounds: 6.29130 < 7.0; 0.76142 < 0.85
+Short relaxation 19.751659 ppm before rounding.
+After allowing short waves to respond: 0.608285 s^2 + 0.707667 r^2 - 2(0.177952) sr.
+Least long-wave stiffness >= 0.473216
+Long force bounds 9.062180, 1.737100
+Long displacement bounds: 5.81007 < 6.7; 1.02544 < 1.6
+Long-wave change between -26.45824 and 15.19673 ppm. Use 27.
+
+check_short_packets.py
+Shared gradient factor 5.2008856845073135 < 5.3
+Shared gradient factor 1.663293370830686 < 1.7
+OM5 coherent density upper estimate 3.5516586290464703e-06
+HW cubic, HW higher, OM5 flux, OM5 tide 0.022507610252061865 0.08247530546603024 0.02340105727940069 0.03878182867020041
+Seventh alone (included in HW higher) 0.04324519290014726
+Original short gauge peak < 0.031432328
+Modeled gauge slope at .032 and .100, room at .200 for .032 0.1047839211626937 0.27651010396313114 0.09521607883730632
+Wall one-loop examples (bulk, wall, mixing) [0.06571097 0.00766004 0.0210163 ] [0.06571106 0.00766004 0.02101632]
+Source ×1.0, loop ×1.0: physical > .487, warp magnitude >= 1.084 with the same bulk losses
+Source ×2.0, loop ×1.0: physical > .3229, warp magnitude >= 0.915 with the same bulk losses
+Source ×1.4, loop ×1.4: physical > .326, warp magnitude >= 0.9244 with the same bulk losses
+Source ×1.0, loop ×1.77: physical > .302, warp magnitude >= 0.9069 with the same bulk losses
+Uniform 0.28 for the full EFT remains a separate assumption.
+
+check_extra_modes.py
+Supporting calculations. EFT and multiplier inputs are listed in Additional-modes.md.
+[Model input or derived bound] Part 2 supplies the region and the bounds on D from check_geometry.py. Note A gives the operator estimates for classical waves.
+[Calculated here] Note A and note B. extra_mode_inputs.py checks gaps, source overlaps and classical costs. Use smaller costs and larger couplings in part 8.2.
+Momentum lower estimates: bulk 0.011155, wall thirds 0.009637, root 0.015787
+[Calculated here] Other charged wall families, combined wave before and after losses 0.5937309844647197 0.27890365040011283
+[Calculated here] Magnetic overlap at gap 3.18e-06 0.3449674050081258 use 0.354
+[Calculated here] Magnetic overlap at gap 0.00935 0.00019111883031608238 use 0.000212
+[Calculated here] Magnetic overlap at gap 0.0001 0.0026188942373925306 use 0.00273
+Source heat bounds A0=5.682576e-08, A2=6.464855e-06
+Regulated tension multipliers: long 0.001604, both bands 0.023074
+Radial gradient transfer: 0.004593 long, 0.010347 both bands.
+From multiplier estimates: bulk 0.872172 long, 0.773893 both bands
+High-gap wall interval [0.939228, 1.061662]; off-band <= 0.061217
+[Estimated by EFT] Note C allows enhanced incident fields (factors 5 and 11), local couplings 12 and 24 and an indirect wall response.
+[Reserved as an allowance] Keep another 0.020 for matching in the OM5 stiffness estimate.
+[Calculated here] The amplified example plus the reserve fits inside 0.088.
+Illustrative OM5 loss 0.061471, plus matching reserve 0.020
+[Calculated here] Note D. odd_wall and force_checks in extra_mode_inputs.py test paths reversing a conserved label and long propagation. The exponential example uses an assumed action.
+Odd wall image: value (ppm), bulk and wall slopes (micro units) [0.00039762 0.00882933 0.0019938 ]
+Fibre suppression exponents at wall and bulk IR switches: [52.68993415 14.7136    ]
+Root IR slope: 0.360989, using peak throughout 0.517969
+Illustrative exp(-135) slope/sqrt(D) 3.08e-16, second variation 2.47e-08
+[Estimated by EFT] Note D. Use 0.23 for other neutral waves and 0.71 for root 12. The 0.23 exceeds the short estimate 0.18 and the leading long path is exponentially suppressed. Long propagation can drive root 12 without the fibre gap. Even the peak estimate 0.518 plus the short estimate 0.046 leaves room for interactions.
+These test individual scales. Joint force caps 0.23, 0.71 still use EFT judgment.
+[Model input or derived bound] Notes A and B check the classical scale of the entries.
+[Estimated by EFT] Part 8.2 assumes short costs 0.28 on the original sector and 0.765/1.82, 0.890/1.64 on the added bulk and wall. Apply the bulk estimates also to negative warp curvature.
+[Calculated here] Use both bands simultaneously in each sector. Keep 0.110 and 0.115.
+1. Added sector and original sector, including both bands.
+Original physical 0.11188236, reversed warp 0.20651704. Use .110.
+Added physical 0.11575520, reversed warp 0.25812161. Use .115.
+[Estimated by EFT] Note C allows joint changes L, B and H from symmetry breaking and from the displacement. These hold in the same norms throughout the tested region.
+[Calculated here] Part 8.3 bounds each loss on both bands, then takes the most adverse mixing. This gives the joint neutral comparison in Appendix C.
+2. Losses on pairs of full sector sizes, including both bands.
+[[0.03390292 0.03629459]
+ [0.03629459 0.05247221]]
+Rounded comparison
+[[ 0.076 -0.037]
+ [-0.037  0.062]]
+Joint coefficient 0.03360024 before rounding. Use 0.030.
+[Estimated by EFT] The residual force acts on added fields only. Note D allows 0.71 on root 12 and 0.23 on the rest.
+[Calculated here] Part 8.4 uses the signed joint stiffness to bound motion of all profiles and integrates force times displacement.
+3. Force and motion in millionths of sqrt(D).
+Radial restoring term 0.840000 exceeds force norm 0.746324.
+Joint speed <= 12.438739 < 14, including short waves.
+Absolute neutral relaxation <= 4.6416667e-06 ppm.
+[Reserved as an allowance] Table 3 reserves 1.50 ppm once. The computed neutral shift is far smaller. Unbroken charge forbids a perturbative force on the charged sector.
+Retain 1.50 ppm in Table 3.
+[Calculated here] Note E. Vary the force limits alone to test the displacement margin.
+Scaling both force caps alone by 1.1255 exhausts this motion test.
+[Estimated by EFT] Kinetic energy. Allow a normalized trace correction of 0.12 and a long-wave loss of 0.16. The short diagonal is 0.91 − 0.43 − 0.14 = 0.34. Eliminating short velocities deducts 0.31²/0.34 from the long diagonal.
+[Calculated here] Minimize the trace comparison and check the remaining kinetic coefficient.
+Long-wave kinetic Schur coefficient 0.10735294, joint coefficient 0.05399357
+Inputs are EFT estimates. No determination of the heavy spectrum.
+
+check_joint_estimates.py
+[Calculated here] Joint sensitivity of the original fibre-independent profile sector
+Rounded table, original averaged couplings
+Table factor 1.00, height 1.34, propagation 1.80
+Long bulk, wall, short bulk, wall: 5.81007 1.02544 6.29130 0.76142
+Long coefficient 0.473216, warp magnitude 1.156285
+Direct 251.5517, fall 26.4582, rise 15.1967 ppm
+Rounding direct and larger excursion upward gives 279 ppm
+Full original 0.11188236, joint 0.03134366, motion using added force 10.049891 < 14
+Table factor 1.10, height 1.36, propagation 1.98
+Long bulk, wall, short bulk, wall: 6.37638 1.09421 6.90218 0.81536
+Long coefficient 0.399395, warp magnitude 1.096628
+Direct 280.9266, fall 31.2919, rise 17.8743 ppm
+Rounding direct and larger excursion upward gives 313 ppm
+Full original 0.09069127, joint 0.02225055, motion using added force 12.858336 < 14
+Short-wall force only, averaged classical column 0.001991212, 0.021192163
+Unrounded higher-loop slopes, wall one-loop cap 0.200, column (0.0035, 0.037)
+Table factor 1.00, height 1.34, propagation 1.80
+Long bulk, wall, short bulk, wall: 5.81007 1.02603 6.29130 0.76380
+Long coefficient 0.473216, warp magnitude 1.156285
+Direct 251.5536, fall 26.4593, rise 15.1967 ppm
+Rounding direct and larger excursion upward gives 279 ppm
+Full original 0.11188236, joint 0.03134366, motion using added force 10.049891 < 14
+Short energy 19.753612 ppm. Short wall including 0.014: 0.777800
+Unrounded higher-loop slopes, wall one-loop cap 0.200, column (0.0035, 0.037)
+Table factor 1.10, height 1.36, propagation 1.98
+Long bulk, wall, short bulk, wall: 6.37638 1.09486 6.90218 0.81801
+Long coefficient 0.399395, warp magnitude 1.096628
+Direct 280.9292, fall 31.2931, rise 17.8743 ppm
+Rounding direct and larger excursion upward gives 313 ppm
+Full original 0.09069127, joint 0.02225055, motion using added force 12.858336 < 14
+Short energy 26.129193 ppm. Short wall including 0.014: 0.832012
+Unrounded higher-loop slopes, wall one-loop cap 0.200, column (0.002, 0.0212)
+Table factor 1.00, height 1.34, propagation 1.80
+Long bulk, wall, short bulk, wall: 5.81007 1.02603 6.29130 0.70777
+Long coefficient 0.473216, warp magnitude 1.156285
+Direct 251.5536, fall 26.4593, rise 15.1967 ppm
+Rounding direct and larger excursion upward gives 279 ppm
+Full original 0.11188236, joint 0.03134366, motion using added force 10.049891 < 14
+Short energy 19.753612 ppm. Short wall including 0.014: 0.721774
+Unrounded higher-loop slopes, wall one-loop cap 0.200, column (0.002, 0.0212)
+Table factor 1.10, height 1.36, propagation 1.98
+Long bulk, wall, short bulk, wall: 6.37638 1.09486 6.90218 0.76115
+Long coefficient 0.399395, warp magnitude 1.096628
+Direct 280.9292, fall 31.2931, rise 17.8743 ppm
+Rounding direct and larger excursion upward gives 313 ppm
+Full original 0.09069127, joint 0.02225055, motion using added force 12.858336 < 14
+Short energy 26.129193 ppm. Short wall including 0.014: 0.775149
+Unrounded higher-loop slopes, wall one-loop cap 0.280, column (0.002, 0.0212)
+Table factor 1.00, height 1.34, propagation 1.80
+Long bulk, wall, short bulk, wall: 5.81007 1.02603 6.29130 0.77121
+Long coefficient 0.473216, warp magnitude 1.156285
+Direct 251.6093, fall 26.4593, rise 15.1967 ppm
+Rounding direct and larger excursion upward gives 279 ppm
+Full original 0.11188236, joint 0.03134366, motion using added force 10.049891 < 14
+Short energy 19.809304 ppm. Short wall including 0.014: 0.785206
+Unrounded higher-loop slopes, wall one-loop cap 0.280, column (0.002, 0.0212)
+Table factor 1.10, height 1.36, propagation 1.98
+Long bulk, wall, short bulk, wall: 6.37638 1.09486 6.90218 0.83197
+Long coefficient 0.399395, warp magnitude 1.096628
+Direct 281.0026, fall 31.2931, rise 17.8743 ppm
+Rounding direct and larger excursion upward gives 314 ppm
+Full original 0.09069127, joint 0.02225055, motion using added force 12.858336 < 14
+Short energy 26.202584 ppm. Short wall including 0.014: 0.845966
+Short wall on smaller long box including reserve: 0.828654
+The test holds the uniform .28 short floor, added sector, forces and L,B,H fixed.
+Selected Table 4 derivative allowances multiplied by 1.5
+Table factor 1.00, height 1.34, propagation 1.80
+Long bulk, wall, short bulk, wall: 5.96046 1.06322 6.36202 0.79948
+Long coefficient 0.454969, warp magnitude 1.155285
+Direct 252.2077, fall 27.5840, rise 15.8181 ppm
+Rounding direct and larger excursion upward gives 281 ppm
+Full original 0.10842451, joint 0.03069436, motion using added force 10.199938 < 14
+
+Table 3 total from check_relaxation.py after the additional-mode tests
+[Model input or derived bound] Final comparison. Add 0.30 to the 230 ppm sum in force_and_stiffness_inputs.py and take out 7 to count it once below. Use the short and long bounds in part 7.
+[Reserved as an allowance] Part 8.4 keeps 1.50 ppm for all additional modes. check_extra_modes.py tests the neutral contribution. Part 2 tests the allowance for the whole well.
+[Calculated here] Add magnitudes, round up once for the total and subtract from the tested well allowance.
+Matched + short + long + low 4d loops + extra modes
+223.30 + 19.76 + 27 + 7 + 1.5 <= 279 ppm
+Margin relative to the homogeneous test: 126 ppm.
+Alternative using only the uniform short floor for short energy: 32.527533 ppm, use 32.54.
+Alternative sum 291.34 ppm, rounded up to 292 ppm.
+Passed 26 numerical checks. See Methods.md for the analytic and EFT inputs.

@@ -1,0 +1,20 @@
+All 56 Appendix C derivative entries and totals agree with the CSV and Python.
+Section 5.5 uses the Table 3 total and the tested V and H ranges (4.2e-35, 9e-35) (3.7e-18, 5.5e-18)
+Nominal budget, local ppm 278.56 < 279 < 405
+Short, long fall and rise, extra wall forces 19.751658614457835 26.458240555161648 15.196725823908217 0.0 0.0
+Short, long fall and rise, extra wall forces 19.753612048192775 26.459266293060114 15.196725823908217 0.001 0.003
+Section 5.1 row norm, displacements, absolute energy change in fixed units 2.374439093962663 [4.43714199e-06 7.56531155e-05] 8.936163770401172e-10
+Metric endpoints, upper trial in fixed ppm 2054.2624890080147 1537.9231023729972 1411.85033068402
+Wall endpoint, gain in local ppm, residual gain -0.35 1004.9303902004388 194.93039020043875
+Wall endpoint, gain in local ppm, residual gain 0.35 1004.9303902004388 194.93039020043875
+Skipped optional inline H_4/M_4 in the introduction (checked in the scale table).
+Abstract and introductory scales agree with the leading solution.
+g + 8 at the original fit in local ppm 65.87538351071795
+Recomputed second variation of P, upper loss 0.015450061120439899
+Appendix C least stiffness before and after outward rounding 0.47321596662267806 0.47309174801973797
+Higher loops: wall lines + bulk only, before rounding [69, 1.15, 0.491, 0.77, 0.163, 0.026, 0.028, 0.022, 0.026, 0.017, 0.021]
+Example sixth powers at .10 and .36 for wall scale .50: 6.400000000000002e-05 0.13931406950399997
+Reflected example, slope and quadratic coefficient 0.1911 0.001404585
+Higher loops, wall lines plus pure bulk, adopted energy, long bulk force and bulk cost
+35 + 34 = 69   0.62 + 0.53 = 1.15   0.018 + 0.008 = 0.026
+PASS manuscript comparisons

@@ -1,0 +1,16 @@
+cutoff 3000.0 min full normalized Hessian eigenvalue 16.269306455217027
+relaxed Hessian divided by Vmin in log volume, log area:
+ [[ 111.04121977 -383.22687354]
+ [-383.22687354 1630.22955567]]
+eigenvalues [  19.84391116 1721.42686428] det 34159.84175943482
+sum of c_i squared / lambda_i for log(FW) 0.0032506362456102946
+area curvature after also relaxing volume: 307.63208321265574
+log volume shift per unit log area: 3.4512127509268864
+cutoff 3800.0 min full normalized Hessian eigenvalue 16.269353805190104
+relaxed Hessian divided by Vmin in log volume, log area:
+ [[ 111.04155836 -383.2279923 ]
+ [-383.2279923  1630.23429269]]
+eigenvalues [  19.84398156 1721.43186949] det 34160.06226735095
+sum of c_i squared / lambda_i for log(FW) 0.0032506251741514377
+area curvature after also relaxing volume: 307.6331309890927
+log volume shift per unit log area: 3.4512123025549517

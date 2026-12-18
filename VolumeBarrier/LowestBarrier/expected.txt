@@ -1,0 +1,20 @@
+The cylinder uses the same minimum and saddle as the volume calculation.
+Winding cutoff 1150 representatives 2403 each with multiplicity 16
+Winding cutoff 1500 representatives 9025 each with multiplicity 16
+Winding cutoff 3400 representatives 541327 each with multiplicity 16
+Truncated values E(m0), E(s0) 0.0010068424667174036 0.0020292983942468974
+Length ratios at the two centers [1.2979774  1.10679866 1.10025817 1.07327724 1.06228218 1.12940212
+ 1.07821542]
+Initial change per log volume, seven log lengths then shears [ 3.31986099e-01  1.26212278e-01  1.19715268e-01  9.39379477e-02
+  7.58280341e-02  1.59247372e-01  9.30730022e-02 -6.13659438e-08
+ -3.94149820e-06  1.69411986e-04]
+root contraction, |energy error|, inertia gap 0.3677304610815817 1.2197808808718814e-08 0.5056753844711661
+local quadratic margins before subtraction [0.25319741] cost 0.12886408588618412 high 0.026195734164073194 omitted2 8.820513706559758e-06
+root contraction, |energy error|, inertia gap 0.4297203670611292 3.6232520463441377e-09 0.10314607970130524
+local quadratic margins before subtraction [0.37350561 0.20428372] cost 0.14644703315695407 high 0.022647052991255655 omitted2 8.29339624711425e-06
+side and b gap, low cap and b gap, floor on either side of minimum [0.00046367 0.01133493] [0.00089177 0.01512742] [0.00031064 0.00026724]
+upper comparison along exit, then endpoint relative to minimum [-0.00048692 -0.00102169 -0.13079514] -48659.04386522376
+sum of absolute tree terms at join to uniform dilation 0.00010232971928960175
+B / V(m) interval [1.01547934 1.01553537]
+Volume ratio interval [2.19448139 2.19452594]
+All comparisons passed (ordinary floating point).

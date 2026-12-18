@@ -1,0 +1,78 @@
+Winding representatives 1557006
+Finite-sum center gradient, Hessian error from identity, cubic norm 2.270796427788974e-07 3.926520182202708e-06 86.89402284443361
+Uniform field derivative bounds 0.0022202531504019905 0.008040659224714928 0.03170996165272969
+Uniform field derivative bounds 0.09572590577588874 0.09587313335795744 0.09694075067667245
+Uniform field derivative bounds 0.0015761519019435232 0.0037100297082915045 0.010048514977435245
+Uniform field derivative bounds 0.09566142285904666 0.09566142285904666 0.09566142285904666
+Winding value tail, full gradient, fourth derivative bound, homogeneous floor 4.08830998676189e-09 3.231549274678018e-07 936345.7218009488 0.9866222715510289
+Peak h derivative bounds, rms gradient 3.477278540983381 89.83011123054337 0.029910483285994945
+Slice rms bound on the fit residual 0.027358539529088136
+xy slice rms cap, bulk 0.04062595971853928
+Peak gradient cap in k units 77876.5271961257
+Vertical threshold in ky and inverse Planck units 16.219009188296894 0.012313005862633614
+cutoff vertical axis maxima 3296 16
+KK, physical (+12), warp 1515348 1515360 42093
+Amplitude cap, derivative cap 1.8424016760087645 411.0
+strain error, other error, linear square floor, curvature cost 0.19870852674586037 0.1769472142097934 0.2839385005220735 0.08221111509796387
+profile and reversed warp at zero, drift 0.2014290937536299 2.9981772992409463 0.0018782035390630687
+Origin profile forces, chi and warp (joint units) 2.848306747240682e-05 6.104130510601998e-08
+Variance value, gradient, Hessian bounds 1.6426803365850096e-08 7.632765561134878e-07 4.351097798255815e-05
+Linear coefficient and derivatives (joint units) 2.8544108777512842e-05 0.0007771495761608867 0.07988790712484259
+Even transverse Fourier rows including wall 2.2455560438060235e-06
+Even nonaxial profile and warp forces in joint units 1.5251732788457084e-05 7.758990166589424e-11
+Mean gradient perturbation, Hessian loss, mixed norm 1.3146435382219229e-05 0.0005872016615629869 0.1364912585890151
+Hessian: mean floor, profile floor, cross ceiling, reversed warp floor 0.979412798338437 0.198553135763494 0.1364912585890151 2.981317600223374
+Shifts: rescaled means, joint profile norm incl. warp, original gradient norm 1.3822893247162478e-05 0.00016299571579769616 2.2176431418636096e-07
+Energy floor in D_ref units 0.0009994427872218625
+PASS. Unique stationary point in the test region. Constrained Hessian > 0.013 I.
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7860597201793109 0.059850608519733194 0.008442827612488978 0.05140778090724422
+PASS extra wall inequality including the twist-4 magnetic projection.
+cutoff cover scalar axis maxima 3296 16
+KK, physical (+12), warp 1515492 1515504 42097
+Amplitude cap, derivative cap 1.8424016760087645 411.0
+strain error, other error, linear square floor, curvature cost 0.19870852674586037 0.1769472142097934 0.2839385005220735 0.08221111509796387
+profile and reversed warp at zero, drift 0.2014290937536299 2.9981772992409463 0.0018782035390630687
+Origin profile forces, chi and warp (joint units) 2.848306747240682e-05 6.104130510601998e-08
+Variance value, gradient, Hessian bounds 1.6426803365850096e-08 7.632765561134878e-07 4.351097798255815e-05
+Linear coefficient and derivatives (joint units) 2.8544108777512842e-05 0.0007771495761608867 0.07988790712484259
+Even transverse Fourier rows including wall 2.2455560438060235e-06
+Even nonaxial profile and warp forces in joint units 1.5251732788457084e-05 7.758990166589424e-11
+Mean gradient perturbation, Hessian loss, mixed norm 1.3146435382219229e-05 0.0005872016615629869 0.1364912585890151
+Hessian: mean floor, profile floor, cross ceiling, reversed warp floor 0.979412798338437 0.198553135763494 0.1364912585890151 2.981317600223374
+Shifts: rescaled means, joint profile norm incl. warp, original gradient norm 1.3822893247162478e-05 0.00016299571579769616 2.2176431418636096e-07
+Energy floor in D_ref units 0.0009994427872218625
+PASS. Unique stationary point in the test region. Constrained Hessian > 0.013 I.
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7860597201793109 0.059850608519733194 0.008442827612488978 0.05140778090724422
+PASS extra wall inequality including the twist-4 magnetic projection.
+cutoff 16.25 ky axis maxima 3303 16
+KK, physical (+12), warp 1521409 1521421 42261
+Amplitude cap, derivative cap 1.8424016760087645 412.0
+strain error, other error, linear square floor, curvature cost 0.19870852674586037 0.1769472142097934 0.2839385005220735 0.0822121226491003
+profile and reversed warp at zero, drift 0.20142808620249347 2.9981772992409463 0.0018782072267236004
+Origin profile forces, chi and warp (joint units) 2.848306747240682e-05 6.104130510601998e-08
+Variance value, gradient, Hessian bounds 1.6426803365850096e-08 7.632765561134878e-07 4.351097798255815e-05
+Linear coefficient and derivatives (joint units) 2.8544108777512842e-05 0.0007771495761608867 0.07988790712484259
+Even transverse Fourier rows including wall 2.2455560438060235e-06
+Even nonaxial profile and warp forces in joint units 1.5251732788457084e-05 7.758990166589424e-11
+Mean gradient perturbation, Hessian loss, mixed norm 1.3146447097075151e-05 0.0005872022525242029 0.13649138870071031
+Hessian: mean floor, profile floor, cross ceiling, reversed warp floor 0.9794127977474758 0.19855212958089102 0.13649138870071031 2.9813175965541516
+Shifts: rescaled means, joint profile norm incl. warp, original gradient norm 1.3822905201097094e-05 0.0001629965417946469 2.217654379990109e-07
+Energy floor in D_ref units 0.0009994427868240188
+PASS. Unique stationary point in the test region. Constrained Hessian > 0.013 I.
+Extra wall: curl lower, wall coefficient, bulk loss, net coefficient 0.7860597201793109 0.059850608519733194 0.008442827612488978 0.05140778090724422
+PASS extra wall inequality including the twist-4 magnetic projection.
+cutoff 0.10 / ell11, xy sector only axis maxima 26775 131
+KK, physical (+12), warp 99718046 99718058 2769945
+Amplitude cap, derivative cap 1.8597313137283276 3329.0
+strain error, other error, linear square floor, curvature cost 0.19870852674586037 0.1769472142097934 0.2839385005220735 0.085151149314054
+profile and reversed warp at zero, drift 0.19848905953753979 2.9981772992409463 0.001888991490041468
+Origin profile forces, chi and warp (joint units) 2.848306747240682e-05 6.104130510601998e-08
+Variance value, gradient, Hessian bounds 1.6426803365850096e-08 7.632765561134878e-07 4.351097798255815e-05
+Linear coefficient and derivatives (joint units) 2.8544108777512842e-05 0.0007771495761608867 0.07988790712484259
+Even transverse Fourier rows including wall 2.291809298127778e-06
+Even nonaxial profile and warp forces in joint units 1.5344451173776163e-05 7.8318293662548e-11
+Mean gradient perturbation, Hessian loss, mixed norm 1.3181035052350242e-05 0.0005889487283267733 0.13687343821306275
+Hessian: mean floor, profile floor, cross ceiling, reversed warp floor 0.9794110512716733 0.19561706770726084 0.13687343821306275 2.98130686621215
+Shifts: rescaled means, joint profile norm incl. warp, original gradient norm 1.385819903301045e-05 0.00016566606201490804 2.2539746180991651e-07
+Energy floor in D_ref units 0.0009994416172961643
+PASS. Unique stationary point in the test region. Constrained Hessian > 0.013 I.
